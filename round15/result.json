@@ -1,0 +1,15 @@
+{
+  "python": "3.13.5",
+  "scope": "finite synthetic policy semantics and trusted reference state; no Bitcoin execution",
+  "policies": 256,
+  "semantic_classes": 144,
+  "policy_state_checks": 8192,
+  "ordered_policy_pair_checks": 65536,
+  "equivalent_ordered_pairs": 576,
+  "reference_cases": 1024,
+  "reference_accepted": 14,
+  "stale_cases_rejected": 512,
+  "spent_cases_rejected": 512,
+  "wrong_policy_cases_rejected": 512,
+  "mismatches": 0
+}
