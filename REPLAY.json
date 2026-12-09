@@ -1,0 +1,69 @@
+{
+  "python": "3.13.5",
+  "scope": "same-author internal replay; no Bitcoin node, cryptography or independent replication",
+  "experiments": [
+    {
+      "experiment": "round03",
+      "source_sha256": "2741d96a95ba5a8c27669977255436f8dda9f2d7858577fb2c3c4a20b3b472b6",
+      "result_sha256": "1410400e00596d76c03241296214a3cd670f6ab59458efd99ce39d1373c4fa4b",
+      "replay": "byte-identical",
+      "source_edit": "private header removed; executable logic unchanged"
+    },
+    {
+      "experiment": "round05",
+      "source_sha256": "c9873040ded2cbc5758355201dc1ff8a68b708f00cf7da6800045a67a5d1d1db",
+      "result_sha256": "9f0a773960b810b91e63eeac95063ef4ced4295311afe96b8638c73f92ef8985",
+      "replay": "byte-identical",
+      "source_edit": "none"
+    },
+    {
+      "experiment": "round06",
+      "source_sha256": "d7c4cefd3e3513157f2263779c6972877354173b310a9f2d86979a923426316e",
+      "result_sha256": "394faf99c0c30df34af897910c6eae88a2695f2b8d1d06e85822cf0e9f3bce76",
+      "replay": "byte-identical",
+      "source_edit": "none"
+    },
+    {
+      "experiment": "round07",
+      "source_sha256": "3e81cfe159eb9319f7f0d35f24f87dd4a6b7a492ce8db5d42cb3faab422e7fb4",
+      "result_sha256": "61dd1888d52dede0b76f67edcc756b04b30fa37fb35cc577786b729e03f94db6",
+      "replay": "byte-identical",
+      "source_edit": "none"
+    },
+    {
+      "experiment": "round08",
+      "source_sha256": "b0db2cb85ffbb471f50ee74ee4d9a46c48cf0f002763a9060b60e08a9ba4f416",
+      "result_sha256": "3524f585c645d608d3a2ac9bd47c93a18895dcf393701d0a8f7a5b9a7dfdb9a1",
+      "replay": "byte-identical",
+      "source_edit": "none"
+    },
+    {
+      "experiment": "round09",
+      "source_sha256": "574d95f76007ccf97119d189af3071caca4b9ddffc6951717f382cea8576b1ad",
+      "result_sha256": "14e90dbbef6d178104cf96dd2dc5019658b070f20003b21f077c228ba28e4186",
+      "replay": "byte-identical",
+      "source_edit": "none"
+    },
+    {
+      "experiment": "round10",
+      "source_sha256": "b5892e5b7d22df40730c95549cdec72f26e40ac96697ecc9dd15238cb59e1b7f",
+      "result_sha256": "611ac8dcbb6de8191658b8138433b92f6a8cbcbd7866dcb8c40bc819ec527dd0",
+      "replay": "byte-identical",
+      "source_edit": "none"
+    },
+    {
+      "experiment": "round11",
+      "source_sha256": "5f866ee943051e989f118b95d7cfa738c2777d14acf5d9dfe0bec6ebdf11fe58",
+      "result_sha256": "c1447bf43cbc66ed1d2a033d12667dffcd55ff5c745f967cdfb48e475c06ef19",
+      "replay": "byte-identical",
+      "source_edit": "none"
+    },
+    {
+      "experiment": "round12",
+      "source_sha256": "31b3f1c45a6e55797e0f6ce59cb76f019ed1d519fc437cfca311af387113fbc8",
+      "result_sha256": "a7f43ead30a8c5c42eba7db9be6449c05f3705f11225c9df3e57af4234554572",
+      "replay": "byte-identical",
+      "source_edit": "none"
+    }
+  ]
+}

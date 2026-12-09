@@ -1,0 +1,14 @@
+{
+  "python": "3.13.5",
+  "scope": "finite exact-intent symbolic maps, not cryptographic security",
+  "intents": 4,
+  "common_maps": 256,
+  "injective_common_maps": 24,
+  "shared_factor_cases": 65536,
+  "shared_factor_joint_complete": 576,
+  "noninjective_common_factor_repaired": 0,
+  "independent_map_pairs": 65536,
+  "independent_joint_complete": 43680,
+  "independent_either_complete": 576,
+  "mismatches": 0
+}

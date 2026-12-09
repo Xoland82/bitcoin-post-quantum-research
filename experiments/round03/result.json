@@ -1,0 +1,57 @@
+{
+  "python": "3.13.5",
+  "scope": "finite abstract Boolean access policies, not cryptographic security",
+  "results": [
+    {
+      "n": 1,
+      "monotone_policies": 3,
+      "scenario_pairs": 9,
+      "feasible": 1,
+      "infeasible": 8,
+      "mismatches": 0
+    },
+    {
+      "n": 2,
+      "monotone_policies": 6,
+      "scenario_pairs": 225,
+      "feasible": 21,
+      "infeasible": 204,
+      "mismatches": 0
+    },
+    {
+      "n": 3,
+      "monotone_policies": 20,
+      "scenario_pairs": 65025,
+      "feasible": 1409,
+      "infeasible": 63616,
+      "mismatches": 0
+    }
+  ],
+  "total_scenario_pairs": 65259,
+  "total_mismatches": 0,
+  "example": {
+    "domains": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "bad": [
+      "AB",
+      "C",
+      "D"
+    ],
+    "available": [
+      "CD",
+      "AC",
+      "BD"
+    ],
+    "minimal_paths": [
+      "CD",
+      "AC",
+      "BD"
+    ],
+    "feasible_uniform_thresholds": [],
+    "scenario_specific_policy_pass": true
+  }
+}

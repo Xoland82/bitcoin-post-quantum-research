@@ -1,0 +1,63 @@
+{
+  "python": "3.13.5",
+  "scope": "finite abstract robust MDP, not cryptographic security",
+  "arenas": 2401,
+  "safety_membership_comparisons": 9604,
+  "reachability_comparisons": 38416,
+  "mismatches": 0,
+  "horizons": [
+    {
+      "positive": 0,
+      "certain": 0
+    },
+    {
+      "positive": 1581,
+      "certain": 637
+    },
+    {
+      "positive": 1812,
+      "certain": 897
+    },
+    {
+      "positive": 1812,
+      "certain": 897
+    }
+  ],
+  "fixture": {
+    "safe_states": [
+      0,
+      1,
+      2
+    ],
+    "denominator_base": 4,
+    "numerators": [
+      0,
+      1,
+      7,
+      37,
+      175,
+      781,
+      3367,
+      14197,
+      58975
+    ],
+    "risky_only_safe_states": [
+      1,
+      2
+    ],
+    "risky_only_numerators": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "assumptions": [
+    "unit steps",
+    "finite exact rational distributions",
+    "adaptive rectangular uncertainty",
+    "full observation",
+    "stable goal",
+    "support-based hard safety"
+  ]
+}

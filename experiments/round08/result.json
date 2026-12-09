@@ -1,0 +1,93 @@
+{
+  "python": "3.13.5",
+  "scope": "synthetic finite deterministic-policy model; no cryptographic or Bitcoin runtime claims",
+  "rows": [
+    {
+      "horizon": 0,
+      "ordered_regime_pairs": 81,
+      "strict_static_over_rectangular": 0,
+      "strict_clairvoyant_over_static": 0,
+      "max_static_rectangular_gap": "0"
+    },
+    {
+      "horizon": 1,
+      "ordered_regime_pairs": 81,
+      "strict_static_over_rectangular": 0,
+      "strict_clairvoyant_over_static": 14,
+      "max_static_rectangular_gap": "0"
+    },
+    {
+      "horizon": 2,
+      "ordered_regime_pairs": 81,
+      "strict_static_over_rectangular": 14,
+      "strict_clairvoyant_over_static": 6,
+      "max_static_rectangular_gap": "1"
+    },
+    {
+      "horizon": 3,
+      "ordered_regime_pairs": 81,
+      "strict_static_over_rectangular": 14,
+      "strict_clairvoyant_over_static": 6,
+      "max_static_rectangular_gap": "1"
+    },
+    {
+      "horizon": 4,
+      "ordered_regime_pairs": 81,
+      "strict_static_over_rectangular": 14,
+      "strict_clairvoyant_over_static": 6,
+      "max_static_rectangular_gap": "1"
+    },
+    {
+      "horizon": 5,
+      "ordered_regime_pairs": 81,
+      "strict_static_over_rectangular": 14,
+      "strict_clairvoyant_over_static": 6,
+      "max_static_rectangular_gap": "1"
+    },
+    {
+      "horizon": 6,
+      "ordered_regime_pairs": 81,
+      "strict_static_over_rectangular": 14,
+      "strict_clairvoyant_over_static": 6,
+      "max_static_rectangular_gap": "1"
+    }
+  ],
+  "total_comparisons": 567,
+  "mismatches": 0,
+  "crossed_regimes": [
+    {
+      "horizon": 0,
+      "static": "0",
+      "rectangular": "0",
+      "clairvoyant": "0"
+    },
+    {
+      "horizon": 1,
+      "static": "0",
+      "rectangular": "0",
+      "clairvoyant": "1"
+    },
+    {
+      "horizon": 2,
+      "static": "1",
+      "rectangular": "0",
+      "clairvoyant": "1"
+    }
+  ],
+  "marginal_counterexample": {
+    "horizon": 10,
+    "persistent": "19/20",
+    "conditional": "10239999999999/10240000000000"
+  },
+  "hidden_safety": {
+    "per_mode_safe_actions": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "common_safe_actions": []
+  }
+}

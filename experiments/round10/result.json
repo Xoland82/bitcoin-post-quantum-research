@@ -1,0 +1,19 @@
+{
+  "python": "3.13.5",
+  "scope": "ideal symbolic fixed-intent projection, no cryptography, no Bitcoin execution",
+  "fields": [
+    "network_context",
+    "spent_output",
+    "prevout_data",
+    "destination_and_value",
+    "policy_key_tuple",
+    "rule_epoch",
+    "signature_mode"
+  ],
+  "intents": 128,
+  "projection_pairs": 16384,
+  "comparison_cases": 49152,
+  "both_surviving_complete_pairs": 2187,
+  "either_surviving_complete_pairs": 1,
+  "mismatches": 0
+}

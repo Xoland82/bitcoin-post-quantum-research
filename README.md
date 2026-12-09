@@ -27,9 +27,9 @@ This collection investigates complete authorization paths, dependency diversity,
 - Robust reach probability can be optimized within hard-safe policies. Per-step rectangular uncertainty and fixed hidden regimes are not interchangeable. Marginal success bounds do not imply history-conditional bounds. Deadline-miss tolerance is not compromise tolerance.
 - Every possible surviving check subset must jointly authenticate enough semantic information to distinguish unauthorized intents. A common representation that loses required information cannot be repaired by functions solely of that representation.
 
-## Reproduction status
+## Reproduction
 
-The prepared collection comprises nine Python 3.13.5 standard-library experiments and their original JSON outputs. All comparisons are same-author checks under finite assumptions, not independent replication. Results have different scopes and must not be aggregated into a security metric. This initial commit is the research index; associated research artifacts are published separately after content and integrity verification. No license grant is specified here.
+Run `python check.py` in any experiment directory, compare stdout to `result.json`. Python 3.13.5, standard library, assertions enabled. All nine included programs were replayed and reproduced their result bytes for this release preparation. Round 03 has a private header removed, without changing executable logic; its public source hash reflects that edit. REPLAY.json identifies the exact public artifact hashes; SHA256SUMS covers the collection. All comparisons are same-author checks under finite assumptions, not independent replication. Results have different scopes and must not be aggregated into a security metric. No license grant is specified here.
 
 ## Public primary sources and research context
 
@@ -38,6 +38,7 @@ The prepared collection comprises nine Python 3.13.5 standard-library experiment
 - SHRINCS draft: https://github.com/SHRINCS/shrincs-bip/blob/cfc4ea642bafec5fa441f64904e312fec03469c5/SHRINCS.md (draft, author-reported sizes and ongoing proof work, nonstandard parameters).
 - Proposed Bitcoin cryptography upgrade: https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338 (discussion, not activation).
 - NIST FIPS 204/205: https://csrc.nist.gov/pubs/fips/204/final and https://csrc.nist.gov/pubs/fips/205/final.
+- NIST crypto agility: https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final.
 - Hybrid signatures and protocol prehash: https://www.rfc-editor.org/rfc/rfc9955.html and https://www.rfc-editor.org/rfc/rfc9958.html.
 - Robust decision processes: https://doi.org/10.1287/moor.1040.0129 and https://doi.org/10.1287/opre.1050.0216.
 

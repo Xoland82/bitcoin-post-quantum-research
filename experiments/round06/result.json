@@ -1,0 +1,32 @@
+{
+  "python": "3.13.5",
+  "scope": "three-state abstract finite reach-and-stay games; fixed positive action durations; no Bitcoin or cryptographic testing",
+  "arenas": 4096,
+  "deadline_range": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "comparisons": 86016,
+  "mismatches": 0,
+  "initial_state_winning_by_deadline": [
+    0,
+    120,
+    225,
+    225,
+    225,
+    225,
+    225
+  ],
+  "example_minimum_deadlines": {
+    "one_unit": 1,
+    "two_units": 2,
+    "unbounded_stall": null,
+    "unsafe_branch": null,
+    "unstable_target": null
+  }
+}

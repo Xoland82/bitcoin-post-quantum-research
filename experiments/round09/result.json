@@ -1,0 +1,332 @@
+{
+  "comparisons": 2560,
+  "domains": [
+    "ECC",
+    "SHA2",
+    "LATTICE",
+    "SHAKE",
+    "STATE",
+    "PARAM",
+    "BIND",
+    "VERIFY"
+  ],
+  "failure_subsets": 256,
+  "mismatches": 0,
+  "policies": 10,
+  "python": "3.13.5",
+  "results": {
+    "ecc": {
+      "conditional_sets": [
+        [
+          "ECC"
+        ]
+      ],
+      "loss_masks": 224,
+      "minimal_loss_sets": [
+        [
+          "BIND"
+        ],
+        [
+          "ECC"
+        ],
+        [
+          "VERIFY"
+        ]
+      ]
+    },
+    "ecc_sha2": {
+      "conditional_sets": [
+        [
+          "ECC"
+        ],
+        [
+          "SHA2"
+        ]
+      ],
+      "loss_masks": 240,
+      "minimal_loss_sets": [
+        [
+          "BIND"
+        ],
+        [
+          "ECC"
+        ],
+        [
+          "SHA2"
+        ],
+        [
+          "VERIFY"
+        ]
+      ]
+    },
+    "sha2_sl_and_ml": {
+      "conditional_sets": [
+        [
+          "LATTICE",
+          "SHA2"
+        ],
+        [
+          "SHA2",
+          "SHAKE"
+        ]
+      ],
+      "loss_masks": 216,
+      "minimal_loss_sets": [
+        [
+          "BIND"
+        ],
+        [
+          "VERIFY"
+        ],
+        [
+          "LATTICE",
+          "SHA2"
+        ],
+        [
+          "SHA2",
+          "SHAKE"
+        ]
+      ]
+    },
+    "shake_sl_and_ml": {
+      "conditional_sets": [
+        [
+          "SHAKE"
+        ]
+      ],
+      "loss_masks": 224,
+      "minimal_loss_sets": [
+        [
+          "BIND"
+        ],
+        [
+          "SHAKE"
+        ],
+        [
+          "VERIFY"
+        ]
+      ]
+    },
+    "shrincs": {
+      "conditional_sets": [
+        [
+          "PARAM"
+        ],
+        [
+          "SHA2"
+        ],
+        [
+          "STATE"
+        ]
+      ],
+      "loss_masks": 248,
+      "minimal_loss_sets": [
+        [
+          "BIND"
+        ],
+        [
+          "PARAM"
+        ],
+        [
+          "SHA2"
+        ],
+        [
+          "STATE"
+        ],
+        [
+          "VERIFY"
+        ]
+      ]
+    },
+    "shrincs_and_ecc": {
+      "conditional_sets": [
+        [
+          "ECC",
+          "PARAM"
+        ],
+        [
+          "ECC",
+          "SHA2"
+        ],
+        [
+          "ECC",
+          "STATE"
+        ]
+      ],
+      "loss_masks": 220,
+      "minimal_loss_sets": [
+        [
+          "BIND"
+        ],
+        [
+          "VERIFY"
+        ],
+        [
+          "ECC",
+          "PARAM"
+        ],
+        [
+          "ECC",
+          "SHA2"
+        ],
+        [
+          "ECC",
+          "STATE"
+        ]
+      ]
+    },
+    "shrincs_and_ecc_or_ecc": {
+      "conditional_sets": [
+        [
+          "ECC"
+        ]
+      ],
+      "loss_masks": 224,
+      "minimal_loss_sets": [
+        [
+          "BIND"
+        ],
+        [
+          "ECC"
+        ],
+        [
+          "VERIFY"
+        ]
+      ]
+    },
+    "shrincs_and_ecc_sha2": {
+      "conditional_sets": [
+        [
+          "SHA2"
+        ],
+        [
+          "ECC",
+          "PARAM"
+        ],
+        [
+          "ECC",
+          "STATE"
+        ]
+      ],
+      "loss_masks": 236,
+      "minimal_loss_sets": [
+        [
+          "BIND"
+        ],
+        [
+          "SHA2"
+        ],
+        [
+          "VERIFY"
+        ],
+        [
+          "ECC",
+          "PARAM"
+        ],
+        [
+          "ECC",
+          "STATE"
+        ]
+      ]
+    },
+    "shrincs_and_ml": {
+      "conditional_sets": [
+        [
+          "LATTICE",
+          "PARAM"
+        ],
+        [
+          "LATTICE",
+          "SHA2"
+        ],
+        [
+          "LATTICE",
+          "STATE"
+        ],
+        [
+          "PARAM",
+          "SHAKE"
+        ],
+        [
+          "SHA2",
+          "SHAKE"
+        ],
+        [
+          "SHAKE",
+          "STATE"
+        ]
+      ],
+      "loss_masks": 234,
+      "minimal_loss_sets": [
+        [
+          "BIND"
+        ],
+        [
+          "VERIFY"
+        ],
+        [
+          "LATTICE",
+          "PARAM"
+        ],
+        [
+          "LATTICE",
+          "SHA2"
+        ],
+        [
+          "LATTICE",
+          "STATE"
+        ],
+        [
+          "PARAM",
+          "SHAKE"
+        ],
+        [
+          "SHA2",
+          "SHAKE"
+        ],
+        [
+          "SHAKE",
+          "STATE"
+        ]
+      ]
+    },
+    "shrincs_or_ecc": {
+      "conditional_sets": [
+        [
+          "ECC"
+        ],
+        [
+          "PARAM"
+        ],
+        [
+          "SHA2"
+        ],
+        [
+          "STATE"
+        ]
+      ],
+      "loss_masks": 252,
+      "minimal_loss_sets": [
+        [
+          "BIND"
+        ],
+        [
+          "ECC"
+        ],
+        [
+          "PARAM"
+        ],
+        [
+          "SHA2"
+        ],
+        [
+          "STATE"
+        ],
+        [
+          "VERIFY"
+        ]
+      ]
+    }
+  },
+  "scope": "synthetic loss-of-assurance, not proof of forgery or safety; no availability model"
+}

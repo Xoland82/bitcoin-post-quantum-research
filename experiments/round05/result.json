@@ -1,0 +1,69 @@
+{
+  "python": "3.13.5",
+  "scope": "exhaustive abstract three-state arenas, no cryptography",
+  "counts": {
+    "arenas": 16384,
+    "initial_safe": 13568,
+    "initial_winning": 4096,
+    "safe_but_no_migration": 9472,
+    "mismatches": 0
+  },
+  "examples": {
+    "safe_stall": {
+      "W": [
+        0,
+        1
+      ],
+      "H": [
+        1
+      ],
+      "R": [
+        1
+      ],
+      "rank": {
+        "1": 0
+      }
+    },
+    "guaranteed_progress": {
+      "W": [
+        0,
+        1
+      ],
+      "H": [
+        1
+      ],
+      "R": [
+        0,
+        1
+      ],
+      "rank": {
+        "1": 0,
+        "0": 1
+      }
+    },
+    "unsafe_transition": {
+      "W": [
+        0,
+        1
+      ],
+      "H": [
+        1
+      ],
+      "R": [
+        1
+      ],
+      "rank": {
+        "1": 0
+      }
+    },
+    "unstable_target": {
+      "W": [
+        0,
+        1
+      ],
+      "H": [],
+      "R": [],
+      "rank": {}
+    }
+  }
+}
