@@ -4,7 +4,7 @@
 
 How can Bitcoin transaction authorization retain meaningful security guarantees across cryptographic migration, hybrid signatures and recovery paths? This public research collection investigates that question through explicit assumptions, finite models and reproducible offline laboratory artifacts.
 
-[Research index](../RESEARCH-INDEX.md) · [C1-PQL research artifact](../c1-pql-validation-r2/README.md) · [Independent review invitation](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5) · [Contributing](../CONTRIBUTING.md)
+[2-minute research brief (EN/DE)](../RESEARCH-BRIEF.md) · [Research index](../RESEARCH-INDEX.md) · [C1-PQL research artifact](../c1-pql-validation-r2/README.md) · [Independent review invitation](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5) · [Contributing](../CONTRIBUTING.md)
 
 ## Start here
 
