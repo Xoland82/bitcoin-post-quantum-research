@@ -1,0 +1,111 @@
+{
+  "scope": "abstract fixed graph, no custody or cryptographic compromise evidence",
+  "policies": [
+    {
+      "selector": 1,
+      "paths": 1,
+      "min_loss_cut": 1,
+      "tolerates_any_one_slot_loss": false,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 2,
+      "paths": 1,
+      "min_loss_cut": 1,
+      "tolerates_any_one_slot_loss": false,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 3,
+      "paths": 2,
+      "min_loss_cut": 1,
+      "tolerates_any_one_slot_loss": false,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 4,
+      "paths": 1,
+      "min_loss_cut": 1,
+      "tolerates_any_one_slot_loss": false,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 5,
+      "paths": 2,
+      "min_loss_cut": 1,
+      "tolerates_any_one_slot_loss": false,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 6,
+      "paths": 2,
+      "min_loss_cut": 2,
+      "tolerates_any_one_slot_loss": true,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 7,
+      "paths": 3,
+      "min_loss_cut": 2,
+      "tolerates_any_one_slot_loss": true,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 8,
+      "paths": 1,
+      "min_loss_cut": 1,
+      "tolerates_any_one_slot_loss": false,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 9,
+      "paths": 2,
+      "min_loss_cut": 2,
+      "tolerates_any_one_slot_loss": true,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 10,
+      "paths": 2,
+      "min_loss_cut": 1,
+      "tolerates_any_one_slot_loss": false,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 11,
+      "paths": 3,
+      "min_loss_cut": 2,
+      "tolerates_any_one_slot_loss": true,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 12,
+      "paths": 2,
+      "min_loss_cut": 1,
+      "tolerates_any_one_slot_loss": false,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 13,
+      "paths": 3,
+      "min_loss_cut": 2,
+      "tolerates_any_one_slot_loss": true,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 14,
+      "paths": 3,
+      "min_loss_cut": 2,
+      "tolerates_any_one_slot_loss": true,
+      "retains_path_under_every_one_loss_per_family": false
+    },
+    {
+      "selector": 15,
+      "paths": 4,
+      "min_loss_cut": 2,
+      "tolerates_any_one_slot_loss": true,
+      "retains_path_under_every_one_loss_per_family": true
+    }
+  ],
+  "single_slot_loss_tolerant": 7
+}
