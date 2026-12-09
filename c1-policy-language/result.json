@@ -1,0 +1,11 @@
+{
+  "scope": "finite policy DSL; abstract verified bits only",
+  "source_variants": 64,
+  "canonical_programs": 15,
+  "semantic_comparisons": 1024,
+  "invalid_selector_bytes_rejected": 241,
+  "invalid_sources_rejected": 11,
+  "bytecode_bytes": 4,
+  "abstract_boolean_gates": 11,
+  "mismatches": 0
+}
