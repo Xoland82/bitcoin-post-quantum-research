@@ -1,0 +1,27 @@
+{
+  "python": "3.13.5",
+  "scope": "synthetic trusted views and ideal revalidation, not Bitcoin execution",
+  "states": 96,
+  "ordered_view_pairs": 9216,
+  "previously_valid_pairs": 192,
+  "decision_results": {
+    "cached_decision": {
+      "accepted": 192,
+      "false_accept": 188,
+      "false_reject": 188
+    },
+    "tip_label_cache": {
+      "accepted": 192,
+      "false_accept": 94,
+      "false_reject": 94
+    },
+    "fresh_revalidation": {
+      "accepted": 192,
+      "false_accept": 0,
+      "false_reject": 0
+    }
+  },
+  "mixed_view_control": true,
+  "inclusion_rollback_control": true,
+  "mismatches": 0
+}
