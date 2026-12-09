@@ -1,0 +1,18 @@
+{
+  "python": "3.13.5",
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "scope": "offline C1 opening and signature fixture; trusted synthetic root",
+  "checks": {
+    "opening_roundtrip": 1,
+    "valid_pair": 4,
+    "changed_intent": 4,
+    "changed_root": 4,
+    "changed_opening": 4,
+    "missing_signature": 4,
+    "swapped_signatures": 4,
+    "other_path": 4,
+    "truncated_opening": 4027
+  },
+  "total": 4056,
+  "mismatches": 0
+}

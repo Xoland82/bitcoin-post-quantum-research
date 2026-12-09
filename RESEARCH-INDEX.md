@@ -57,3 +57,8 @@ Independent reviewers are invited to challenge the assumptions and reproduce the
 ## C1 remediation
 
 - [Complete tree binding precursor](c1-remediation/README.md): version reconciliation and bounded tree check; no new consensus rules or validated security claim.
+
+## C1 validation chain
+
+- [C1-02–03 laboratory opening and hybrid verifier](c1-validation-02-03/README.md) — executed bounded checks.
+- [C1-02–13 validation chain](C1-VALIDATION-ROADMAP.md) — open remediation gates; no admission to 51–80.
