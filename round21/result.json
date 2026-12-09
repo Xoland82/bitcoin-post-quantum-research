@@ -1,0 +1,44 @@
+{
+  "python": "3.13.5",
+  "scope": "ideal fixed-key Boolean policies; no cryptography",
+  "policies": 3,
+  "compromise_outage_pairs_per_policy": 256,
+  "predicate_comparisons": 1584,
+  "results": {
+    "single_pair": {
+      "minimal_compromise_masks": [
+        5
+      ],
+      "safe_cases": 192,
+      "honest_recovery_cases": 16,
+      "both_cases": 16,
+      "single_outage_recovered": 2,
+      "cross_family_two_outages_recovered": 1
+    },
+    "diagonal_pairs": {
+      "minimal_compromise_masks": [
+        5,
+        10
+      ],
+      "safe_cases": 144,
+      "honest_recovery_cases": 31,
+      "both_cases": 23,
+      "single_outage_recovered": 4,
+      "cross_family_two_outages_recovered": 2
+    },
+    "all_cross_pairs": {
+      "minimal_compromise_masks": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "safe_cases": 112,
+      "honest_recovery_cases": 49,
+      "both_cases": 33,
+      "single_outage_recovered": 4,
+      "cross_family_two_outages_recovered": 4
+    }
+  },
+  "mismatches": 0
+}

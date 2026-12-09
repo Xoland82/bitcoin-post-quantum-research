@@ -39,3 +39,8 @@ All gates below are proposed research requirements, not completed milestones or 
 Prioritize one explicit restrictive future Bitcoin output cohort and one candidate authorization policy, compared with relevant existing proposals and standardized algorithms at matched security targets. Specify intended semantic equivalence, all paths and recovery, canonical encodings, commitments, verifier and signing interfaces, adversary scope, and migration state. Establish a scoped security reduction and a full resource comparison before proposing deployment or claiming superiority. Keep source facts, assumptions, proofs, test results and observed real effects separate. Existing Bitcoin semantics are not treated as defects merely because a synthetic counterexample fails.
 
 Independent reviewers are invited to challenge the assumptions and reproduce the programs. Public availability is not a license grant, peer review or endorsement. No live funds, attack execution or deployment are authorized by this research agenda.
+
+## Research program 21–50
+
+- [Round 21: unified candidate and threat model](round21/README.md) — bounded policy experiment executed; concrete protocol proof open.
+- [Sequential research roadmap 21–50](ROADMAP-21-50.md) — remaining research tasks and evidence gates, not completed results.
