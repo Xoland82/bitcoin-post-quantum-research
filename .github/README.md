@@ -1,0 +1,39 @@
+# Bitcoin Post-Quantum Research
+
+**Exploratory research on post-quantum cryptography, mathematical authorization, formal verification and prospective Bitcoin consensus design.**
+
+How can Bitcoin transaction authorization retain meaningful security guarantees across cryptographic migration, hybrid signatures and recovery paths? This public research collection investigates that question through explicit assumptions, finite models and reproducible offline laboratory artifacts.
+
+[Research index](../RESEARCH-INDEX.md) · [C1-PQL research artifact](../c1-pql-validation-r2/README.md) · [Independent review invitation](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5) · [Contributing](../CONTRIBUTING.md)
+
+## Start here
+
+| Research area | Evidence and status |
+|---|---|
+| Mathematical authorization and migration | [Historical rounds 01–12](../README.md) and [research index](../RESEARCH-INDEX.md) |
+| Hybrid post-quantum verification | [Validation dossier 23–50](../validation-23-50/README.md): bounded offline evidence |
+| C1-PQL policy language | [Language validation](../c1-language-validation/README.md): finite cross-language comparison and actual laboratory signature checks |
+| Integrated synthetic policy and transaction model | [Revision 2](../c1-pql-validation-r2/README.md): reported 6,271 counted checks per run; zero reported mismatches in the specified fixture |
+| Further research | [Thirty-round R3 roadmap](../C1-PQL-R3-ROADMAP.md): open, partial and blocked obligations explicitly tracked |
+
+C1-PQL is a restricted experimental authorization notation, not a deployed Bitcoin scripting language. The work explores ML-DSA and SLH-DSA, binding of keys and authorization paths, recovery, resource bounds, and potential reuse of existing approaches such as Miniscript and Simplicity.
+
+## Independent review wanted
+
+Cryptographers, mathematicians, formal-methods researchers and Bitcoin developers are invited to test the assumptions and reproduce the published artifacts. Start with [Issue #5](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5), which identifies a pinned revision and concrete falsification questions.
+
+Useful contributions include counterexamples, independently reproduced results, corrections to security arguments, prior-art references, and resource or consensus constraints. Negative results are welcome. See [review guidelines](../CONTRIBUTING.md).
+
+## Reproduce and cite
+
+- Inspect the selected experiment and its README before execution. Use a disposable offline environment and synthetic keys only.
+- Follow the version-specific commands and hash checks in the experiment directory. Report the exact commit, tool versions, expected and observed behavior.
+- For citations, use the repository title, exact commit and artifact path, with an access date. [Citation guidance](../CITATION.md) includes an example.
+
+## What this research does not establish
+
+No complete cryptographic security proof, machine-checked proof of the integrated candidate, actual Bitcoin consensus validation, independently authenticated real prevout, deployment readiness, or independent scientific endorsement is established by the published laboratory artifacts. Finite tests and same-author replay are not independent scientific replication. No demonstrated improvement to deployed Bitcoin security or novel cryptographic primitive is claimed.
+
+The repository is a publicly accessible research collection; no new license grant is specified here. This is not a Bitcoin Core project, BIP submission, wallet or investment product.
+
+Historical evidence remains preserved: the root [README](../README.md) and [SHA256SUMS](../SHA256SUMS) describe the original rounds 01–12 snapshot.
