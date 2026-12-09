@@ -1,0 +1,39 @@
+{
+  "python": "3.13.5",
+  "scope": "synthetic fixed cohort and equiprobable worlds; no Bitcoin risk estimates",
+  "cohort_patterns": 81,
+  "compatible_completion_cases": 256,
+  "coverage_bound_checks": 162,
+  "retirement_gate_cases": 648,
+  "retirement_gate_accept": 1,
+  "retirement_gate_false_accept": 0,
+  "event_triples": 4096,
+  "union_bound_strict": 1520,
+  "union_bound_equal": 2576,
+  "example": {
+    "weights": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "status": [
+      "M",
+      "M",
+      "M",
+      "U"
+    ],
+    "count_bounds": [
+      3,
+      4
+    ],
+    "value_bounds": [
+      7,
+      15
+    ],
+    "shared_loss_worlds": 1,
+    "disjoint_loss_worlds": 3,
+    "worlds": 4
+  },
+  "mismatches": 0
+}
