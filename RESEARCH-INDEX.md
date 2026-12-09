@@ -53,3 +53,7 @@ Independent reviewers are invited to challenge the assumptions and reproduce the
 ## Consolidated validation 23–50
 
 - [Validation dossier, all 28 open roadmap dispositions](validation-23-50/README.md): actual offline PQ signatures, conditional reduction, bounded SAT checks, prior replay, prior-art comparison and direct-mapping rejection. Round 50 result indeterminate for Bitcoin security; extension 51–80 remains gated.
+
+## C1 remediation
+
+- [Complete tree binding precursor](c1-remediation/README.md): version reconciliation and bounded tree check; no new consensus rules or validated security claim.

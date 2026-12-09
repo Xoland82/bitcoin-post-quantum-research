@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic hash tree, no Bitcoin execution",
+  "tree_cases": 60,
+  "accepted": 3,
+  "rejected": 57,
+  "root_bytes": 32,
+  "mismatches": 0
+}
