@@ -1,0 +1,14 @@
+{
+  "python": "3.13.5",
+  "scope": "finite symbolic authorization-history closure; no real cryptography",
+  "intents": 4,
+  "binary_maps": 16,
+  "ordered_map_pairs": 256,
+  "authorized_set_cases": 4096,
+  "survivor_comparisons": 12288,
+  "independent_history_subset_cases": 160000,
+  "jointly_injective_map_pairs": 24,
+  "joint_exact_history_cases": 1592,
+  "jointly_injective_but_history_incomplete_cases": 144,
+  "mismatches": 0
+}
