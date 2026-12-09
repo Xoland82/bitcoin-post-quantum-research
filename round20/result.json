@@ -1,0 +1,18 @@
+{
+  "python": "3.13.5",
+  "scope": "synthetic DAG integer cohort flows; no Bitcoin execution",
+  "graph_cases": 19781,
+  "compatible_histories": 64634,
+  "objective_interval_comparisons": 59343,
+  "ambiguous_target_cases": 9395,
+  "bottleneck_control": {
+    "cohort": 4,
+    "target_capacity": 4,
+    "naive_upper": 4,
+    "global_interval": [
+      2,
+      2
+    ]
+  },
+  "mismatches": 0
+}

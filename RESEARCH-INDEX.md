@@ -1,0 +1,41 @@
+# Bitcoin post-quantum research — current index and multidisciplinary review agenda
+
+2026-12-09 | Round 20 | Research status: exploratory, bounded models checked internally; concrete protocol and independent validation outstanding.
+
+The original README and SHA256SUMS remain the historical rounds 01–12 snapshot. This additive index provides current navigation without modifying those bytes. The earlier public issue #1 remains an open invitation, not evidence of expert review.
+
+## Research map
+
+| Rounds | Scope |
+|---|---|
+| [01–12](README.md) | Access structures, safe migration, dependencies, semantic binding, recovery, common representations |
+| [13](round13/README.md) | Authorization-history closure |
+| [14](round14/README.md) | Canonical authorization records |
+| [15](round15/README.md) | Policy semantics and reference state |
+| [16](round16/README.md) | Consensus view revalidation |
+| [17](round17/README.md) | Migration persistence |
+| [18](round18/README.md) | Coverage and conditional finality |
+| [19](round19/README.md) | Local conservation and allocation bounds |
+| [20](round20/README.md) | Global graph flow bounds |
+
+## Research application: multidisciplinary proof gates
+
+All gates below are proposed research requirements, not completed milestones or external reviewer endorsements. Prior art and counterexamples must be considered. No novel cryptographic primitive or demonstrated Bitcoin security gain is claimed.
+
+| Discipline | Required evidence before a concrete security claim |
+|---|---|
+| Cryptography | Explicit classical/quantum adversary and oracle model, committed keys and algorithms, message freshness across authorization histories, reduction for a surviving check, common binding assumptions, recovery and downgrade analysis |
+| Mathematics and optimization | General theorem scope, proof or counterexample, globally feasible accounting, independent review of derivations |
+| Quantum computing | Property-specific attack/resource assumptions from primary research, sensitivity and uncertainty; no unsupported break-date forecast |
+| Bitcoin Core and protocol engineering | Exact future output and script semantics, activation/adoption scope, consensus versus relay, witness weight and verifier resource limits, interoperability and separately authorized isolated test environment |
+| Formal verification | Machine-readable specification, explicit invariants, refinement to the implementation, proof checker and reproducible proof artifacts; finite tests are not general proofs |
+| Digital forensics and provenance | Exact source revisions, artifact hashes, coherent reference views, verified frontier/fee accounting, unknowns and contradictions preserved |
+| Security engineering | Complete enabled/recovery paths, common-mode dependencies, signer state/rollback, key custody and negative tests; safety distinct from availability |
+| Distributed systems | Common-prefix and liveness assumptions, reorganization, conditional finality, migration persistence and measured effects |
+| Scientific methodology | Matched baselines, explicit metrics and falsification criteria, reproducible experiments, limitations, independent critique and prior-art review |
+
+## Next research gate: unified candidate specification
+
+Prioritize one explicit restrictive future Bitcoin output cohort and one candidate authorization policy, compared with relevant existing proposals and standardized algorithms at matched security targets. Specify intended semantic equivalence, all paths and recovery, canonical encodings, commitments, verifier and signing interfaces, adversary scope, and migration state. Establish a scoped security reduction and a full resource comparison before proposing deployment or claiming superiority. Keep source facts, assumptions, proofs, test results and observed real effects separate. Existing Bitcoin semantics are not treated as defects merely because a synthetic counterexample fails.
+
+Independent reviewers are invited to challenge the assumptions and reproduce the programs. Public availability is not a license grant, peer review or endorsement. No live funds, attack execution or deployment are authorized by this research agenda.
