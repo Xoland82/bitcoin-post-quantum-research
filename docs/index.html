@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitcoin Post-Quantum Research | C1-PQL</title>
+<meta name="description" content="Exploratory Bitcoin post-quantum cryptography research: mathematical authorization policies, hybrid signatures, reproducible offline experiments and independent review.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bitcoin Post-Quantum Research | C1-PQL">
+<meta property="og:description" content="Explore bounded mathematical and cryptographic research on prospective Bitcoin authorization. Reproduce the experiments and challenge the assumptions.">
+<meta name="twitter:card" content="summary">
+<style>
+:root{color-scheme:light dark;--bg:#f7f9fc;--surface:#fff;--fg:#152238;--muted:#46566c;--border:#ccd6e2;--link:#075985;--accent:#0f766e}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1420;--surface:#151f2d;--fg:#f0f5fb;--muted:#b7c5d6;--border:#39485b;--link:#85d4ff;--accent:#70dfcd}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,sans-serif}
+main,header,footer{max-width:980px;margin:auto;padding:1.6rem clamp(1rem,5vw,3rem)}header{padding-top:3rem;padding-bottom:1rem}
+h1,h2,h3{line-height:1.2;letter-spacing:-.02em}h1{font-size:clamp(2rem,6vw,3.8rem);margin:.5rem 0 1rem}h2{font-size:1.5rem;margin-top:0}h3{font-size:1.05rem}
+p{max-width:75ch}a{color:var(--link);text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+.eyebrow{font-size:.85rem;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.lead{font-size:1.2rem;color:var(--muted)}section{margin-bottom:1.3rem;padding:1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1rem}
+.metric{font-size:1.9rem;font-weight:700;line-height:1.2}.small,footer{color:var(--muted);font-size:.9rem}
+code{font-size:1rem;overflow-wrap:anywhere}ul{padding-left:1.2rem}li+li{margin-top:.4rem}
+</style>
+</head>
+<body>
+<header>
+<p class="eyebrow">Public research · Exploratory · Independent review invited</p>
+<h1>Bitcoin Post-Quantum Research</h1>
+<p class="lead">Mathematical authorization, hybrid cryptographic signatures and reproducible experiments for prospective Bitcoin protocol designs.</p>
+<nav aria-label="Research navigation"><a href="https://github.com/Xoland82/bitcoin-post-quantum-research">GitHub repository</a><a href="#evidence">Evidence</a><a href="#review">Independent review</a><a href="#de" lang="de">Deutsch</a></nav>
+</header>
+<main>
+<section>
+<h2>Can cryptographic validity and authorization be separated?</h2>
+<p>C1-PQL is a restricted experimental policy notation. A four-slot example requires at least one successful verification from each of two signature families:</p>
+<p><code>(A0 OR A1) AND (B0 OR B1)</code></p>
+<p>The complete four-path policy tolerates any one unavailable slot per family in this abstract model. If an entire family becomes unavailable, authorization stops. Availability under slot loss is distinct from security under compromise. The finite predicate alone proves neither cryptographic independence nor security of Bitcoin.</p>
+<p><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/218a1d998cb83099d14675d44ed79110f03e4981/RESEARCH-BRIEF.md">Read the bilingual research brief</a>.</p>
+</section>
+<section id="evidence">
+<h2>What the recorded laboratory evidence supports</h2>
+<div class="grid">
+<div><div class="metric">6,271</div><div>Counted checks per recorded Revision 2 run</div></div>
+<div><div class="metric">0</div><div>Reported mismatches in that fixture</div></div>
+<div><div class="metric">15</div><div>Nonempty policy selectors examined structurally</div></div>
+</div>
+<p class="small">Pinned scope: synthetic policy and transaction records, generated laboratory keys, ML-DSA-65 and SLH-DSA-SHA2-192s. Actual signature checks cover selected fixtures, not all possible inputs. Counts are not a security score or independent replication.</p>
+<p><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/tree/f64a6d590c8f2e5be0f52ca4e4ea65da9fcff6f3/c1-pql-validation-r2">Inspect the exact Revision 2 artifacts and reproduction instructions</a>.</p>
+<h3>What remains open</h3>
+<p>Complete cryptographic security proof, machine-checked refinement, authenticated Bitcoin prevout, actual Bitcoin consensus validation, independently performed reproduction and peer review remain unestablished. No deployed Bitcoin security improvement, novel primitive or investment claim is made.</p>
+<p><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/f64a6d590c8f2e5be0f52ca4e4ea65da9fcff6f3/C1-PQL-R3-ROADMAP.md">Thirty-round research roadmap</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/f64a6d590c8f2e5be0f52ca4e4ea65da9fcff6f3/RESEARCH-INDEX.md">Research index at the recorded snapshot</a></p>
+</section>
+<section id="review">
+<h2>Challenge the research</h2>
+<p>Cryptographers, mathematicians, formal-methods researchers and Bitcoin developers: a single reproducible counterexample, missing assumption, correction or relevant prior-art reference is useful. Negative findings are welcome.</p>
+<ul>
+<li>Inspect the source and verify the stated hashes before running experiments.</li>
+<li>Use an isolated offline environment and synthetic keys only.</li>
+<li>Report the commit, tool versions, method, expected and observed behavior, and limitations.</li>
+</ul>
+<p><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5">Independent review invitation — Issue #5</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/218a1d998cb83099d14675d44ed79110f03e4981/CONTRIBUTING.md">Contribution guidance</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/218a1d998cb83099d14675d44ed79110f03e4981/CITATION.md">Citation guidance</a></p>
+</section>
+<section id="de" lang="de">
+<h2>Deutscher Forschungsüberblick</h2>
+<p>Die öffentliche Forschung untersucht mathematisch beschreibbare Autorisierungspfade und kryptografische Migration für mögliche zukünftige Bitcoin-Protokolle. Ein Laborprototyp verbindet eine eingeschränkte Policy-Sprache mit Post-Quantum-Signaturen und synthetischen Kontextdaten. Kryptografische Gültigkeit allein ist keine hinreichende Autorisierung.</p>
+<p>Die berichteten Tests gelten nur für die definierten Laborfälle. Vollständige Sicherheitsbeweise, tatsächliche Bitcoin-Konsensvalidierung und unabhängige Reproduktion stehen aus.</p>
+<p><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/218a1d998cb83099d14675d44ed79110f03e4981/RESEARCH-BRIEF.md">Forschungsüberblick lesen</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5">Fachliche Rückmeldung einreichen</a></p>
+</section>
+</main>
+<footer><p>Public exploratory research collection, not affiliated with Bitcoin Core. No new license grant. This page contains no scripts, embedded third-party media or visitor-tracking code. Hosting-provider data processing is separate. Evidence snapshot: 9 December 2026. <a href="https://github.com/Xoland82/bitcoin-post-quantum-research">Source repository</a>.</p></footer>
+</body>
+</html>
