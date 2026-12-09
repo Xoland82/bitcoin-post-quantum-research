@@ -1,0 +1,17 @@
+{
+  "sympy": "1.14.0",
+  "scope": "finite propositional implications with assumed freshness; not cryptographic or machine-checked reduction",
+  "checks": {
+    "mode1_no_survivor_forgery": true,
+    "mode1_family_outage": true,
+    "mode1_same_family_only": true,
+    "mode2_no_survivor_forgery": true,
+    "mode2_family_outage": true,
+    "mode2_same_family_only": true,
+    "mode3_no_survivor_forgery": true,
+    "mode3_family_outage": true,
+    "mode3_same_family_only": true
+  },
+  "total": 9,
+  "mismatches": 0
+}

@@ -49,3 +49,7 @@ Independent reviewers are invited to challenge the assumptions and reproduce the
 
 - [Round 22: key and policy commitment precursor](round22/README.md) — bounded record and digest fixtures executed; cryptographic proof and consensus opening verifier remain open.
 - [Conditional extension 51–80](ROADMAP-51-80.md) — thirty additional planned research tasks, subject to the round 50 conclusion. Rounds 23–50 remain the execution priority.
+
+## Consolidated validation 23–50
+
+- [Validation dossier, all 28 open roadmap dispositions](validation-23-50/README.md): actual offline PQ signatures, conditional reduction, bounded SAT checks, prior replay, prior-art comparison and direct-mapping rejection. Round 50 result indeterminate for Bitcoin security; extension 51–80 remains gated.

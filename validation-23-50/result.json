@@ -1,0 +1,34 @@
+{
+  "python": "3.13.5",
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "scope": "offline generated lab keys; hypothetical record; no Bitcoin node",
+  "policy_record_bytes": 4027,
+  "commitment_bytes": 96,
+  "signature_bytes": [
+    3309,
+    16224
+  ],
+  "test_counts": {
+    "parser_roundtrip": 7,
+    "valid_pair": 7,
+    "missing_signature": 7,
+    "wrong_policy": 7,
+    "spent_reference": 7,
+    "wrong_reference": 7,
+    "swapped_signatures": 7,
+    "wrong_key": 14,
+    "changed_signature": 14,
+    "short_signature": 14,
+    "changed_message": 14,
+    "positive_after_negative": 14,
+    "second_intent": 7,
+    "history_mix_1": 7,
+    "history_mix_2": 7,
+    "semantic_field_binding": 140,
+    "malformed_parser": 1554,
+    "cross_path_reuse": 7,
+    "surviving_slot_implication": 112
+  },
+  "total_checks": 1953,
+  "mismatches": 0
+}
