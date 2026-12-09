@@ -66,3 +66,5 @@ Independent reviewers are invited to challenge the assumptions and reproduce the
 - [C1-04–05 anchored reference and commitment obligations](c1-validation-04-05/README.md) — bounded reference/signature checks and conditional binding argument; no actual consensus or cryptographic proof closure.
 
 - [C1-L01 mathematical authorization DSL and follow-on gates](c1-policy-language/README.md) — bounded compiler/evaluator checks; no new consensus rules or established novelty.
+
+- [C1-L02–L07 consolidated language validation](c1-language-validation/README.md) — executed cross-language evaluator and real policy-bound lab signatures; full consensus and independent validation open.

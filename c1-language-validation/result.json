@@ -1,0 +1,23 @@
+{
+  "python": "3.13.5",
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "gcc": "14.2.0",
+  "scope": "offline bounded policy semantics and lab signatures",
+  "checks": {
+    "cross_language": 4096,
+    "mandatory_family": 240,
+    "monotonicity": 1215,
+    "valid_pair": 4,
+    "wrong_intent": 4,
+    "wrong_root": 4,
+    "wrong_policy": 4,
+    "spent": 4,
+    "missing_signature": 4,
+    "wrong_path": 4,
+    "changed_signature": 4,
+    "changed_opening": 4,
+    "disallowed_pair": 1
+  },
+  "total": 5588,
+  "mismatches": 0
+}
