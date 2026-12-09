@@ -1,0 +1,23 @@
+{
+  "python": "3.13.5",
+  "scope": "synthetic integer allocations; no Bitcoin execution",
+  "transaction_cases": 4549,
+  "feasible_allocations": 18563,
+  "interval_checks": 13647,
+  "ambiguous_target_cases": 2937,
+  "split_merge_control": {
+    "cohort": 4,
+    "independent_child_upper_sum": 8,
+    "joint_upper": 4,
+    "two_step_histories": 8,
+    "target_interval": [
+      0,
+      3
+    ],
+    "merged_interval": [
+      3,
+      4
+    ]
+  },
+  "mismatches": 0
+}
