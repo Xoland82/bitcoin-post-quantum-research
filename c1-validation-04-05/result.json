@@ -1,0 +1,22 @@
+{
+  "python": "3.13.5",
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "scope": "synthetic pinned-view and separate real signature checks; not Bitcoin validation",
+  "checks": {
+    "old_valid": 1,
+    "current_valid": 1,
+    "stale_view": 1,
+    "spent_current": 1,
+    "wrong_parent": 1,
+    "wrong_outpoint": 1,
+    "view_mutation": 118,
+    "parent_inconsistency": 2,
+    "self_anchor_control": 1,
+    "valid_signature": 2,
+    "changed_signed_field": 22,
+    "valid_after_negative": 2,
+    "tree_fixture_equality": 6561
+  },
+  "total": 6714,
+  "mismatches": 0
+}

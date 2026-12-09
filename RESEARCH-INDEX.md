@@ -62,3 +62,5 @@ Independent reviewers are invited to challenge the assumptions and reproduce the
 
 - [C1-02–03 laboratory opening and hybrid verifier](c1-validation-02-03/README.md) — executed bounded checks.
 - [C1-02–13 validation chain](C1-VALIDATION-ROADMAP.md) — open remediation gates; no admission to 51–80.
+
+- [C1-04–05 anchored reference and commitment obligations](c1-validation-04-05/README.md) — bounded reference/signature checks and conditional binding argument; no actual consensus or cryptographic proof closure.
