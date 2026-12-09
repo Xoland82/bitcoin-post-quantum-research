@@ -1,5 +1,7 @@
 # Bitcoin Post-Quantum Research
 
+[Public research website](https://xoland82.github.io/bitcoin-post-quantum-research/) · [Independent review invitation](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5)
+
 **Exploratory research on post-quantum cryptography, mathematical authorization, formal verification and prospective Bitcoin consensus design.**
 
 How can Bitcoin transaction authorization retain meaningful security guarantees across cryptographic migration, hybrid signatures and recovery paths? This public research collection investigates that question through explicit assumptions, finite models and reproducible offline laboratory artifacts.
