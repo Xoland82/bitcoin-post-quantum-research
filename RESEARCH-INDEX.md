@@ -44,3 +44,8 @@ Independent reviewers are invited to challenge the assumptions and reproduce the
 
 - [Round 21: unified candidate and threat model](round21/README.md) — bounded policy experiment executed; concrete protocol proof open.
 - [Sequential research roadmap 21–50](ROADMAP-21-50.md) — remaining research tasks and evidence gates, not completed results.
+
+## Round 22 and conditional extension
+
+- [Round 22: key and policy commitment precursor](round22/README.md) — bounded record and digest fixtures executed; cryptographic proof and consensus opening verifier remain open.
+- [Conditional extension 51–80](ROADMAP-51-80.md) — thirty additional planned research tasks, subject to the round 50 conclusion. Rounds 23–50 remain the execution priority.
