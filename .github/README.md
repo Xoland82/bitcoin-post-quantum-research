@@ -37,3 +37,7 @@ No complete cryptographic security proof, machine-checked proof of the integrate
 The repository is a publicly accessible research collection; no new license grant is specified here. This is not a Bitcoin Core project, BIP submission, wallet or investment product.
 
 Historical evidence remains preserved: the root [README](../README.md) and [SHA256SUMS](../SHA256SUMS) describe the original rounds 01–12 snapshot.
+
+## Research manuscript (draft)
+
+[Read the English C1-PQL manuscript draft](../research-paper/C1-PQL-MANUSCRIPT-DRAFT.md) — finite policy derivations, archived laboratory evidence, limitations and open validation questions. Not peer reviewed or formally submitted.
