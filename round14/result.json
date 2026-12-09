@@ -1,0 +1,13 @@
+{
+  "python": "3.13.5",
+  "scope": "synthetic one-input canonical records; no Bitcoin serialization or cryptography",
+  "intents": 384,
+  "distinct_encodings": 384,
+  "roundtrips": 384,
+  "truncated_records_rejected": 13120,
+  "trailing_records_rejected": 768,
+  "context_comparisons": 147456,
+  "binding_comparisons": 147456,
+  "invalid_semantic_records_rejected": 8,
+  "mismatches": 0
+}
