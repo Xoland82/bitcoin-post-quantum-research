@@ -1,0 +1,25 @@
+# Bitcoin research round 17: constrained prefix transitions and migration persistence
+
+2026-12-09 | Research note 07 | [Research issue #1](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/1)
+
+## Question and analytical result
+
+Continue rounds 04–08 and 15–16 by distinguishing an observed migration inclusion from a migration that persists across all admitted future transitions. For a finite graph with nonempty successor sets T(s) and target I (migration included), define K as the greatest fixed point of X -> I intersect {s: T(s) is a subset of X}. Membership in K is equivalent to remaining inside I on every admitted path, by induction and elimination of states with a reachable non-target state. This is a standard universal safety invariant, not a new cryptographic primitive. An irreversible external retirement decision predicated on persistent inclusion requires evidence of the persistence premise (and separate security, recovery and authorization conditions). A probabilistic common-prefix guarantee is not identical to this deterministic invariant.
+
+The toy state is (height h, inclusion height m), where m=0 denotes absence. Height cap 6, hypothetical activation at height 2, one migration allowed per prefix, no competing spends. Transitions permit stutter, extension with or without first inclusion when admitted, and prefix truncation of at most r blocks per step, never below a fixed floor f. A nonzero m is retained only if it remains in the shortened prefix. Block identities, actual fork replacement, chainwork, activation mechanisms, cryptography and network timing are not modeled. Truncations are abstract prefix transitions, not evidence that these are valid or likely active-chain histories in Bitcoin. Each graph includes all admissible starting tuples, potentially from different anchor histories; no single common initial prefix is claimed.
+
+In this model, inclusion is persistent iff m>0 and (r=0 or m<=f). Proof: extensions and stutter preserve inclusion; the floor protects any included migration at or below it. If r>=1 and m>f, successive permitted one-block truncations can reach height m-1 and remove inclusion. This shows a per-transition rollback bound does not imply a bound on cumulative loss of the original prefix. The fixed floor is an assumed, permanent prefix restriction, not a Bitcoin checkpoint proposal, not a validated finality mechanism, and not justified by height alone.
+
+## Executed finite checks
+
+Python 3.13.5 standard library, assertions enabled. Seven floor values 0..6 and three rollback limits 0..2 produce 21 graph configurations, 339 graph-state cases and 864 directed edges including self loops. Compared greatest-fixed-point membership, forward breadth-first reachability of a nonincluded state and the analytical condition. All 339 comparisons agree; 255 included graph-state cases, 155 persistent and 100 nonpersistent; 32 cases with at least three confirmations but no deterministic persistence. Graph-state counts overlap between configurations; they are not empirical frequencies or risk probabilities. For example, (h,m)=(4,2) has three confirmations; with r=1 and f=0, the trace (4,2),(3,2),(2,2),(1,0) loses inclusion in three transitions. With f=2 this specific loss is unreachable in the model. This trace is a defensive abstract counterexample to an inference rule, not an actual reorganization or attack. No liveness guarantee: stutter is allowed. All assertions passed; second run byte-identical. Same-author checks sharing the abstraction, not independent replication. Run python check.py, compare with result.json and verify SHA256SUMS.
+
+## Primary sources and limitations
+
+Scoped search excerpts retrieved 2026-12-09:
+- https://doi.org/10.1007/978-3-662-46803-6_10 (Bitcoin Backbone, common prefix and chain quality under explicit network/adversary assumptions).
+- https://link.springer.com/article/10.1007/s00145-024-09493-7 (composable ledger, probabilistic common prefix).
+- https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki (draft migration/sunset; proposed block-height stages, not activation evidence).
+- https://bitcoincore.org/en/doc/32.0.0/rpc/wallet/gettransaction/ (wallet confirmation/conflict status; versioned documentation).
+- https://developer.bitcoin.org/reference/rpc/getchaintips.html (active chain and alternative tips; explanatory reference).
+Earlier pinned implementation inspection in round 16 remains scoped historical evidence; no new build, actual consensus execution, empirical reorganization analysis, full paper review or independent proof here. No actual signatures, keys, wallets, live funds or network interactions in the model. No claim of Bitcoin defect, absolute finality, new primitive or improved security. Next: define observable migration coverage and explicit probabilistic common-prefix assumptions, then link retirement eligibility to authenticated policy, recovery and real ledger evidence. Do not equate observed confirmation count with permanent finality.

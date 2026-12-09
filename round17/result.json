@@ -1,0 +1,224 @@
+{
+  "python": "3.13.5",
+  "scope": "finite synthetic prefix transitions; no Bitcoin execution",
+  "height_cap": 6,
+  "activation_height": 2,
+  "graphs": 21,
+  "state_comparisons": 339,
+  "edge_count": 864,
+  "included_state_cases": 255,
+  "stable_state_cases": 155,
+  "depth3_but_not_stable": 32,
+  "example_trace": [
+    [
+      4,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "example_loss_distance": 3,
+  "anchored_loss_distance": null,
+  "mismatches": 0,
+  "graphs_detail": [
+    {
+      "floor": 0,
+      "rollback_per_step": 0,
+      "states": 22,
+      "edges": 43,
+      "included": 15,
+      "stable": 15,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 0,
+      "rollback_per_step": 1,
+      "states": 22,
+      "edges": 64,
+      "included": 15,
+      "stable": 0,
+      "depth3_but_not_stable": 6
+    },
+    {
+      "floor": 0,
+      "rollback_per_step": 2,
+      "states": 22,
+      "edges": 84,
+      "included": 15,
+      "stable": 0,
+      "depth3_but_not_stable": 6
+    },
+    {
+      "floor": 1,
+      "rollback_per_step": 0,
+      "states": 21,
+      "edges": 41,
+      "included": 15,
+      "stable": 15,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 1,
+      "rollback_per_step": 1,
+      "states": 21,
+      "edges": 61,
+      "included": 15,
+      "stable": 0,
+      "depth3_but_not_stable": 6
+    },
+    {
+      "floor": 1,
+      "rollback_per_step": 2,
+      "states": 21,
+      "edges": 79,
+      "included": 15,
+      "stable": 0,
+      "depth3_but_not_stable": 6
+    },
+    {
+      "floor": 2,
+      "rollback_per_step": 0,
+      "states": 20,
+      "edges": 38,
+      "included": 15,
+      "stable": 15,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 2,
+      "rollback_per_step": 1,
+      "states": 20,
+      "edges": 56,
+      "included": 15,
+      "stable": 5,
+      "depth3_but_not_stable": 3
+    },
+    {
+      "floor": 2,
+      "rollback_per_step": 2,
+      "states": 20,
+      "edges": 71,
+      "included": 15,
+      "stable": 5,
+      "depth3_but_not_stable": 3
+    },
+    {
+      "floor": 3,
+      "rollback_per_step": 0,
+      "states": 18,
+      "edges": 33,
+      "included": 14,
+      "stable": 14,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 3,
+      "rollback_per_step": 1,
+      "states": 18,
+      "edges": 48,
+      "included": 14,
+      "stable": 8,
+      "depth3_but_not_stable": 1
+    },
+    {
+      "floor": 3,
+      "rollback_per_step": 2,
+      "states": 18,
+      "edges": 59,
+      "included": 14,
+      "stable": 8,
+      "depth3_but_not_stable": 1
+    },
+    {
+      "floor": 4,
+      "rollback_per_step": 0,
+      "states": 15,
+      "edges": 26,
+      "included": 12,
+      "stable": 12,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 4,
+      "rollback_per_step": 1,
+      "states": 15,
+      "edges": 37,
+      "included": 12,
+      "stable": 9,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 4,
+      "rollback_per_step": 2,
+      "states": 15,
+      "edges": 43,
+      "included": 12,
+      "stable": 9,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 5,
+      "rollback_per_step": 0,
+      "states": 11,
+      "edges": 17,
+      "included": 9,
+      "stable": 9,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 5,
+      "rollback_per_step": 1,
+      "states": 11,
+      "edges": 23,
+      "included": 9,
+      "stable": 8,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 5,
+      "rollback_per_step": 2,
+      "states": 11,
+      "edges": 23,
+      "included": 9,
+      "stable": 8,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 6,
+      "rollback_per_step": 0,
+      "states": 6,
+      "edges": 6,
+      "included": 5,
+      "stable": 5,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 6,
+      "rollback_per_step": 1,
+      "states": 6,
+      "edges": 6,
+      "included": 5,
+      "stable": 5,
+      "depth3_but_not_stable": 0
+    },
+    {
+      "floor": 6,
+      "rollback_per_step": 2,
+      "states": 6,
+      "edges": 6,
+      "included": 5,
+      "stable": 5,
+      "depth3_but_not_stable": 0
+    }
+  ]
+}
