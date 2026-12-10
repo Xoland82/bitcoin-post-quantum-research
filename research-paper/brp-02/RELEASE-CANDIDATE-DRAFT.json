@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "proposed_tag": "v0.1.0-research",
+  "tag_type": "annotated",
+  "tag_message": "C1-PQL bounded exploratory research — rights-cleared snapshot only",
+  "candidate_source_commit": "a6643817e7daf56a9bc28a5e495850b59a799aff",
+  "approved_target_commit": null,
+  "tag_created": false,
+  "release_created": false,
+  "draft": true,
+  "prerelease": true,
+  "make_latest": false,
+  "rights_cleared": 0,
+  "release_authorized": false,
+  "notes": "Candidate source tree includes held/excluded files; never tag it for release merely because technical checks passed. GitHub adds source ZIP/TAR for the entire tagged tree. Use a reviewed release-specific tree or a separately curated Zenodo deposit."
+}

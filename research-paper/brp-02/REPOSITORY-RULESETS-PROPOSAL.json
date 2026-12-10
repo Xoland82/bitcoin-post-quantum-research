@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "status": "PROPOSED_NOT_APPLIED",
+  "repository": "Xoland82/bitcoin-post-quantum-research",
+  "tag_ruleset": {
+    "name": "BRP-02-release-tag-protection",
+    "target": "tag",
+    "enforcement": "disabled",
+    "conditions": {
+      "ref_name": {
+        "include": [
+          "~ALL"
+        ],
+        "exclude": []
+      }
+    },
+    "rules": [
+      {
+        "type": "creation"
+      },
+      {
+        "type": "update"
+      },
+      {
+        "type": "deletion"
+      },
+      {
+        "type": "non_fast_forward"
+      }
+    ],
+    "bypass_actors": [],
+    "activation_condition": "Owner reviews exact bypass actors and no unintended tag creation. No automation bypass by default. Verify active state and safe denial on a disposable non-release pattern."
+  },
+  "branch_ruleset": {
+    "name": "BRP-02-main-history-protection",
+    "target": "branch",
+    "enforcement": "disabled",
+    "conditions": {
+      "ref_name": {
+        "include": [
+          "refs/heads/main"
+        ],
+        "exclude": []
+      }
+    },
+    "rules": [
+      {
+        "type": "deletion"
+      },
+      {
+        "type": "non_fast_forward"
+      }
+    ],
+    "bypass_actors": [],
+    "activation_condition": "Review active automation behavior; do not require PR, status checks, signed commits or restrict normal fast-forward updates without separate migration test."
+  },
+  "notes": "Policy templates, not an applied configuration. Repository admin review required. Do not add broad bypass permissions. Rule protection does not independently block publication of releases on existing tags."
+}
