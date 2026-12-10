@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hybrid signature authorization and message freshness — C1-PQL R3-10 | Bitcoin Post-Quantum Research</title>
+<meta name="description" content="A bounded mathematical study of message freshness and uncorrupted signature components in a synthetic post-quantum authorization model, with source code, counterexamples and limitations.">
+<link rel="canonical" href="https://xoland82.github.io/bitcoin-post-quantum-research/research/authorization-freshness.html">
+<meta property="og:url" content="https://xoland82.github.io/bitcoin-post-quantum-research/research/authorization-freshness.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hybrid signature authorization and message freshness — C1-PQL R3-10">
+<meta property="og:description" content="A bounded mathematical study of message freshness and uncorrupted signature components in a synthetic post-quantum authorization model, with source code, counterexamples and limitations.">
+<meta name="twitter:card" content="summary">
+<style>
+:root{color-scheme:light dark;--bg:#f7f9fc;--surface:#fff;--fg:#152238;--muted:#46566c;--border:#ccd6e2;--link:#075985;--accent:#0f766e}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1420;--surface:#151f2d;--fg:#f0f5fb;--muted:#b7c5d6;--border:#39485b;--link:#85d4ff;--accent:#70dfcd}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,sans-serif}
+main,header,footer{max-width:980px;margin:auto;padding:1.6rem clamp(1rem,5vw,3rem)}header{padding-top:3rem;padding-bottom:1rem}
+h1,h2,h3{line-height:1.2;letter-spacing:-.02em}h1{font-size:clamp(2rem,6vw,3.8rem);margin:.5rem 0 1rem}h2{font-size:1.5rem;margin-top:0}h3{font-size:1.05rem}
+p{max-width:75ch}a{color:var(--link);text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+.eyebrow{font-size:.85rem;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.lead{font-size:1.2rem;color:var(--muted)}section{margin-bottom:1.3rem;padding:1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1rem}
+.metric{font-size:1.9rem;font-weight:700;line-height:1.2}.small,footer{color:var(--muted);font-size:.9rem}
+code{font-size:1rem;overflow-wrap:anywhere}ul{padding-left:1.2rem}li+li{margin-top:.4rem}
+</style>
+</head>
+<body>
+<header>
+<p class="eyebrow">Research note · 10 December 2026 · Conditional / bounded model</p>
+<h1>Hybrid signature authorization and message freshness</h1>
+<p class="lead">Why the presence of an uncorrupted signing key is not enough to establish a fresh-message forgery reduction.</p>
+<nav aria-label="Research navigation"><a href="../../">Research home</a><a href="#method">Method</a><a href="#results">Results</a><a href="#limitations">Limitations</a><a href="#de" lang="de">Deutsch</a></nav>
+</header>
+<main>
+<section>
+<h2>Question and mathematical result</h2>
+<p>In a four-slot synthetic authorization policy, each selected path requires a signature from both families. Let E be the set of selected paths, C the statically corrupted slots, and Q(M) the slots previously queried on the exact message M.</p>
+<p>Every eligible path contains a fresh, uncorrupted component if and only if no selected path is a subset of C ∪ Q(M). This follows from the set identity: a path is not a subset of a set precisely when it contains an element outside that set.</p>
+<p>Under further explicit simulation, key-generation, signing-interface and protocol assumptions, this condition supports a conditional reduction to component fresh-message unforgeability. The shared protocol premises and concrete security bounds remain unproved.</p>
+</section>
+<section id="method">
+<h2>Method and reproduction</h2>
+<p>The finite experiment enumerates 15 nonempty selectors and all pairs of four-bit corruption and prior-message masks. It compares related Boolean formulations of the path condition and the context-level guarantee. Both formulations share authorship. The experiment ran in an isolated ECMAScript tool runtime; the runtime version was not exposed.</p>
+<p>Inspect the pinned source before execution. The standalone wrapper supports offline replay with <code>node experiment.js</code> in an already available environment; use no real keys, funds or live systems.</p>
+<p><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-10/README.md">Full mathematical report</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-10/experiment.js">Executable source</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-10/result.json">Recorded JSON result</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-09/README.md">Quantum oracle model</a></p>
+</section>
+<section id="results">
+<h2>Recorded finite-model results</h2>
+<div class="grid"><div><div class="metric">15,360</div>Path comparisons</div><div><div class="metric">3,840</div>Context comparisons</div><div><div class="metric">0</div>Model-check deviations</div></div>
+<p>Among 8,192 selected-edge cases, 3,584 had a fresh uncorrupted component and 4,608 did not. In 2,560 cases the edge was not fully corrupted but lacked a fresh uncorrupted component owing to prior-message queries. These are counts of enumerated cases, not probabilities.</p>
+</section>
+<section id="limitations">
+<h2>Limits and independent review</h2>
+<p>No signature or quantum-hardware experiment, machine-checked proof, independent replication, actual Bitcoin consensus validation or deployed security improvement was established. No new cryptographic primitive is claimed. The result is a scoped mathematical observation and conditional argument in an exploratory model.</p>
+<p>We welcome a reproducible counterexample, a correction to the reduction, or independent execution of the finite experiment. <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5">Independent review invitation</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/main/RESEARCH-PRINCIPLES.md">Research principles</a>.</p>
+<h3>Reference</h3>
+<p>Bitcoin Post-Quantum Research, maintained under GitHub account Xoland82. “C1-R3-10 — Conditional hybrid extraction and freshness.” 10 December 2026. Commit <code>a75095c2fe9eb6b34cee1b1a02d153832011207a</code>. <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/tree/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-10">Immutable artifact</a>. <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/main/CITATION.md">Citation guidance</a>. Not a peer-reviewed journal publication or DOI.</p>
+</section>
+<section id="de" lang="de">
+<h2>Deutsche Zusammenfassung</h2>
+<p>Ein unkompromittierter Schlüssel allein genügt nicht für eine Sicherheitsreduktion auf die Fälschung einer neuen Nachricht. Auf jedem zulässigen Pfad muss mindestens eine benötigte, unkompromittierte Signaturkomponente für die exakte Nachricht frisch sein. Der bedingte mathematische Beweis und 19.200 endliche Modellvergleiche sind veröffentlicht. Ein vollständiger kryptografischer Sicherheitsnachweis, eine unabhängige Reproduktion und die Bitcoin-Konsensvalidierung stehen aus.</p>
+<p>Wissenschaftliche Qualität vor Geschwindigkeit. Beweise vor Behauptungen. Tragfähige Lösungen vor bloßen Theorien.</p>
+</section>
+</main>
+<footer><p>Public exploratory research, not affiliated with Bitcoin Core. No new license grant. No scripts or tracking code. <a href="https://github.com/Xoland82/bitcoin-post-quantum-research">Source repository</a>.</p></footer>
+</body>
+</html>

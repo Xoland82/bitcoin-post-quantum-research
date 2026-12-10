@@ -38,6 +38,8 @@ C1-PQL is a restricted experimental authorization notation, not a deployed Bitco
 
 [R3 roadmap](../C1-PQL-R3-ROADMAP.md) · [R4 roadmap](../C1-PQL-R4-ROADMAP.md) · [R5 roadmap](../C1-PQL-R5-ROADMAP.md) · [R6 roadmap](../C1-PQL-R6-ROADMAP.md) · [R7 roadmap](../C1-PQL-R7-ROADMAP.md) · [R8 roadmap](../C1-PQL-R8-ROADMAP.md)
 
+[Read the dedicated research note on hybrid signature authorization and message freshness](https://xoland82.github.io/bitcoin-post-quantum-research/research/authorization-freshness.html) — public HTML summary with pinned experimental artifacts and limitations.
+
 ## Independent review wanted
 
 Cryptographers, mathematicians, formal-methods researchers and Bitcoin developers are invited to test the assumptions and reproduce the published artifacts. Start with [Issue #5](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5), which identifies a pinned revision and concrete falsification questions.
