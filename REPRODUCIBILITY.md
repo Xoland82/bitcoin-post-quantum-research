@@ -12,3 +12,7 @@
 | [R3-10](https://github.com/Xoland82/bitcoin-post-quantum-research/tree/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-10) | finite ECMAScript model | source and JSON; runtime version absent; same-author checks |
 
 Reproduction is voluntary, offline, after source inspection, using already available qualified tools. No real assets or external targets. Follow the original version-specific instructions. A successful integrity check is not execution or proof of correctness. A differing result is evidence to investigate, not to discard.
+
+## S1 executable replay (2026-12-10)
+
+Review the two pinned synthetic scripts before running. On an already available Node runtime from the repository root, run `node tools/check-s1-replay.cjs`. This check binds the exact source and archived JSON blobs for [S1-01](c1-pql-s1/round-01/README.md) and [S1-02](c1-pql-s1/round-02/README.md), compares all parsed result fields and reports runtime and SHA-256. Run offline where possible; the checker itself does not enforce network isolation. See [scope and limitations](research-paper/BRP-03-REPRODUCIBILITY-AND-PUBLICATION-REVIEW-20261210.md). CI replay is not independent replication. Historical integrity manifests remain unchanged.

@@ -131,3 +131,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 
 - [Bounded state identity experiment](c1-pql-s1/round-02/README.md): 29184 finite comparisons, 0 mismatches, fourteen malformed/ambiguous controls denied, eight deliberate defects detected. Trusted state and verifier premises assumed; no integrated cryptographic proof.
 - [Consolidated continuation and open gates](research-paper/CONTINUATION-AND-OPEN-GATES-20261210.md).
+
+## BRP-03 reproducibility follow-up
+
+- [Publication and replay review](research-paper/BRP-03-REPRODUCIBILITY-AND-PUBLICATION-REVIEW-20261210.md) — fixed S1-01/02 executable regression checks added to existing CI; actual run evidence separate. Atom feed updated without rewriting historical entries.

@@ -29,4 +29,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [S1-02 state identity and scope binding](c1-pql-s1/round-02/README.md), executed finite relation comparison and negative controls; [continuation and open gates](research-paper/CONTINUATION-AND-OPEN-GATES-20261210.md). No new license or formal release.
 
+- 2026-12-10: [S1 replay and discoverability review](research-paper/BRP-03-REPRODUCIBILITY-AND-PUBLICATION-REVIEW-20261210.md); fixed-scope CI replay, reproduction instructions and Atom events. No new numbered research result or license.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.
