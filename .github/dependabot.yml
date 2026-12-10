@@ -1,0 +1,11 @@
+# BRP-02 - Supply Chain Security
+# Preserve research reproducibility and review dependency changes.
+
+version: 2
+
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
