@@ -1,0 +1,12 @@
+# Research publication changelog
+
+Selected dated public snapshots (not a complete Git history; not a release or security certification).
+
+- 2026-12-09: [Revision 2 bounded validation](https://github.com/Xoland82/bitcoin-post-quantum-research/tree/f64a6d590c8f2e5be0f52ca4e4ea65da9fcff6f3/c1-pql-validation-r2); same-author summary replay reported.
+- 2026-12-10: [R3-09/10](https://github.com/Xoland82/bitcoin-post-quantum-research/tree/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3): conditional game and reduction, finite model code/results.
+- 2026-12-10: [research principles](https://github.com/Xoland82/bitcoin-post-quantum-research/commit/c6b0dc71453db61841bbe11981623bd6fc54c3df): bilingual methodology.
+- 2026-12-10: [research navigation](https://github.com/Xoland82/bitcoin-post-quantum-research/commit/b6bcd9c42b658ba4ffc5bbdf11b054d5dfb4912d): R3–R8 roadmap links.
+- 2026-12-10: [dedicated research note](https://github.com/Xoland82/bitcoin-post-quantum-research/commit/d0f62453e954d27695d29ccd96d3b3e40d4d5dcb), [navigation correction](https://github.com/Xoland82/bitcoin-post-quantum-research/commit/00920ebc844b4512c3bee81f836066bd3116496e).
+- 2026-12-10: BRP-01 citation, evidence, reproducibility, security and website documentation package. See [BRP-01 status](BRP-01-STATUS.md).
+
+Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.

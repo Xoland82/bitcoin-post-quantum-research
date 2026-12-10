@@ -1,0 +1,102 @@
+{
+  "snapshot": "00920ebc844b4512c3bee81f836066bd3116496e",
+  "date": "2026-12-10",
+  "scope": "Selected R2 and R3 reports, not a complete historical research audit",
+  "claims": [
+    {
+      "id": "R2",
+      "status": "BOUNDED",
+      "claim": "6,271 reported checks per run; three same-author runs",
+      "path": "c1-pql-validation-r2/README.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "No full security proof, authenticated ledger or independent replay"
+    },
+    {
+      "id": "R3-01",
+      "status": "BOUNDED",
+      "claim": "Historical same-author replay recorded in roadmap",
+      "path": "C1-PQL-R3-ROADMAP.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "Not repeated for this audit"
+    },
+    {
+      "id": "R3-02",
+      "status": "PARTIAL",
+      "claim": "Typed grammar candidate; encoder/parser mismatch",
+      "path": "c1-pql-r3/round-02/README.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "Manual source inspection; no fresh executable test"
+    },
+    {
+      "id": "R3-03",
+      "status": "BOUNDED",
+      "claim": "Restricted-domain inverse; 70,370 reported expectations",
+      "path": "c1-pql-r3/round-03/README.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "Exact transcribed harness not publicly retained"
+    },
+    {
+      "id": "R3-04",
+      "status": "BOUNDED",
+      "claim": "60 reported pair cases, 200 expectations",
+      "path": "c1-pql-r3/round-04/README.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "Fresh keys per shard; synthetic state"
+    },
+    {
+      "id": "R3-05",
+      "status": "BOUNDED/PARTIAL",
+      "claim": "80 reported checks; 24 substituted contexts rejected",
+      "path": "c1-pql-r3/round-05/README.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "Guard rejection not general algorithm-confusion proof"
+    },
+    {
+      "id": "R3-06",
+      "status": "BOUNDED/PARTIAL",
+      "claim": "11,726 reported checks; finite tree comparisons",
+      "path": "c1-pql-r3/round-06/README.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "Not collision-resistance or full-output proof"
+    },
+    {
+      "id": "R3-07",
+      "status": "BOUNDED/CONDITIONAL",
+      "claim": "Membership-only sufficiency rejected in finite abstract model",
+      "path": "c1-pql-r3/round-07/README.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "Not a Bitcoin exploit or independent oracle"
+    },
+    {
+      "id": "R3-08",
+      "status": "CONDITIONAL",
+      "claim": "Structural commitment implication; syntactic injectivity rejected",
+      "path": "c1-pql-r3/round-08/README.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "No quantitative protocol bound"
+    },
+    {
+      "id": "R3-09",
+      "status": "CONDITIONAL",
+      "claim": "Classical signing-interface quantum adversary game",
+      "path": "c1-pql-r3/round-09/README.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "No component proof audit"
+    },
+    {
+      "id": "R3-10",
+      "status": "CONDITIONAL/BOUNDED",
+      "claim": "Freshness condition and 19,200 finite model comparisons",
+      "path": "c1-pql-r3/round-10/README.md",
+      "revision": "00920ebc844b4512c3bee81f836066bd3116496e",
+      "limit": "No crypto experiment, formal checker or independent reproduction"
+    }
+  ],
+  "open": [
+    "Complete protocol security proof",
+    "Independent replication",
+    "Machine-checked implementation refinement",
+    "Bitcoin consensus validation",
+    "Actual deployed security improvement"
+  ]
+}

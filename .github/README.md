@@ -63,3 +63,7 @@ Historical evidence remains preserved: the root [README](../README.md) and [SHA2
 ## Research manuscript (draft)
 
 [Read the English C1-PQL manuscript draft](../research-paper/C1-PQL-MANUSCRIPT-DRAFT.md) — finite policy derivations, archived laboratory evidence, limitations and open validation questions. Not peer reviewed or formally submitted.
+
+## Research infrastructure
+
+[Research library](https://xoland82.github.io/bitcoin-post-quantum-research/research/index.html) · [German overview](https://xoland82.github.io/bitcoin-post-quantum-research/de/index.html) · [Atom feed](https://xoland82.github.io/bitcoin-post-quantum-research/feed.xml) · [Citation metadata](../CITATION.cff) · [Claim evidence](../CLAIM-EVIDENCE.md) · [Reproducibility](../REPRODUCIBILITY.md) · [Counterexamples](../COUNTEREXAMPLES.md) · [Security](../SECURITY.md) · [BRP-01 status](../BRP-01-STATUS.md).

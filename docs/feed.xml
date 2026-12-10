@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Bitcoin Post-Quantum Research</title><id>https://xoland82.github.io/bitcoin-post-quantum-research/feed.xml</id><updated>2026-12-10T00:00:00Z</updated>
+<link rel="self" href="https://xoland82.github.io/bitcoin-post-quantum-research/feed.xml"/><link href="https://xoland82.github.io/bitcoin-post-quantum-research/"/>
+<author><name>Bitcoin Post-Quantum Research (Xoland82)</name></author>
+<entry><title>C1-PQL R3-10: Conditional hybrid extraction and freshness</title><id>https://github.com/Xoland82/bitcoin-post-quantum-research/tree/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-10</id><updated>2026-12-10T00:00:00Z</updated><link href="https://xoland82.github.io/bitcoin-post-quantum-research/research/authorization-freshness.html"/><summary>Conditional mathematical argument and bounded finite model checks; no complete cryptographic security proof or independent reproduction.</summary></entry>
+</feed>

@@ -1,0 +1,7 @@
+# Security and responsible reporting
+
+This repository is exploratory research, not a wallet, supported production library or Bitcoin Core project. No production security or response-time guarantee is made.
+
+For non-sensitive mathematical counterexamples or synthetic reproducibility issues use [the research review issue](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5) or the scientific review issue template. For a potentially sensitive vulnerability, use GitHub's private vulnerability reporting **if enabled** at [Security](https://github.com/Xoland82/bitcoin-post-quantum-research/security). Its enabled state has not been verified. If unavailable, open a minimal issue asking for a private reporting channel, without vulnerability details or sensitive data. Wait for a suitable private channel before transmitting sensitive information.
+
+Never submit secrets, wallet material, personal data or live-target exploit details. Testing is restricted to local disposable synthetic fixtures; no authorization to test third-party or live systems is granted. Do not execute research code blindly. Include the exact affected revision, scope, safe reproduction conditions and observed versus expected behavior. Corrections and negative findings are welcome; disclosure timing for sensitive findings must be coordinated. This policy creates no bounty, license grant or legal safe-harbor agreement.
