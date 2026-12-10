@@ -1,0 +1,20 @@
+name: BRP-02 pinned snapshot review
+on:
+  push:
+    branches: [research/brp-02-rights-audit-20261210]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout pinned repository revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          submodules: false
+          fetch-depth: 0
+      - name: Audit immutable public snapshot without publishing
+        run: python3 research-paper/brp-02/verify-snapshot.py
