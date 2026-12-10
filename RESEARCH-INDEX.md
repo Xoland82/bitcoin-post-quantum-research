@@ -114,3 +114,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 - [BRP-02 shared licensing, legal and forensic assurance](research-paper/BRP-02-SHARED-LICENSING-LEGAL-FORENSIC-REVIEW-20261210.md) — source-backed proposal, not a rights grant or compliance certification; [machine-readable preflight](research-paper/BRP-02-SHARED-LICENSING-PREFLIGHT-20261210.json).
 
 - [BRP-02 decision and evidence packet](research-paper/BRP-02-DECISION-AND-EVIDENCE-PACKET-20261210.md) — revalidated key legal sources, exact decision fields and preparation-state controls; no license grant.
+
+## S1-01 — first bounded solution result
+
+- [Authorization-history reference model](c1-pql-s1/round-01/README.md): 11,110 prefix-transition comparisons across 10,000 length-four histories; zero observed violations and four deliberate defects detected. Synthetic model only; context, concurrency, persistence and cryptographic obligations remain open.

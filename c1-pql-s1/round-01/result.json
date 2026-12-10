@@ -1,0 +1,132 @@
+{
+  "alphabetSize": 10,
+  "maxHistoryLength": 4,
+  "leafHistories": 10000,
+  "transitionComparisons": 11110,
+  "violations": 0,
+  "outcomes": {
+    "GRANTED": 1640,
+    "ALREADY_GRANTED": 582,
+    "DENIED_INVALID": 4444,
+    "AUTHORIZED": 940,
+    "DENIED_NO_GRANT": 3280,
+    "IDEMPOTENT_RETRY": 112,
+    "DENIED_CONSUMED": 112
+  },
+  "mutantDisagreements": {
+    "ignore-invalid": 4444,
+    "ignore-grant": 3280,
+    "ignore-used": 224,
+    "retry-effect": 112
+  },
+  "firstCounterexamples": {
+    "ignore-invalid": {
+      "history": [
+        {
+          "op": "grant",
+          "ctx": "A"
+        },
+        {
+          "op": "grant",
+          "ctx": "A"
+        },
+        {
+          "op": "grant",
+          "ctx": "A"
+        }
+      ],
+      "action": {
+        "op": "consume",
+        "ctx": "A",
+        "id": 0,
+        "valid": false
+      },
+      "expected": "DENIED_INVALID",
+      "expectedEffect": 0,
+      "observed": "AUTHORIZED",
+      "observedEffect": 1
+    },
+    "ignore-grant": {
+      "history": [
+        {
+          "op": "grant",
+          "ctx": "A"
+        },
+        {
+          "op": "grant",
+          "ctx": "A"
+        },
+        {
+          "op": "grant",
+          "ctx": "A"
+        }
+      ],
+      "action": {
+        "op": "consume",
+        "ctx": "B",
+        "id": 0,
+        "valid": true
+      },
+      "expected": "DENIED_NO_GRANT",
+      "expectedEffect": 0,
+      "observed": "AUTHORIZED",
+      "observedEffect": 1
+    },
+    "ignore-used": {
+      "history": [
+        {
+          "op": "grant",
+          "ctx": "A"
+        },
+        {
+          "op": "grant",
+          "ctx": "A"
+        },
+        {
+          "op": "consume",
+          "ctx": "A",
+          "id": 0,
+          "valid": true
+        }
+      ],
+      "action": {
+        "op": "consume",
+        "ctx": "A",
+        "id": 0,
+        "valid": true
+      },
+      "expected": "IDEMPOTENT_RETRY",
+      "expectedEffect": 0,
+      "observed": "AUTHORIZED",
+      "observedEffect": 1
+    },
+    "retry-effect": {
+      "history": [
+        {
+          "op": "grant",
+          "ctx": "A"
+        },
+        {
+          "op": "grant",
+          "ctx": "A"
+        },
+        {
+          "op": "consume",
+          "ctx": "A",
+          "id": 0,
+          "valid": true
+        }
+      ],
+      "action": {
+        "op": "consume",
+        "ctx": "A",
+        "id": 0,
+        "valid": true
+      },
+      "expected": "IDEMPOTENT_RETRY",
+      "expectedEffect": 0,
+      "observed": "IDEMPOTENT_RETRY",
+      "observedEffect": 1
+    }
+  }
+}

@@ -21,4 +21,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [BRP-02 decision and evidence packet](research-paper/BRP-02-DECISION-AND-EVIDENCE-PACKET-20261210.md); bounded source revalidation, explicit rights decision fields and strengthened existing metadata checker. No grant or release.
 
+- 2026-12-10: [S1-01 bounded authorization-history model](c1-pql-s1/round-01/README.md), executable finite test and negative controls; no real Bitcoin security claim.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.
