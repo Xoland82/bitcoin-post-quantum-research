@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "repository": "Xoland82/bitcoin-post-quantum-research",
+  "method": "Read-only GitHub REST repository ruleset list and detail, main branch and tag/release inventory; Founder UI corroboration. No screenshot copied.",
+  "status": "ACTIVE_CONFIGURATION_VERIFIED",
+  "rulesets": [
+    {
+      "id": 29217851,
+      "name": "BRP-02-main-history-protection",
+      "target": "branch",
+      "enforcement": "active",
+      "conditions": {
+        "ref_name": {
+          "exclude": [],
+          "include": [
+            "refs/heads/main"
+          ]
+        }
+      },
+      "rules": [
+        {
+          "type": "deletion"
+        },
+        {
+          "type": "non_fast_forward"
+        }
+      ],
+      "bypass_actors": [],
+      "updated_at": "2026-12-10T19:17:50.497+01:00",
+      "source": "https://api.github.com/repos/Xoland82/bitcoin-post-quantum-research/rulesets/29217851"
+    },
+    {
+      "id": 29218008,
+      "name": "BRP-02-release-tag-protection",
+      "target": "tag",
+      "enforcement": "active",
+      "conditions": {
+        "ref_name": {
+          "exclude": [],
+          "include": [
+            "~ALL"
+          ]
+        }
+      },
+      "rules": [
+        {
+          "type": "creation"
+        },
+        {
+          "type": "update"
+        },
+        {
+          "type": "deletion"
+        },
+        {
+          "type": "non_fast_forward"
+        }
+      ],
+      "bypass_actors": [],
+      "updated_at": "2026-12-10T19:18:58.933+01:00",
+      "source": "https://api.github.com/repos/Xoland82/bitcoin-post-quantum-research/rulesets/29218008"
+    }
+  ],
+  "main": {
+    "protected": true,
+    "sha": "a6643817e7daf56a9bc28a5e495850b59a799aff"
+  },
+  "tag_count": 0,
+  "release_count": 0,
+  "limitations": [
+    "No destructive or negative enforcement test performed.",
+    "No post-activation research push test observed.",
+    "Tag creation restricted for all non-bypass actors; no exception configured. Future release requires separately scoped owner decision and controlled authorization path.",
+    "Release immutability previously Founder-reported enabled; independent readback remains unavailable.",
+    "Classic branch protection administrative endpoint previously returned 403; ruleset-based protection verified separately.",
+    "No tag, release, rights clearance or DOI authorization inferred."
+  ],
+  "release_authorized": false
+}
