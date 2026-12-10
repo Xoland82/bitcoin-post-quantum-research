@@ -135,3 +135,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## BRP-03 reproducibility follow-up
 
 - [Publication and replay review](research-paper/BRP-03-REPRODUCIBILITY-AND-PUBLICATION-REVIEW-20261210.md) — fixed S1-01/02 executable regression checks added to existing CI; actual run evidence separate. Atom feed updated without rewriting historical entries.
+
+## G1 — geometry and geology interdisciplinary research
+
+- [30 planned additional packages](C1-PQL-G1-ROADMAP.md); [executed preliminary domain-cut comparison](c1-pql-g1/precursor-20261210/README.md), 38 comparisons, zero mismatches; not a numbered round.

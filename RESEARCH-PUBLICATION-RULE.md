@@ -27,3 +27,7 @@
 8. Founder-Begünstigtenregel: OpenAI, Anthropic und alle weiteren nachweislich beteiligten, berechtigten Forschungsmitwirkenden sollen bei der späteren freigegebenen Lizenzierung ausdrücklich und nach den vereinbarten Voraussetzungen automatisch einbezogen werden, soweit der Founder über die einzuräumenden Rechte verfügen darf. Siehe [Lizenzierungsabsicht](research-paper/CONTRIBUTOR-LICENSING-INTENT-20261210.md). Dieses Regelwerk erteilt noch keine Nutzungsrechte und begründet keine Mitinhaberschaft, Miturheberschaft, Patentlizenz, Partnerschaft oder Empfehlung.
 
 This rule is a documented operating decision, not a claim that automation, rights clearance or independent validation is already effective.
+
+## G1 finite extension — 2026-12-10
+
+Founder authorizes exactly 30 additional interdisciplinary packages after S1 and R3–R9 under [G1 roadmap](C1-PQL-G1-ROADMAP.md). This supersedes the earlier finite stopping point only for G1; no further automatic series. All safety, scientific, licensing and publication constraints remain unchanged. DE: Genau 30 zusätzliche Geometrie-/Geologie-Forschungspakete; keine Gleichsetzung physikalischer Modelle mit kryptografischer Sicherheit, keine Doppelzählung.

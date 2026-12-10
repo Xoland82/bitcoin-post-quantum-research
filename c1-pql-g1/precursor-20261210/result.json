@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "name": "disjoint",
+      "geometricEdgeCut": 2,
+      "domainCut": 2,
+      "minimalCardinalityCuts": [
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "A",
+          "D"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "availableStates": 7,
+      "totalStates": 16,
+      "weighted": {
+        "1": {
+          "availabilityNumerator": 9639,
+          "denominator": 10000,
+          "formulaNumerator": 9639
+        },
+        "5": {
+          "availabilityNumerator": 4375,
+          "denominator": 10000,
+          "formulaNumerator": 4375
+        },
+        "9": {
+          "availabilityNumerator": 199,
+          "denominator": 10000,
+          "formulaNumerator": 199
+        }
+      },
+      "mismatches": 0
+    },
+    {
+      "name": "shared",
+      "geometricEdgeCut": 2,
+      "domainCut": 1,
+      "minimalCardinalityCuts": [
+        [
+          "A"
+        ]
+      ],
+      "availableStates": 6,
+      "totalStates": 16,
+      "weighted": {
+        "1": {
+          "availabilityNumerator": 8910,
+          "denominator": 10000,
+          "formulaNumerator": 8910
+        },
+        "5": {
+          "availabilityNumerator": 3750,
+          "denominator": 10000,
+          "formulaNumerator": 3750
+        },
+        "9": {
+          "availabilityNumerator": 190,
+          "denominator": 10000,
+          "formulaNumerator": 190
+        }
+      },
+      "mismatches": 0
+    }
+  ],
+  "booleanComparisons": 32,
+  "weightedComparisons": 6,
+  "mismatches": 0
+}

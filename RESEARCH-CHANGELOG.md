@@ -31,4 +31,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [S1 replay and discoverability review](research-paper/BRP-03-REPRODUCIBILITY-AND-PUBLICATION-REVIEW-20261210.md); fixed-scope CI replay, reproduction instructions and Atom events. No new numbered research result or license.
 
+- 2026-12-10: [G1 interdisciplinary roadmap](C1-PQL-G1-ROADMAP.md) and [preliminary finite comparison](c1-pql-g1/precursor-20261210/README.md); no cryptographic security claim or license expansion.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.
