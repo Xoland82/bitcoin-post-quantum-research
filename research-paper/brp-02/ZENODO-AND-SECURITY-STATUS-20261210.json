@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "repository": "Xoland82/bitcoin-post-quantum-research",
+  "source": "Founder Zenodo UI screenshots, displayed local time 19:58–20:00; read-only GitHub workflow and ref queries",
+  "zenodo": {
+    "repository_visible": true,
+    "automatic_archiving_sequence": [
+      "ON observed",
+      "OFF observed after Founder action"
+    ],
+    "status": "OFF_UI_OBSERVED",
+    "persisted_setting_and_webhook_effect": "NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "github": {
+    "main_sha": "b50d71cad24c037a1b9c92838671b2593be13dcd",
+    "main_protected": true,
+    "tags": 0,
+    "releases": 0,
+    "successful_runs": [
+      {
+        "id": 48617201329,
+        "name": "CodeQL Setup",
+        "sha": "a6643817e7daf56a9bc28a5e495850b59a799aff"
+      },
+      {
+        "id": 48618674069,
+        "name": "Push on main",
+        "sha": "b50d71cad24c037a1b9c92838671b2593be13dcd"
+      },
+      {
+        "id": 48618683935,
+        "name": "Dependabot github_actions update",
+        "sha": "b50d71cad24c037a1b9c92838671b2593be13dcd"
+      },
+      {
+        "id": 48618671440,
+        "name": "Publication quality",
+        "sha": "b50d71cad24c037a1b9c92838671b2593be13dcd"
+      },
+      {
+        "id": 48622098683,
+        "name": "BRP-02 pinned snapshot review",
+        "sha": "946782aacfad45d0d55f9e11217ca6a8cb46af21"
+      }
+    ]
+  },
+  "publication_gate": {
+    "status": "PENDING_RIGHTS_AND_RELEASE_REVIEW",
+    "release_authorized": false,
+    "license_approved": false,
+    "doi": null
+  },
+  "next": [
+    "Continue research separately from release gate.",
+    "Review security findings, scan coverage and dependency update outcomes.",
+    "Reconcile rights inventory and patent consultation before any release; use curated deposit if mixed-license mapping cannot be established."
+  ],
+  "limitations": [
+    "No Zenodo API or webhook readback; no publication or DOI test.",
+    "Successful scan or update workflow does not establish absence of vulnerabilities.",
+    "No screenshots or personal account data copied; no automation schedules or settings changed."
+  ]
+}
