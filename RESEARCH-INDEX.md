@@ -161,3 +161,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## S1-04 — recovery and rotation
 
 - [Bounded recovery, rollback and rotation assurance](c1-pql-s1/round-04/README.md): 132858 prefixes, 797156 checks, zero violations, four weakened variants detected; indistinguishability witness. Trusted atomic durable authority is a premise.
+
+## Dated development and ORCID reconciliation — 2026-12-10
+
+- [Research development and ORCID status](research-paper/RESEARCH-DEVELOPMENT-AND-ORCID-STATUS-20261210.md): exact remote baseline and CI observations, S1-04 status, 38-record export reconciliation, duplicate candidates, five proposed Featured Works and next documentation gates. No profile write, new result or formal release.

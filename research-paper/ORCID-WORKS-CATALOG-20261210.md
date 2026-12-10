@@ -56,3 +56,7 @@ Use [CITATION.md](../CITATION.md) and [contributor attribution](CONTRIBUTOR-ATTR
 | # | Public report | Exact reference |
 |---:|---|---|
 | 36 | C1-S1-04 — Bounded recovery, rollback and rotation assurance | [pinned report](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/758ceb783e19bc4e78622bced1fcf40c5efdbf6c/c1-pql-s1/round-04/README.md) |
+
+## Export reconciliation — 2026-12-10
+
+See [dated development and ORCID status](RESEARCH-DEVELOPMENT-AND-ORCID-STATUS-20261210.md): maintainer-supplied export contains 38 records (35 catalog report candidates and 3 manual records); candidate 36 is absent, two duplicate pairs need review. Earlier preparation-only statements describe their original snapshots. Public profile and import effects not independently verified; no account changes in this documentation checkpoint.
