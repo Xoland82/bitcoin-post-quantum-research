@@ -18,3 +18,5 @@ jobs:
           fetch-depth: 0
       - name: Audit immutable public snapshot without publishing
         run: python3 research-paper/brp-02/verify-snapshot.py
+      - name: Verify evidence bindings and blocked rights gate
+        run: python3 research-paper/brp-02/check-draft-gate.py

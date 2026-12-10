@@ -47,6 +47,7 @@ def main():
     expected={e["path"]:(e["git_blob"],e["bytes"],e["mode"]) for e in inv["entries"]}
     require(len(expected)==len(inv["entries"])==inv["files"],"inventory count")
     require(rows==expected,"inventory/tree mismatch")
+    require(all(e.get("sha256")==sha(blobs[e["path"]]) for e in inv["entries"]),"stored SHA-256 mismatch")
     require(sum(len(b) for b in blobs.values())==inv["bytes"],"byte count mismatch")
     require(all(e["rights_status"]=="UNVERIFIED" and e["license_granted"] is False for e in inv["entries"]),"unexpected rights claim")
     archive=git("archive","--format=tar",BASE)
