@@ -1,0 +1,25 @@
+{
+  "title": "Bitcoin Post-Quantum Research",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Brueggemann, Roland",
+      "orcid": "0009-0004-7754-2251"
+    }
+  ],
+  "description": "Exploratory research artifacts on prospective Bitcoin authorization, post-quantum signatures, and bounded mathematical models. No deployed security improvement or independent validation is claimed. Project: Bitcoin Post-Quantum Research (Xoland82). Named human research contributor and project coordinator; AI-assisted research and artifact-specific contribution scope are documented in CITATION.md and research-paper/CONTRIBUTOR-ATTRIBUTION-20261210.md. Planned tasks are not completed results.",
+  "keywords": [
+    "Bitcoin",
+    "post-quantum cryptography",
+    "authorization",
+    "formal verification",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Xoland82/bitcoin-post-quantum-research",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

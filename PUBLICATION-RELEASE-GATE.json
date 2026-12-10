@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "status": "PENDING_RIGHTS_AND_RELEASE_REVIEW",
+  "release_authorized": false,
+  "license_approved": false,
+  "approved_license": null,
+  "approved_commit": null,
+  "approved_tag": null,
+  "doi": null,
+  "notes": "No license grant, release, DOI or permission change is authorized by this preparation. Root metadata omits license deliberately; Zenodo may apply a default on publication. Do not publish a release until the rights and artifact review and explicit maintainer approval are recorded. The checker is advisory for manual GitHub actions, not branch protection."
+}

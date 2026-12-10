@@ -22,6 +22,13 @@ jobs:
         run: python3 --version && python3 tools/check-publication-xml.py --self-test
       - name: XML and canonical navigation checks
         run: python3 tools/check-publication-xml.py
+      - name: Citation and DOI draft metadata consistency
+        run: python3 tools/check-release-metadata.py --self-test
+      - name: Confirm release preflight remains blocked
+        run: |
+          rc=0
+          python3 tools/check-release-metadata.py --release-ready || rc=$?
+          test "$rc" -eq 2
       - name: Historical artifact integrity
         run: |
           sha256sum --version

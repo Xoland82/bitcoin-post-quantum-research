@@ -33,3 +33,7 @@ Added keyboard skip links and focusable main landmarks to four public pages; the
 ## ORCID attribution — 2026-12-10
 
 Supersedes earlier missing-identifier status: named ORCID iD https://orcid.org/0009-0004-7754-2251, checksum valid, two self-entered reports and public visibility settings documented by record-holder screenshots. GitHub trusted-organization permission displayed as obtain ORCID iD only. Independent ORCID retrieval unsuccessful; email verification, exact external profile content and final manuscript authorship remain unverified. Founder authorized public attribution and links. Added CFF person entry alongside existing project citation, dated contribution/AI-assistance note, citation/BibTeX guidance and three public website sections. Existing report and manuscript bytes retained. No account/permission change, API credentials, DOI, license change or external submission. CFF syntax follows https://citation-file-format.github.io/ version 1.2.0; full schema validation and new CI/Pages execution remain separate evidence gates.
+
+## DOI workflow preparation — 2026-12-10
+
+Maintainer screenshots show Zenodo sync success and DataCite Link Works/Auto-Update enabled. Added draft Zenodo metadata, CFF clarification, explicit blocked rights/release gate, read-only consistency/negative controls and DOI verification workflow. No license, tag, release, DOI or external write performed. No full schema validation or whole-tree rights/secret audit; actual provider ingestion and ORCID effect open. See [workflow](research-paper/DOI-PUBLICATION-WORKFLOW.md).

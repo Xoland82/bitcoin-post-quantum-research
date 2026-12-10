@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the exact commit and artifact path using CITATION.md. This metadata credits the project and its named human contributor; see CITATION.md for contribution scope. It is not a claim of sole authorship or peer review."
+message: "Cite the exact commit and artifact path using CITATION.md. The project citation label and named human contributor are distinct. See the attribution and AI-assistance note. No sole authorship, peer review or DOI is claimed."
 title: "Bitcoin Post-Quantum Research"
 authors:
   - name: "Bitcoin Post-Quantum Research (Xoland82)"
