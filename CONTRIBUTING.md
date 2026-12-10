@@ -2,6 +2,12 @@
 
 Thank you for examining this public Bitcoin post-quantum research collection. We particularly welcome falsifiable criticism and independent reproduction. No endorsement is expected.
 
+## Scientific research principles
+
+**Scientific quality before speed. Proof before claims. Viable solutions before mere theories.**
+
+Follow the [scientific research principles (EN/DE)](RESEARCH-PRINCIPLES.md): preserve negative findings and counterexamples, distinguish hypotheses from demonstrated solutions, and report actual evidence and limitations. Theoretical research is welcome; no finite test or same-author replay substitutes for a proof or independent replication.
+
 ## Review workflow
 
 1. Select a research claim or artifact from [the research index](RESEARCH-INDEX.md).

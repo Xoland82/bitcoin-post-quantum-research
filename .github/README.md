@@ -8,6 +8,16 @@ How can Bitcoin transaction authorization retain meaningful security guarantees 
 
 [2-minute research brief (EN/DE)](../RESEARCH-BRIEF.md) · [Research index](../RESEARCH-INDEX.md) · [C1-PQL research artifact](../c1-pql-validation-r2/README.md) · [Independent review invitation](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5) · [Contributing](../CONTRIBUTING.md)
 
+## Scientific research principles
+
+**Scientific quality before speed. Proof before claims. Viable solutions before mere theories.**
+
+**Wissenschaftliche Qualität vor Geschwindigkeit. Beweise vor Behauptungen. Tragfähige Lösungen vor bloßen Theorien.**
+
+Scientific value depends on verifiable findings and solutions, not the number of research rounds. Independent verification, falsification and negative results are welcome. [Read the full research principles (EN/DE)](../RESEARCH-PRINCIPLES.md).
+
+**EVIDENCE FIRST · MATHEMATICS FIRST · PHYSICS FIRST · SCIENCE FIRST**
+
 ## Start here
 
 | Research area | Evidence and status |
