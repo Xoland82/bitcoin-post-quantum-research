@@ -30,7 +30,7 @@ code{font-size:1rem;overflow-wrap:anywhere}ul{padding-left:1.2rem}li+li{margin-t
 <p class="eyebrow">Public research · Exploratory · Independent review invited</p>
 <h1>Bitcoin Post-Quantum Research</h1>
 <p class="lead">Mathematical authorization, hybrid cryptographic signatures and reproducible experiments for prospective Bitcoin protocol designs.</p>
-<nav aria-label="Research navigation"><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/2ec90444bf586f42dbd6e5e6a5a61a60e91382b3/research-paper/C1-PQL-MANUSCRIPT-DRAFT.md">Research manuscript (draft)</a><a href="https://github.com/Xoland82/bitcoin-post-quantum-research">GitHub repository</a><a href="#evidence">Evidence</a><a href="#review">Independent review</a><a href="#de" lang="de">Deutsch</a></nav>
+<nav aria-label="Research navigation"><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/2ec90444bf586f42dbd6e5e6a5a61a60e91382b3/research-paper/C1-PQL-MANUSCRIPT-DRAFT.md">Research manuscript (draft)</a><a href="https://github.com/Xoland82/bitcoin-post-quantum-research">GitHub repository</a><a href="#evidence">Evidence</a><a href="#research-progress">Research progress</a><a href="#review">Independent review</a><a href="#de" lang="de">Deutsch</a></nav>
 </header>
 <main>
 <section>
@@ -64,6 +64,16 @@ code{font-size:1rem;overflow-wrap:anywhere}ul{padding-left:1.2rem}li+li{margin-t
 <h3>What remains open</h3>
 <p>Complete cryptographic security proof, machine-checked refinement, authenticated Bitcoin prevout, actual Bitcoin consensus validation, independently performed reproduction and peer review remain unestablished. No deployed Bitcoin security improvement, novel primitive or investment claim is made.</p>
 <p><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/f64a6d590c8f2e5be0f52ca4e4ea65da9fcff6f3/C1-PQL-R3-ROADMAP.md">Thirty-round research roadmap</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/f64a6d590c8f2e5be0f52ca4e4ea65da9fcff6f3/RESEARCH-INDEX.md">Research index at the recorded snapshot</a></p>
+</section>
+<section id="research-progress">
+<h2>Research progress — 10 December 2026</h2>
+<p>R3-01 is recorded in the roadmap; reports R3-02–10 are available. The latest two reports define a conditional quantum-adversary game and a conditional hybrid-signature freshness argument.</p>
+<p>The finite four-slot model in R3-10 recorded 15,360 path comparisons and 3,840 context comparisons, with zero deviations between the stated model checks. In 2,560 selected-edge cases, an edge was not fully corrupted but lacked a fresh uncorrupted component because of prior-message queries. These are enumerated model cases, not attack probabilities or cryptographic experiments. The argument is not machine-checked or independently reproduced.</p>
+<p><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-09/README.md">Quantum oracle model</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/tree/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-10">Conditional freshness argument, code and results</a></p>
+<h3>Research roadmap</h3>
+<p>Six series R3–R8 contain 180 defined work packages in total. R4–R8 are planned research, not achieved results. Negative findings and blocked obligations are part of the research record.</p>
+<p><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/main/C1-PQL-R3-ROADMAP.md">R3</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/main/C1-PQL-R4-ROADMAP.md">R4</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/main/C1-PQL-R5-ROADMAP.md">R5</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/main/C1-PQL-R6-ROADMAP.md">R6</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/main/C1-PQL-R7-ROADMAP.md">R7</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/main/C1-PQL-R8-ROADMAP.md">R8</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/main/RESEARCH-INDEX.md">Current research index</a></p>
+<div lang="de"><h3>Forschungsstand</h3><p>Die aktuelle Untersuchung trennt frühere Signaturanfragen von der Frische einer Nachricht für eine unkompromittierte Signaturkomponente. Die Modellvergleiche und der bedingte mathematische Beweis sind veröffentlicht. Ein vollständiger Sicherheitsnachweis für Bitcoin steht weiterhin aus.</p></div>
 </section>
 <section id="review">
 <h2>Challenge the research</h2>

@@ -30,6 +30,14 @@ Scientific value depends on verifiable findings and solutions, not the number of
 
 C1-PQL is a restricted experimental authorization notation, not a deployed Bitcoin scripting language. The work explores ML-DSA and SLH-DSA, binding of keys and authorization paths, recovery, resource bounds, and potential reuse of existing approaches such as Miniscript and Simplicity.
 
+## Research progress — 10 December 2026
+
+- [R3-09: quantum oracle model](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-09/README.md): conditional game specification, not a component security proof.
+- [R3-10: conditional hybrid extraction and freshness](https://github.com/Xoland82/bitcoin-post-quantum-research/tree/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-10): 19,200 finite model comparisons (15,360 path and 3,840 context checks), zero model deviations; 2,560 selected-edge cases without a fresh uncorrupted component despite not being fully corrupted. Not attack probabilities, cryptographic experiments or independent replication.
+- R3-01 is recorded in its roadmap; R3-02–10 reports exist. The six roadmaps define 180 work packages; R4–R8 are plans, not completed research.
+
+[R3 roadmap](../C1-PQL-R3-ROADMAP.md) · [R4 roadmap](../C1-PQL-R4-ROADMAP.md) · [R5 roadmap](../C1-PQL-R5-ROADMAP.md) · [R6 roadmap](../C1-PQL-R6-ROADMAP.md) · [R7 roadmap](../C1-PQL-R7-ROADMAP.md) · [R8 roadmap](../C1-PQL-R8-ROADMAP.md)
+
 ## Independent review wanted
 
 Cryptographers, mathematicians, formal-methods researchers and Bitcoin developers are invited to test the assumptions and reproduce the published artifacts. Start with [Issue #5](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5), which identifies a pinned revision and concrete falsification questions.

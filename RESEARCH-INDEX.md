@@ -71,3 +71,18 @@ Independent reviewers are invited to challenge the assumptions and reproduce the
 
 - [C1-PQL Revision 2](c1-pql-validation-r2/README.md) — bounded integrated synthetic policy/transaction/signature checks; fresh replay matched.
 - [C1-PQL R3: 30 additional research rounds](C1-PQL-R3-ROADMAP.md) — one bounded baseline replay; 29 planned or blocked; no admission to 51–80.
+
+## Research program update — 2026-12-10
+
+This dated update supersedes earlier planning-only counts above without rewriting historical records. R3-01 is recorded in the roadmap; R3-02–10 reports exist. A recorded report does not imply successful validation. See [R3-09](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-09/README.md) (conditional oracle game) and [R3-10](https://github.com/Xoland82/bitcoin-post-quantum-research/tree/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-10) (conditional reduction and bounded finite model checks with published source/results). All subsequent validation gates remain open.
+
+| Series | Scope at this snapshot |
+|---|---|
+| [R3](C1-PQL-R3-ROADMAP.md) | 30 work packages; 10 recorded, mixed dispositions |
+| [R4](C1-PQL-R4-ROADMAP.md) | 30 planned technical/formal investigations |
+| [R5](C1-PQL-R5-ROADMAP.md) | 30 planned interdisciplinary investigations |
+| [R6](C1-PQL-R6-ROADMAP.md) | 30 planned integrated scientific verification packages |
+| [R7](C1-PQL-R7-ROADMAP.md) | 30 planned solution-development and validation packages |
+| [R8](C1-PQL-R8-ROADMAP.md) | 30 planned evidence closure and solution verification packages |
+
+See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent reproduction, new consensus implementation or deployed Bitcoin security improvement is implied by these planning and laboratory records. Conditional extension 51–80 is not admitted.
