@@ -20,3 +20,5 @@ jobs:
         run: python3 research-paper/brp-02/verify-snapshot.py
       - name: Verify evidence bindings and blocked rights gate
         run: python3 research-paper/brp-02/check-draft-gate.py
+      - name: Inventory public source and provenance markers
+        run: python3 research-paper/brp-02/scan-provenance.py

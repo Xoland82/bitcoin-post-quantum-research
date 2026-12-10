@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "https://github.com/Xoland82/bitcoin-post-quantum-research/actions/runs/48604171406/job/149358315273",
+  "commit": "e65a282bd1667fbcb83fae61daf4f701fcd1046d",
+  "guard": {
+    "draft_gate": "PASS_BLOCKED",
+    "negative_controls_passed": 10,
+    "inventory_hash_bindings": 171,
+    "rights_cleared": 0,
+    "release_authorized": false
+  },
+  "snapshot_summary": {
+    "archive_members_verified": 171,
+    "baseline": "a6643817e7daf56a9bc28a5e495850b59a799aff",
+    "bytes": 546183,
+    "files": 171,
+    "git_archive_tar_sha256": "0dcfa24500e97e44b47874abc9d326384ea08dbca2740c7d08bd730a814ac42d",
+    "historical_manifests": 19,
+    "lfs_pointer_paths": [],
+    "limited_secret_marker_hit_paths": [],
+    "manifest_checks": 73,
+    "release_authorized": false,
+    "rights_cleared": 0,
+    "tree": "b3c956dbba84785b22df00925634bcf646eddc64"
+  }
+}

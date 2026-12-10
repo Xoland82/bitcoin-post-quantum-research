@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "source": "GitHub REST commit metadata and manuscript path history; dates are not independent public availability or priority evidence",
+  "anchors": [
+    {
+      "sha": "299075f0754f588974ddf517c6c0b4ec60666928",
+      "committer_utc": "2026-12-09T21:59:13Z",
+      "scope": "C1 cross-language and laboratory signature validation"
+    },
+    {
+      "sha": "f64a6d590c8f2e5be0f52ca4e4ea65da9fcff6f3",
+      "committer_utc": "2026-12-09T22:12:52Z",
+      "scope": "C1-PQL Revision 2"
+    },
+    {
+      "sha": "2ec90444bf586f42dbd6e5e6a5a61a60e91382b3",
+      "committer_utc": "2026-12-09T22:34:13Z",
+      "scope": "Manuscript draft path history, first returned commit"
+    },
+    {
+      "sha": "a75095c2fe9eb6b34cee1b1a02d153832011207a",
+      "committer_utc": "2026-12-10T10:50:12Z",
+      "scope": "R3-09/10 quantum model and freshness"
+    }
+  ]
+}

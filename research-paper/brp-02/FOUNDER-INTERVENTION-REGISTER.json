@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "baseline": "a6643817e7daf56a9bc28a5e495850b59a799aff",
+  "verified_guard_commit": "e65a282bd1667fbcb83fae61daf4f701fcd1046d",
+  "authorization_scope": "Founder authorized technical configuration and review; no proof of title or third-party consent; no license grant or release from this register",
+  "release_authorized": false,
+  "items": [
+    {
+      "id": "BRP02-P7-01",
+      "priority": "P0",
+      "subject": "Rights provenance and human contribution",
+      "owner": "Founder; technical assistant prepares inventory; counsel if disputed",
+      "state": "BLOCKED_MISSING_EVIDENCE",
+      "observed": "171/171 inventory records have verified SHA-256; 0 rights cleared; AI assistance disclosed; Round03 removed private header",
+      "next": "Collect local originals, creation dates, human contributions, AI/provider terms, third-party notices and rights chain per file; exclude unresolved material",
+      "completion": "Per-file evidence references and reviewed rights determination for each selected archive member; private evidence stays private"
+    },
+    {
+      "id": "BRP02-P7-02",
+      "priority": "P0",
+      "subject": "Patent and prior disclosure assessment",
+      "owner": "Founder and qualified patent counsel",
+      "state": "PARTIAL_REVIEW",
+      "observed": "EPC Art 54/55 and DPMA requirements reviewed; dated public Git commit anchors recorded; no filing or FTO opinion observed",
+      "next": "Confidential invention/feature chronology, official patent family and claims search, priority and disclosure assessment, counsel disposition",
+      "completion": "Documented scope-specific patent decision, no inference of protection or FTO from search"
+    },
+    {
+      "id": "BRP02-P7-03A",
+      "priority": "P0",
+      "subject": "GitHub administrative release protection",
+      "owner": "Repository owner",
+      "state": "BLOCKED_ADMIN_ACCESS",
+      "observed": "Rulesets [] and tag refs [] and releases []; branch protection GET 403 Resource not accessible by integration; no ruleset write action available",
+      "next": "Owner configures tag ruleset in GitHub Settings > Rules > Rulesets; check bypass actors and release writers; validate denied unauthorized operation without release/DOI",
+      "completion": "Read back active rule scope and actor configuration; controlled denial evidence; no claim that tag rules alone block all release publication"
+    },
+    {
+      "id": "BRP02-P7-03B",
+      "priority": "P1",
+      "subject": "Zenodo account and deposit",
+      "owner": "Account holder",
+      "state": "BLOCKED_ACCOUNT_ACCESS",
+      "observed": "Provider docs reviewed; metadata draft exists; integration screenshots reported; no authenticated provider read or write available",
+      "next": "Verify linked repository and auto-archive setting; review mixed-license scoped deposit only after rights clearance; no production test publication",
+      "completion": "Authenticated setting readback; exact authorized archive and license metadata; actual record and byte validation after separate release decision"
+    },
+    {
+      "id": "BRP02-P7-03C",
+      "priority": "P1",
+      "subject": "ORCID and DataCite",
+      "owner": "Record holder",
+      "state": "BLOCKED_ACCOUNT_ACCESS",
+      "observed": "ORCID identifier checksum previously valid; public retrieval failed; auto-update reported; no DOI effect observed",
+      "next": "Verify ORCID account and DataCite Auto-Update; after authorized DOI, verify findable DOI creator ORCID, record source and effect",
+      "completion": "Observed provider state and DOI-linked work; no peer review implication"
+    }
+  ],
+  "verified_controls": {
+    "run": 48604171406,
+    "job": 149358315273,
+    "archive_members": 171,
+    "manifest_checks": 73,
+    "manifests": 19,
+    "negative_controls": 10,
+    "hash_bindings": 171,
+    "rights_cleared": 0,
+    "release_authorized": false
+  },
+  "sources": [
+    "https://www.epo.org/en/legal/epc/2020/a54.html",
+    "https://www.epo.org/en/legal/epc/2020/a55.html",
+    "https://www.dpma.de/schuetzen/patente/patentschutz/schutzvoraussetzungen",
+    "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/creating-rulesets-for-a-repository",
+    "https://help.zenodo.org/docs/vcs/enable-repository/",
+    "https://support.datacite.org/docs/datacite-and-orcid"
+  ]
+}
