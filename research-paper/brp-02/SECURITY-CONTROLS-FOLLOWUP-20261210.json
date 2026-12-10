@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "repository": "Xoland82/bitcoin-post-quantum-research",
+  "source": "Founder screenshot of Dependabot rules, 19:41 local displayed time; no screenshot published",
+  "auto_triage_ui": {
+    "dismiss_low_impact_development_dependencies": "disabled",
+    "dismiss_package_malware_alerts": "disabled"
+  },
+  "policy": "Do not automatically dismiss findings using these presets; document individual dispositions. Review previously dismissed alerts separately.",
+  "main": {
+    "sha": "b50d71cad24c037a1b9c92838671b2593be13dcd",
+    "protected": true
+  },
+  "rulesets": [
+    {
+      "id": 29217851,
+      "enforcement": "active"
+    },
+    {
+      "id": 29218008,
+      "enforcement": "active"
+    }
+  ],
+  "dependabot": {
+    "path": ".github/dependabot.yml",
+    "blob": "b43d02e54e52b4aa82453773436aa9b8a41b91f5",
+    "configuration": "# BRP-02 - Supply Chain Security\n# Preserve research reproducibility and review dependency changes.\n\nversion: 2\n\nupdates:\n  - package-ecosystem: \"github-actions\"\n    directory: \"/\"\n    schedule:\n      interval: \"weekly\"\n    open-pull-requests-limit: 5\n",
+    "execution": "not verified"
+  },
+  "codeql": {
+    "run_id": 48617201329,
+    "jobs": [
+      {
+        "name": "Analyze (c-cpp)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Analyze (python)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Analyze (javascript-typescript)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Analyze (actions)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Adjust Configuration",
+        "status": "completed",
+        "conclusion": "skipped"
+      }
+    ],
+    "coverage_and_findings": "not verified"
+  },
+  "limits": [
+    "Auto-triage state observed in UI, not independently read through administrative API.",
+    "No alert reopening, security setting changes, new tag or release performed."
+  ]
+}
