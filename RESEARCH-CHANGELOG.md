@@ -33,4 +33,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [G1 interdisciplinary roadmap](C1-PQL-G1-ROADMAP.md) and [preliminary finite comparison](c1-pql-g1/precursor-20261210/README.md); no cryptographic security claim or license expansion.
 
+- 2026-12-10: [G1 dependence bounds](c1-pql-g1/dependence-bounds-20261210/README.md); mathematical proof and finite checks, same-marginal ranking reversal, not a numbered round.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.

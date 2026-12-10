@@ -52,3 +52,7 @@ Max-flow/min-cut (Ford–Fulkerson, 1956): maximum feasible flow equals minimum 
 ## Execution
 
 Read current exact HEAD and existing research before every run. One bounded substantive task per scheduled run. Publish safe original Bitcoin-only results, including falsification, code, sources and limitations under c1-pql-g1/round-NN/; checkpoints do not count as completed rounds. Preserve all existing artifacts and license scope. No external targets, live assets, practical attacks, private EVELIQ data, installation, new consensus implementation or unapproved rights grant. No automatic new series after G1-30. Prior conditional 51–80 remains unadmitted.
+
+## Supplementary evidence (2026-12-10)
+
+[Sharp dependence bounds and ranking reversal](c1-pql-g1/dependence-bounds-20261210/README.md) informs G1-09, G1-20 and G1-25. Require joint-dependence evidence or explicit probability bounds; no automatic ranking from minimum domain cut alone. No extra numbered round; preserve the 30-package sequence.

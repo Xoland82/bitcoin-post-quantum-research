@@ -139,3 +139,5 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## G1 — geometry and geology interdisciplinary research
 
 - [30 planned additional packages](C1-PQL-G1-ROADMAP.md); [executed preliminary domain-cut comparison](c1-pql-g1/precursor-20261210/README.md), 38 comparisons, zero mismatches; not a numbered round.
+
+- [G1 dependence bounds and ranking counterexample](c1-pql-g1/dependence-bounds-20261210/README.md): manual sharp bounds and finite enumeration; checkpoint for G1-09/20/25, no new round or Bitcoin probability.

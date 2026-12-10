@@ -1,0 +1,229 @@
+{
+  "enumeratedOrderedFourScenarioModels": 65536,
+  "equalMarginalModels": 1810,
+  "comparisons": 3640,
+  "violations": 0,
+  "reverseWitness": {
+    "states": [
+      5,
+      5,
+      10,
+      10
+    ],
+    "disjoint": 0,
+    "shared": 2,
+    "denominator": 4
+  },
+  "rows": [
+    {
+      "pNumerator": 0,
+      "denominator": 4,
+      "matchedDistributions": 1,
+      "disjoint": {
+        "min": 0,
+        "max": 0,
+        "minWitness": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "maxWitness": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "shared": {
+        "min": 0,
+        "max": 0,
+        "minWitness": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "maxWitness": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ordering": {
+        "disjointGreater": 0,
+        "equal": 1,
+        "sharedGreater": 0
+      }
+    },
+    {
+      "pNumerator": 1,
+      "denominator": 4,
+      "matchedDistributions": 256,
+      "disjoint": {
+        "min": 0,
+        "max": 2,
+        "minWitness": [
+          0,
+          0,
+          5,
+          10
+        ],
+        "maxWitness": [
+          0,
+          0,
+          3,
+          12
+        ]
+      },
+      "shared": {
+        "min": 0,
+        "max": 1,
+        "minWitness": [
+          0,
+          0,
+          1,
+          14
+        ],
+        "maxWitness": [
+          0,
+          0,
+          0,
+          15
+        ]
+      },
+      "ordering": {
+        "disjointGreater": 48,
+        "equal": 172,
+        "sharedGreater": 36
+      }
+    },
+    {
+      "pNumerator": 2,
+      "denominator": 4,
+      "matchedDistributions": 1296,
+      "disjoint": {
+        "min": 0,
+        "max": 4,
+        "minWitness": [
+          5,
+          5,
+          10,
+          10
+        ],
+        "maxWitness": [
+          3,
+          3,
+          12,
+          12
+        ]
+      },
+      "shared": {
+        "min": 0,
+        "max": 2,
+        "minWitness": [
+          1,
+          1,
+          14,
+          14
+        ],
+        "maxWitness": [
+          0,
+          0,
+          15,
+          15
+        ]
+      },
+      "ordering": {
+        "disjointGreater": 468,
+        "equal": 654,
+        "sharedGreater": 174
+      }
+    },
+    {
+      "pNumerator": 3,
+      "denominator": 4,
+      "matchedDistributions": 256,
+      "disjoint": {
+        "min": 2,
+        "max": 4,
+        "minWitness": [
+          5,
+          10,
+          15,
+          15
+        ],
+        "maxWitness": [
+          3,
+          12,
+          15,
+          15
+        ]
+      },
+      "shared": {
+        "min": 2,
+        "max": 3,
+        "minWitness": [
+          1,
+          14,
+          15,
+          15
+        ],
+        "maxWitness": [
+          0,
+          15,
+          15,
+          15
+        ]
+      },
+      "ordering": {
+        "disjointGreater": 120,
+        "equal": 124,
+        "sharedGreater": 12
+      }
+    },
+    {
+      "pNumerator": 4,
+      "denominator": 4,
+      "matchedDistributions": 1,
+      "disjoint": {
+        "min": 4,
+        "max": 4,
+        "minWitness": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "maxWitness": [
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      "shared": {
+        "min": 4,
+        "max": 4,
+        "minWitness": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "maxWitness": [
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      "ordering": {
+        "disjointGreater": 0,
+        "equal": 1,
+        "sharedGreater": 0
+      }
+    }
+  ]
+}
