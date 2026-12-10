@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "baseline": "a6643817e7daf56a9bc28a5e495850b59a799aff",
+  "path": "c1-pql-r3/round-10/result.json",
+  "blob": "7ac005a01ae4165c3ed34d458996d674a4d5b17a",
+  "method": "New enumeration using arithmetic membership and explicit slot sets, separate from archived bit-mask implementation; same AI-assisted research context, not independent scientific replication.",
+  "observed": {
+    "policies": 15,
+    "contexts": 3840,
+    "comparisons": 15360,
+    "eligible": 8192,
+    "fresh": 3584,
+    "noFresh": 4608,
+    "historyCounterexamples": 2560,
+    "sufficientContexts": 1041,
+    "sufficientChecks": 3840,
+    "first": {
+      "selector": 1,
+      "corrupt": 0,
+      "priorMessage": 5,
+      "path": 5
+    },
+    "mismatches": 0
+  },
+  "all_archived_fields_match": true,
+  "scope": "Finite model only. No crypto experiment. User term '2500 model' not conclusively resolved."
+}

@@ -19,7 +19,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "d6785ca269d4e187b3ecd51848bd66f8b19d804a44d63dca563a9d6dce317a6c",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": ".github/README.md",
@@ -31,7 +33,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "50d4aa7ba7593aef4ebce688b2a647070209a0d867febe30cd46b59de535331a",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": ".github/workflows/publication-quality.yml",
@@ -43,7 +47,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "61149ae3865f202d751bc22197588541959fd6b16ee779150ba65b4453e2e273",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": ".zenodo.json",
@@ -55,7 +61,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "1502e55a8b12c932570b891bc1146242eeee6f36d9d72312566c1cefdcc88fd4",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "BRP-01-INTEGRITY-RESULT.json",
@@ -67,7 +75,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "26e2378725a61d341d8a9518176395e6558df29235a460175c19076e976ad94d",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "BRP-01-STATIC-RESULT.json",
@@ -79,7 +89,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "abcd38dc27366dbc42a66ec1e60672bb5c78ca8642f744ed90cb025fc84718b6",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "BRP-01-STATUS.md",
@@ -91,7 +103,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "cdf7a0e25658677cfbfaa398c67809b4427bce4eae03912cbc9d22e5fe542039",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "C1-PQL-R3-ROADMAP.md",
@@ -103,7 +117,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "aff323a403b13c5c3156d7017da3efec1e55cc3d84d00eed7dac3c7667853450",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "C1-PQL-R4-ROADMAP.md",
@@ -115,7 +131,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "e970d3ceb23ad650cf6629466287f958b5e3b2b08f824f8e70777acf62f370e5",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "C1-PQL-R5-ROADMAP.md",
@@ -127,7 +145,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "63d1b318e2d6c518890fa07ad48d5812686ece47ac693ab2241cdce47ae0b86a",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "C1-PQL-R6-ROADMAP.md",
@@ -139,7 +159,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "28cffb785d7c54fcca28dbaa32d1cee794f062f285c127408a46bc75798d07f0",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "C1-PQL-R7-ROADMAP.md",
@@ -151,7 +173,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "6203936a9ad10df3aaba806dceb0e4a0963224cbf14c8fe81a73601ea892fe74",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "C1-PQL-R8-ROADMAP.md",
@@ -163,7 +187,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "a4ddbf5118c86f5c7b8f36e0579a3e764c5f19ba8b08d791d98f73884f8f80a2",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "C1-PQL-S1-ROADMAP.md",
@@ -175,7 +201,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "a01e203935766e4a9d17eb715f9ec9e36ea6e97e4586c926217e730c856b0240",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "C1-VALIDATION-ROADMAP.md",
@@ -187,7 +215,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "2bb162ab8b795cd66558f1d127d04181a43f72e28a37a7991c3bb8f7d64e1007",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "CITATION.cff",
@@ -199,7 +229,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "3a42a834d2ee6f3b91084a7eafa9ccbe7e792eca5c0d38947058d2ef61c1ec3a",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "CITATION.md",
@@ -211,7 +243,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "955af28e457be80413eb967f4659be8ccabc19796641ca1006c2b35d15fe9d22",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "CLAIM-EVIDENCE.md",
@@ -223,7 +257,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "64ce87cc2b970a7c395230881fb88a3cad7411a2f3b08c767c013496993e661d",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -235,7 +271,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "550057ab8149e31a74589475390c5d0fcb03215bb546b37216fcaa9c1c0d2955",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "COUNTEREXAMPLES.md",
@@ -247,7 +285,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "dbaf67f49f96a1597ab529f7a73a219cd9739442b22c202e92a3de4783ca1b80",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "PUBLICATION-RELEASE-GATE.json",
@@ -259,7 +299,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "ffbe0a1c5762a86006bb6054a39ece14dfbf57961ce1c7845424afdba4dd820a",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "README.md",
@@ -271,7 +313,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "67ef42f506ac194eddd37fa86a286735d3ff67a9b546ee81468d45b00a879bf0",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "REFERENCES.bib",
@@ -283,7 +327,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "350fa4e1616d8f478185584fd327d89e39ea43eeeebc8d25d72d9aed0b84336a",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "REPLAY.json",
@@ -295,7 +341,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "e505ccadc4f2f281131ac4353a939df6ef14714b4795273a156f9b0bf76721a6",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "REPRODUCIBILITY.md",
@@ -307,7 +355,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "ff57a743217484cde281d005c3309bf36d5673bb262fa13a4f6dd47abe7a7100",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "RESEARCH-BRIEF.md",
@@ -319,7 +369,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "3fc2cc7cb3c95ac00e4cc890575e314ce3674a6a5e3859e71decfe03ea7c84c5",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "RESEARCH-CHANGELOG.md",
@@ -331,7 +383,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "e9a0eb795e52864f5b71c350cba42c0995dc6549c3c8521e252d29080ee2edb2",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "RESEARCH-EVIDENCE.json",
@@ -343,7 +397,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "1ac98f49f0f38d8474dcac531ae60f73659a9b0ed1d156a97e550ed2f7bcd4a6",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "RESEARCH-FAQ.md",
@@ -355,7 +411,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "2e6e5c576746d045c50cb636a84ec55edd6aa8e149a8abddd764b7b3e8773189",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "RESEARCH-INDEX.md",
@@ -367,7 +425,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "9ebe935a59645dbee34efe9ac37fe4cb8208faa0765e4f3ec52567a8cb2d8b7f",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "RESEARCH-PRINCIPLES.md",
@@ -379,7 +439,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "e843f5f457b2c4c49a6bf8e401c06c9fecc2620a71d30c37299c3359251c18af",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "RESEARCH-SOURCES.md",
@@ -391,7 +453,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "3fa9fa01a12d653f49b1dddb7e242688bd400c6c66c088ce71640c78ca4fdeea",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "ROADMAP-21-50.md",
@@ -403,7 +467,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c2f718593ca5e6c6e79fa7373b90bfc60ec8314278cfc1991f21e4b0fcf22cd9",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "ROADMAP-51-80.md",
@@ -415,7 +481,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "422cb39f6548c63559ed2bfcc17509be52b30f7dab7ba4ea8a879dee2356c2bb",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "SECURITY.md",
@@ -427,7 +495,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "6a1905e404671c2e51edca0d27a3a3abba10816e507d7a71956410dce0c76602",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "SHA256SUMS",
@@ -439,7 +509,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "9409397a5846636265a767085504729a62b8f569558a28938b30b22fb7f8170e",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-language-validation/README.md",
@@ -451,7 +523,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "6d6a171f1028c465957fe33ac33f94ce554ab65288b6ca0e140aba490700d17b",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-language-validation/SHA256SUMS",
@@ -463,7 +537,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "4130499af8330aa8a12f29ca8dbdbcda602e96ec9ceb89949601217b15697840",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-language-validation/check.py",
@@ -475,7 +551,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "76dd6efe10df7d6947dc6861b670ec6f962241ae3716a0f7328b3c1672e5fb31",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-language-validation/evaluator.c",
@@ -487,7 +565,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "08d320e26f6e114ae94ff7676ab37f3ace97d74398f502b7efa92ae5fce03d46",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-language-validation/result.json",
@@ -499,7 +579,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "6e721234cd2884359dd26b7b3d834c898921e94ea7fe0db0084743bbbc1bd287",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-policy-language/README.md",
@@ -511,7 +593,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "adfe53f06045523f0b4695283444018995885bc63d1f5b2b8d71d0af2e02a020",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-policy-language/SHA256SUMS",
@@ -523,7 +607,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "116bf36aad76b122ae8d7245047b5fa1769c0ab7dc38e050003a77c1fa34a7af",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-policy-language/check.py",
@@ -535,7 +621,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "440db2040c881b0cb6c63b2486a2d66f5ba97d2c85ef74b508063022b7a55f44",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-policy-language/result.json",
@@ -547,7 +635,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "70b4c1b2693d407f84c2278f84c7245a901daf3099dfa2fe29c5fc0e2be03224",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/morning-20261210/README.md",
@@ -559,7 +649,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "46f3fc9d86271df808adf58ebcc2e1b5d6747aa72835b6cfaf21c5a4b200957f",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/morning-20261210/SHA256SUMS",
@@ -571,7 +663,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "697340c1e08292e352ce412645a2264a5db87e74112d1fc4a773390257be8c38",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/morning-20261210/experiment.py",
@@ -583,7 +677,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "2b29798b671b2ab155ce8425dd4312f6a78bf07793241cede3d9103b314f9e51",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/morning-20261210/part1.json",
@@ -595,7 +691,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "a6e8b4363fc9e475bf90ce7969930cbda141e1523c5ae9e5934ba8ca46c0ba97",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/morning-20261210/part2.json",
@@ -607,7 +705,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "30b3af95bf7c8b9e840e94af3abc3bfcedaba0a793ffc313eb2352717bf3cfa4",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/morning-20261210/part3.json",
@@ -619,7 +719,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "0d0e70f4a9506534e84dea15d1556b9650a886819a3ee893de818f2449d5961b",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/morning-20261210/part4.json",
@@ -631,7 +733,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "dcf935c7d0b59821c437c29ceed308a104e0331d0dcefe26ad381be522a9f293",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/morning-20261210/part5.json",
@@ -643,7 +747,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "6646d119b3c40823ef25fafcf0e757ff27463e1d40748170228396b6856853f3",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/morning-20261210/round05.json",
@@ -655,7 +761,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "1f2ce92de6439213d0793e820cc568fef53bb2dc4dfb80ff301e8e2e25e32d54",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/morning-20261210/round06.json",
@@ -667,7 +775,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "9496120733906e9303225e7f5da9e0d02144adc636b0cb4ace4b4e372e1dbbc3",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-02/README.md",
@@ -679,7 +789,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "e5d5c0915104c07d141a2c5301a85a252450548126e8e0fc0825135a69084a6a",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-03/README.md",
@@ -691,7 +803,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "190eaaa862cda246a00861abfbc58f86563db5baf99e0dc1b38bb7c79a6e223f",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-04/README.md",
@@ -703,7 +817,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "4af6d6aea618950a7ecc7fa9ecce769a0b44bc87d538886381b49c60dbfb8215",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-05/README.md",
@@ -715,7 +831,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c4fa6c6d5337b64ff85941e2ca99cb0b1d1e58e3eab5795f9f91b24cdb9eca7c",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-06/README.md",
@@ -727,7 +845,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "504f21f92f3d66eeefa66dd30b2e3bc4e9da123ce0e8afc72c415b745a21f8d1",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-07/README.md",
@@ -739,7 +859,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "3c420fd67fd402bccc7be1b4be5fc730f38da656dd88983ed5f3b05355d037c4",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-08/README.md",
@@ -751,7 +873,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "ed89790099634356ee71a5e661d950a26b6b5a5b05df75e057693118961f3884",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-09/README.md",
@@ -763,7 +887,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "3be0cc337a081b688d1d21a4debf2183b546b29b01d1298da378455941229925",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-10/README.md",
@@ -775,7 +901,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "b73338333a876180d824f175830b55bd30693f9c91cedb9d53a88faf1ec2374c",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-10/experiment.js",
@@ -787,7 +915,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "d3c86de31900b48969ebe1b48b8378deeecc412816090eb5a6facc6ad4d4a8a2",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-r3/round-10/result.json",
@@ -799,7 +929,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "1641240e0494caae234ad8014f03de7382ede2622a6c9ebacc615d65f6254f52",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-validation-r2/README.md",
@@ -811,7 +943,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "aee496e3b9bd08c0c002dcbb2d10eee44936b0c9498639eae0df4c766bd13e3d",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-validation-r2/SHA256SUMS",
@@ -823,7 +957,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c552290a228ec49801916cd48af415685dc298313da8ca1068b158a8b3e5d4cf",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-validation-r2/check.py",
@@ -835,7 +971,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "b0b59ea14a47368e022880f8e82019761bf90936194ee28c26248b302f7f4cb2",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-validation-r2/policy_analysis.json",
@@ -847,7 +985,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "353a47d0fdd3790a383edb857d6d326acde4e1596336b1c000ffbfb5a9114f47",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-validation-r2/policy_analysis.py",
@@ -859,7 +999,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "922ec9dc1e16a03dbe68fda767a12f24001371282a1e4e9347ec53bec58ac9a4",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-validation-r2/replay.json",
@@ -871,7 +1013,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "6891b90ad71de9aad1b6288e47dc487b248a0dafe347add9d99f7d26057e2280",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-pql-validation-r2/result.json",
@@ -883,7 +1027,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "6891b90ad71de9aad1b6288e47dc487b248a0dafe347add9d99f7d26057e2280",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-remediation/README.md",
@@ -895,7 +1041,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "0f5ea4745a8db253e96d799d9ca05cb81b38b5832957c31efc9c118f5a0b84fc",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-remediation/SHA256SUMS",
@@ -907,7 +1055,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "bf839c5bef65799b702019ebcb2b5aef15b34e2c8e116e30b0c9dadcd8bffa11",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-remediation/check.py",
@@ -919,7 +1069,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "7f9e39a684eede0b3bbefd0919f1a9a29ce1efd2fbce8911dd6eb6faa931e7fd",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-remediation/result.json",
@@ -931,7 +1083,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "8e343efd2fb43490a52179f4eee5254d1dc4e3299ccbfee6700dc9fa0d4a7dc3",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-validation-02-03/README.md",
@@ -943,7 +1097,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c6433da822f708f5fffedfe5330e8a43712fad0c42ffa3c7655f902686573404",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-validation-02-03/SHA256SUMS",
@@ -955,7 +1111,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "9ee58af8f509e651ab08421bb395e793a9fd73eed9be5bc0460cfdf315ea39c1",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-validation-02-03/check.py",
@@ -967,7 +1125,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "ef9cb3998f79203fa9f7345931413ca754083ce32c56c5a6404f1c6fba504ab7",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-validation-02-03/result.json",
@@ -979,7 +1139,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "7b04d01440f06558ef6fa7ee9c7f23e0e1844c5da2150a3ba0842cc7509aa8dd",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-validation-04-05/README.md",
@@ -991,7 +1153,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "079bd350f9d3c0d0e9ecc92627d4f11fa5004d059bf9032025f1c0d5a286fdf4",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-validation-04-05/SHA256SUMS",
@@ -1003,7 +1167,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "2d50ef6ba277ce718e49dd32be723b38c2efa43346862ee81906716c65b6c942",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-validation-04-05/check.py",
@@ -1015,7 +1181,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "cef8eaf4182c2249672820f46b010e1e9cc6587baa35d7a8eb7f2f2b351d9cfe",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "c1-validation-04-05/result.json",
@@ -1027,7 +1195,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "93dc72c365e24687e560c341726e312be1dca262eff32d56a9696ef4bb1256d2",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "docs/.nojekyll",
@@ -1039,7 +1209,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "docs/de/index.html",
@@ -1051,7 +1223,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "faad6d5dd4c452df31258f9df74a1a61efec37202b8fddf60a042877242526ab",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "docs/feed.xml",
@@ -1063,7 +1237,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "3de56d2554d34a131ea85d3cf13dceef47bb77af0fb36c34a88698336e244a65",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "docs/google8390df44ba7bf66c.html",
@@ -1075,7 +1251,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_DEPOSIT",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "755d31f27a248c5f691983083cad923298ecfd7ac35b93eb5ea451c02df90f9f",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "docs/index.html",
@@ -1087,7 +1265,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "5146bec18ed8211f211066ffe39e6871ff8ee7027d417e80cdd4599de6d6f4fd",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "docs/research/authorization-freshness.html",
@@ -1099,7 +1279,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "0ccd50b4b4ebecbbafa8d0a4309fb1a878d17a54530d5fc032b268e5d0284bb3",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "docs/research/index.html",
@@ -1111,7 +1293,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "38fcebbba3b69e24f15c2c871648a5fc872ccb06df0b8d5ce1c493968e01d965",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "docs/sitemap.xml",
@@ -1123,7 +1307,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "2aa27316e13a4dfdde2c4478a9549646936dcd9703027ef2aa0661c92276a2cf",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round03/check.py",
@@ -1135,7 +1321,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "HOLD_PRIVATE_ORIGIN_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "2741d96a95ba5a8c27669977255436f8dda9f2d7858577fb2c3c4a20b3b472b6",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round03/result.json",
@@ -1147,7 +1335,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "1410400e00596d76c03241296214a3cd670f6ab59458efd99ce39d1373c4fa4b",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round05/check.py",
@@ -1159,7 +1349,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c9873040ded2cbc5758355201dc1ff8a68b708f00cf7da6800045a67a5d1d1db",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round05/result.json",
@@ -1171,7 +1363,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "9f0a773960b810b91e63eeac95063ef4ced4295311afe96b8638c73f92ef8985",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round06/check.py",
@@ -1183,7 +1377,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "d7c4cefd3e3513157f2263779c6972877354173b310a9f2d86979a923426316e",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round06/result.json",
@@ -1195,7 +1391,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "394faf99c0c30df34af897910c6eae88a2695f2b8d1d06e85822cf0e9f3bce76",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round07/check.py",
@@ -1207,7 +1405,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "3e81cfe159eb9319f7f0d35f24f87dd4a6b7a492ce8db5d42cb3faab422e7fb4",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round07/result.json",
@@ -1219,7 +1419,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "61dd1888d52dede0b76f67edcc756b04b30fa37fb35cc577786b729e03f94db6",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round08/check.py",
@@ -1231,7 +1433,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "b0db2cb85ffbb471f50ee74ee4d9a46c48cf0f002763a9060b60e08a9ba4f416",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round08/result.json",
@@ -1243,7 +1447,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "3524f585c645d608d3a2ac9bd47c93a18895dcf393701d0a8f7a5b9a7dfdb9a1",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round09/check.py",
@@ -1255,7 +1461,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "574d95f76007ccf97119d189af3071caca4b9ddffc6951717f382cea8576b1ad",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round09/result.json",
@@ -1267,7 +1475,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "14e90dbbef6d178104cf96dd2dc5019658b070f20003b21f077c228ba28e4186",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round10/check.py",
@@ -1279,7 +1489,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "b5892e5b7d22df40730c95549cdec72f26e40ac96697ecc9dd15238cb59e1b7f",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round10/result.json",
@@ -1291,7 +1503,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "611ac8dcbb6de8191658b8138433b92f6a8cbcbd7866dcb8c40bc819ec527dd0",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round11/check.py",
@@ -1303,7 +1517,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "5f866ee943051e989f118b95d7cfa738c2777d14acf5d9dfe0bec6ebdf11fe58",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round11/result.json",
@@ -1315,7 +1531,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c1447bf43cbc66ed1d2a033d12667dffcd55ff5c745f967cdfb48e475c06ef19",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round12/check.py",
@@ -1327,7 +1545,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "31b3f1c45a6e55797e0f6ce59cb76f019ed1d519fc437cfca311af387113fbc8",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "experiments/round12/result.json",
@@ -1339,7 +1559,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "a7f43ead30a8c5c42eba7db9be6449c05f3705f11225c9df3e57af4234554572",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "notes/01-diversity-and-recovery.md",
@@ -1351,7 +1573,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "fe711e5e3001dc0adee43f856491f55941593d2b07374a47a18f88bba85371b5",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "notes/02-common-binding.md",
@@ -1363,7 +1587,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "60848ee180b37c75e226b4fdf53ada0b77b41c7597c8dd106ec391c541025a02",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "research-paper/C1-PQL-MANUSCRIPT-DRAFT.md",
@@ -1375,7 +1601,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "e69241239a4f5fab5c9981f1a784d32afa37f4ed2df3a2f348b83973f502e3d1",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "research-paper/COMMUNITY-RESEARCH-COMMUNICATION-20261210.md",
@@ -1387,7 +1615,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c34cd9dc729a099ad1c92f5ad4ce396c41ce007c0242c37643bae821165392d2",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "research-paper/CONTRIBUTOR-ATTRIBUTION-20261210.md",
@@ -1399,7 +1629,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "37d83b2358489efed7d8803c0d7b6c70212e60ea1d9f7969dd0e2843ebdd434e",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "research-paper/DOI-PUBLICATION-WORKFLOW.md",
@@ -1411,7 +1643,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "2f324a949d5e6d4ba8735307e2f442b5761dd9bdb856202286de20654cd88a5e",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "research-paper/QRI-RESEARCH-REQUESTS-20261210.md",
@@ -1423,7 +1657,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "40f0a5524c16833c531d954d1bf3a4ad3f965c4b6f87e3709a376e65d7d87027",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "research-paper/QUANTUM-THREAT-SOURCE-REVIEW-20261210.md",
@@ -1435,7 +1671,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "32f7133a8a88bd1a1dcec1e7e81e12d2d3416d154a0b1fd20e3967162cebc5b4",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round13/README.md",
@@ -1447,7 +1685,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "219088ae6fbc430c9d3aa4331c0dfa3a5596e88ab6401edb673fadd4ea8a92c3",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round13/SHA256SUMS",
@@ -1459,7 +1699,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "3550e824b08249f3127d1bdf70c68ad34a686132ad46cff15e1959f599cd6965",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round13/check.py",
@@ -1471,7 +1713,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "bfcf1de3456a3852cbea21756b9e9e1d48ba916928b58cce9cc04ac4918df921",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round13/result.json",
@@ -1483,7 +1727,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "7c836764c2098ea1f75396324de4b287ad0796de6753b2ad7d87e792e58f5c61",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round14/README.md",
@@ -1495,7 +1741,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "cdbd160124e9f669bc9f19ad215e48412937e172db12af3425063c9cca7b0382",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round14/SHA256SUMS",
@@ -1507,7 +1755,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "bd9a5e7f4082ebe33f28f8354d6832226f18932d281b2b1c4a3b67a6776eace7",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round14/check.py",
@@ -1519,7 +1769,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "bc705d80764cffbd20f0894747e6ad829b10461cbd34b3485c13ab92e02c7e5d",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round14/result.json",
@@ -1531,7 +1783,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "168daaf843804ff9d862c7ebf21789fbfcfbb3512f2fe103cad956ab2653d699",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round15/README.md",
@@ -1543,7 +1797,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "d5b217be666400f94434e26b69cbcab6ca0952a6f22112b49c8e2b170c594d02",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round15/SHA256SUMS",
@@ -1555,7 +1811,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "5eb7895969298b0b4721c82b45f1dfb681b8419d05376ba522e1d5ff88ec0463",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round15/check.py",
@@ -1567,7 +1825,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "cb55937504800405804fc8cc0bbcc485ac341e241febbb8900c9be4c2dc6db72",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round15/result.json",
@@ -1579,7 +1839,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "65303e8dfe849c849875cb78d1a2a83f31273936073a32d08ded2200f7a8db03",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round16/README.md",
@@ -1591,7 +1853,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "7fbae2e132951e5727457e24f485d554d5cf713345bbfeea004ac3976f6c4c0f",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round16/SHA256SUMS",
@@ -1603,7 +1867,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "d59db04105cb8c332e832e2cc4389054befd5b5b61fe40c3aec895615a86d343",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round16/check.py",
@@ -1615,7 +1881,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c970a408c1f8e593f8930c2dc727adc53c3bbe9c82ebc5a72aa6dba86492dcbb",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round16/result.json",
@@ -1627,7 +1895,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "7b4bbd04931ae9b7fda4e5077250f5df6ed3dd2e0c0d48b63e78739a3381d638",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round17/README.md",
@@ -1639,7 +1909,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "f1cc31608ef57a549832402bdc0f19495bcdadc4647cbc544be4c531d6c2d21f",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round17/SHA256SUMS",
@@ -1651,7 +1923,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "1426a342bdd7eebf1d2a0dd44ba44f8a863b2ec3db342440e2ada7a937831656",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round17/check.py",
@@ -1663,7 +1937,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "d161360912bf1d8fa091855a057e6a7605c5da4c871f3c3efe7af268a1cbe57e",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round17/result.json",
@@ -1675,7 +1951,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "53acb74592cad571b17e3a08f7048edd6677e49dc207dba796ad8ed8073fb11b",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round18/README.md",
@@ -1687,7 +1965,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "f2d984715cae3f6564679301a9c34111a75633a08087f4d3317ef6d43ea63096",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round18/SHA256SUMS",
@@ -1699,7 +1979,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "363eea109e001ed8c55ebe2e222574483fb300dd84b791fb4abb3448995519d2",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round18/check.py",
@@ -1711,7 +1993,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "80d4b2624735f941a524df97d41d9e8036119c5d9c2da0cb1f20e325047be2da",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round18/result.json",
@@ -1723,7 +2007,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c346c11533cc24de9cb184066c724f4057c657a07274425c3f09ca72ccdf6557",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round19/README.md",
@@ -1735,7 +2021,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c222e0e1a6033d28b8d56fa7b98978aa6a1be812849f5556bd016b60509847fc",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round19/SHA256SUMS",
@@ -1747,7 +2035,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "032646b67809eaab38cf7a41d773f6909e11730095f619d4afe034fa0000acac",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round19/check.py",
@@ -1759,7 +2049,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "2d31414fb15cd3ed216f839de2696ebcb1f47b20c4e510703a573631ef7bb443",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round19/result.json",
@@ -1771,7 +2063,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "6a86af95882dc42828dc3c880976c0876406f452e316262cc4612a431d17cc38",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round20/README.md",
@@ -1783,7 +2077,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "d77b4aad821212ea2ad402888156984b2196e565d6061c221a84b121485684f5",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round20/SHA256SUMS",
@@ -1795,7 +2091,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "7f4e617053c279fcce50ad6bd4514151e4f35a1c1291385014a575a56bf83123",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round20/check.py",
@@ -1807,7 +2105,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "f6dd839fa53aaf6db5c8621ff2a459c6ee5cff8f77f48ad49a429dfd3f118c0e",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round20/result.json",
@@ -1819,7 +2119,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "f0cd2c1f91d5aba2aa685cf8d6513197ba36052c5705e0f1d3086e4cec5ed048",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round21/README.md",
@@ -1831,7 +2133,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "9f96519dfd1e281512510162c198ccb0cbd794a181004d3e11121b186fc29934",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round21/SHA256SUMS",
@@ -1843,7 +2147,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "5046279b613e6f5d73c2c8d6ede2520fcc0e5d7541f893dc51d03eb4b722ce25",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round21/check.py",
@@ -1855,7 +2161,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "4e389ca6ff00799d13d6c63b97247b59691f29967011d22062b0d7f1d6a22613",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round21/result.json",
@@ -1867,7 +2175,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "1792fc785e0455e8e3b44a78f7241afdb51585c11cb2715bea72ab235bb93098",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round22/README.md",
@@ -1879,7 +2189,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "5386e5c81316cb4961835c4295fb4d7d80df8f0011cd950a658b02fbae092abf",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round22/SHA256SUMS",
@@ -1891,7 +2203,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "6eee690fcfcfd3cdf821dfe8c977c214282293b70f85e91a7450bcbc6f143de0",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round22/check.py",
@@ -1903,7 +2217,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "da8483d37035db70336acb26ae08439a1151f295f9c23d7929bf554a4f0495f1",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "round22/result.json",
@@ -1915,7 +2231,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "7192f254e44d74c4c901ba0d8dd5c4e67acdd38a540409c5502cc2a00d7ef6e7",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "tools/check-publication-xml.py",
@@ -1927,7 +2245,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "30f3e084828bfa9b25188b959bfe5422188eec2d82d4c036552afceeeb0b1c75",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "tools/check-publication.cjs",
@@ -1939,7 +2259,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "ab0f665bf5fec23f2a6677cbb8d7c0171c61d2d5a7634e61208f30c24f2be243",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "tools/check-release-metadata.py",
@@ -1951,7 +2273,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "EXCLUDE_FROM_INITIAL_DEPOSIT_UNLESS_REVIEWED",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "31c70ea596794f190063134db03dcd00454281b7ae4cd099a0ff30335c2216c3",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "validation-23-50/README.md",
@@ -1963,7 +2287,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "dbb3c2eb63e7ea378802d6ebe652f4fd8d3821e894fd662dfcc1d91df68d00fc",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "validation-23-50/SHA256SUMS",
@@ -1975,7 +2301,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "61c2005033486fd9d176c042c008fe3260270d2e5beff0bc4eea4d669a10a5e1",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "validation-23-50/check.py",
@@ -1987,7 +2315,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "c9b0443a481f9d72ff669e1a77305fadf96543d06edd86efe04d0ee85e8f8245",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "validation-23-50/prior_replay.tsv",
@@ -1999,7 +2329,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "1478e708488e7822e9b93d9f28a38f9c363e480c70f1a8bfac9325f651f9f96a",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "validation-23-50/replay_prior.py",
@@ -2011,7 +2343,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "2fb9d0cbd8d8875829758bdf4899c51f40d85713f2f6b19143bd5622f01c8a10",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "validation-23-50/result.json",
@@ -2023,7 +2357,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "681e672d3a4f833b7c2fe6abe6126c0fe8d99182082e654e887d259c4d7f28fe",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "validation-23-50/symbolic.json",
@@ -2035,7 +2371,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "b4c1b0c255fe4d9c995e0004352cb4a2adf181b6a31d93771e2a9dc5d7f4603c",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "validation-23-50/symbolic.py",
@@ -2047,7 +2385,9 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "d637292eb9f13f4bbb5f94302993a25f435ad3eef0cfeebf7915d6aa6abf1ad5",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     },
     {
       "path": "validation-23-50/timings-compact.json",
@@ -2059,7 +2399,11 @@
       "rights_status": "UNVERIFIED",
       "rights_evidence": null,
       "archive_disposition": "CANDIDATE_PENDING_REVIEW",
-      "license_granted": false
+      "license_granted": false,
+      "sha256": "d595a303da7509af765a10b8078340e98a902849db79f3d08d18142a9fb63e69",
+      "integrity_evidence": "GitHub Actions run 48601618848 / job 149349511387; pinned public tree; rights remain UNVERIFIED"
     }
-  ]
+  ],
+  "integrity_run": 48601618848,
+  "integrity_job": 149349511387
 }
