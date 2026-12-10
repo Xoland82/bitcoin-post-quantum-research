@@ -18,6 +18,10 @@ jobs:
           fetch-depth: 1
       - name: Static publication checks
         run: node --version && node tools/check-publication.cjs
+      - name: Parser self-tests and negative controls
+        run: python3 --version && python3 tools/check-publication-xml.py --self-test
+      - name: XML and canonical navigation checks
+        run: python3 tools/check-publication-xml.py
       - name: Historical artifact integrity
         run: |
           sha256sum --version
