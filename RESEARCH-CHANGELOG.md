@@ -27,4 +27,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [BRP-03 global scientific visibility](research-paper/BRP-03-GLOBAL-SCIENTIFIC-VISIBILITY-20261210.md); public-tree scope inventory and research-library license navigation. No expanded grant or external outreach.
 
+- 2026-12-10: [S1-02 state identity and scope binding](c1-pql-s1/round-02/README.md), executed finite relation comparison and negative controls; [continuation and open gates](research-paper/CONTINUATION-AND-OPEN-GATES-20261210.md). No new license or formal release.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.

@@ -1,0 +1,269 @@
+{
+  "trustedViewCases": 57,
+  "grantTuples": 16,
+  "queryTuples": 16,
+  "verifierStates": 2,
+  "comparisons": 29184,
+  "accepted": 80,
+  "rejected": 29104,
+  "mismatches": 0,
+  "malformedResults": [
+    {
+      "label": "missing-query",
+      "accepted": false
+    },
+    {
+      "label": "string-version",
+      "accepted": false
+    },
+    {
+      "label": "unknown-context",
+      "accepted": false
+    },
+    {
+      "label": "unknown-scope",
+      "accepted": false
+    },
+    {
+      "label": "extra-field",
+      "accepted": false
+    },
+    {
+      "label": "array-query",
+      "accepted": false
+    },
+    {
+      "label": "missing-request",
+      "accepted": false
+    },
+    {
+      "label": "missing-grant",
+      "accepted": false
+    },
+    {
+      "label": "invalid-view",
+      "accepted": false
+    },
+    {
+      "label": "malformed-view",
+      "accepted": false
+    },
+    {
+      "label": "unknown-verifier",
+      "accepted": false
+    },
+    {
+      "label": "truthy-verifier",
+      "accepted": false
+    },
+    {
+      "label": "duplicate-current",
+      "accepted": false
+    },
+    {
+      "label": "conflicting-current",
+      "accepted": false
+    }
+  ],
+  "mutantDisagreements": {
+    "ignore-verifier": 80,
+    "first-match": 64,
+    "ignore-current-version": 80,
+    "ignore-current-scope": 80,
+    "ignore-grant-context": 80,
+    "ignore-grant-version": 80,
+    "ignore-grant-scope": 80,
+    "ignore-grant-request": 80
+  },
+  "firstCounterexamples": {
+    "ignore-verifier": {
+      "view": [
+        {
+          "context": "A",
+          "version": 0,
+          "scope": "X"
+        }
+      ],
+      "grant": {
+        "context": "A",
+        "version": 0,
+        "scope": "X",
+        "request": 0
+      },
+      "query": {
+        "context": "A",
+        "version": 0,
+        "scope": "X",
+        "request": 0
+      },
+      "verified": false,
+      "expected": false
+    },
+    "ignore-grant-request": {
+      "view": [
+        {
+          "context": "A",
+          "version": 0,
+          "scope": "X"
+        }
+      ],
+      "grant": {
+        "context": "A",
+        "version": 0,
+        "scope": "X",
+        "request": 0
+      },
+      "query": {
+        "context": "A",
+        "version": 0,
+        "scope": "X",
+        "request": 1
+      },
+      "verified": true,
+      "expected": false
+    },
+    "ignore-grant-scope": {
+      "view": [
+        {
+          "context": "A",
+          "version": 0,
+          "scope": "X"
+        }
+      ],
+      "grant": {
+        "context": "A",
+        "version": 0,
+        "scope": "Y",
+        "request": 0
+      },
+      "query": {
+        "context": "A",
+        "version": 0,
+        "scope": "X",
+        "request": 0
+      },
+      "verified": true,
+      "expected": false
+    },
+    "ignore-current-scope": {
+      "view": [
+        {
+          "context": "A",
+          "version": 0,
+          "scope": "X"
+        }
+      ],
+      "grant": {
+        "context": "A",
+        "version": 0,
+        "scope": "Y",
+        "request": 0
+      },
+      "query": {
+        "context": "A",
+        "version": 0,
+        "scope": "Y",
+        "request": 0
+      },
+      "verified": true,
+      "expected": false
+    },
+    "ignore-grant-version": {
+      "view": [
+        {
+          "context": "A",
+          "version": 0,
+          "scope": "X"
+        }
+      ],
+      "grant": {
+        "context": "A",
+        "version": 1,
+        "scope": "X",
+        "request": 0
+      },
+      "query": {
+        "context": "A",
+        "version": 0,
+        "scope": "X",
+        "request": 0
+      },
+      "verified": true,
+      "expected": false
+    },
+    "ignore-current-version": {
+      "view": [
+        {
+          "context": "A",
+          "version": 0,
+          "scope": "X"
+        }
+      ],
+      "grant": {
+        "context": "A",
+        "version": 1,
+        "scope": "X",
+        "request": 0
+      },
+      "query": {
+        "context": "A",
+        "version": 1,
+        "scope": "X",
+        "request": 0
+      },
+      "verified": true,
+      "expected": false
+    },
+    "ignore-grant-context": {
+      "view": [
+        {
+          "context": "A",
+          "version": 0,
+          "scope": "X"
+        }
+      ],
+      "grant": {
+        "context": "B",
+        "version": 0,
+        "scope": "X",
+        "request": 0
+      },
+      "query": {
+        "context": "A",
+        "version": 0,
+        "scope": "X",
+        "request": 0
+      },
+      "verified": true,
+      "expected": false
+    },
+    "first-match": {
+      "view": [
+        {
+          "context": "A",
+          "version": 0,
+          "scope": "X"
+        },
+        {
+          "context": "A",
+          "version": 0,
+          "scope": "X"
+        }
+      ],
+      "grant": {
+        "context": "A",
+        "version": 0,
+        "scope": "X",
+        "request": 0
+      },
+      "query": {
+        "context": "A",
+        "version": 0,
+        "scope": "X",
+        "request": 0
+      },
+      "verified": true,
+      "expected": false
+    }
+  }
+}

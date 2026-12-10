@@ -126,3 +126,8 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## BRP-03 — international visibility and legal assurance
 
 - [Approved integrated workstream](research-paper/BRP-03-GLOBAL-SCIENTIFIC-VISIBILITY-20261210.md) and [exact public-tree scope baseline](research-paper/BRP-03-PUBLIC-SCOPE-BASELINE-20261210.json). Three version-bound grants only; indexing, independent rights review and actual audience effects remain separate.
+
+## S1-02 — state identity and scope binding
+
+- [Bounded state identity experiment](c1-pql-s1/round-02/README.md): 29184 finite comparisons, 0 mismatches, fourteen malformed/ambiguous controls denied, eight deliberate defects detected. Trusted state and verifier premises assumed; no integrated cryptographic proof.
+- [Consolidated continuation and open gates](research-paper/CONTINUATION-AND-OPEN-GATES-20261210.md).
