@@ -9,4 +9,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 - 2026-12-10: [dedicated research note](https://github.com/Xoland82/bitcoin-post-quantum-research/commit/d0f62453e954d27695d29ccd96d3b3e40d4d5dcb), [navigation correction](https://github.com/Xoland82/bitcoin-post-quantum-research/commit/00920ebc844b4512c3bee81f836066bd3116496e).
 - 2026-12-10: BRP-01 citation, evidence, reproducibility, security and website documentation package. See [BRP-01 status](BRP-01-STATUS.md).
 
+- 2026-12-10: [R3-10 supplementary executable recheck](c1-pql-r3/round-10/recheck-20261210/README.md), same-author finite result comparison; [public research participation](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/6). No new round or security claim.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.

@@ -1,0 +1,18 @@
+{
+  "policies": 15,
+  "contexts": 3840,
+  "comparisons": 15360,
+  "eligible": 8192,
+  "fresh": 3584,
+  "noFresh": 4608,
+  "historyCounterexamples": 2560,
+  "sufficientContexts": 1041,
+  "sufficientChecks": 3840,
+  "first": {
+    "selector": 1,
+    "corrupt": 0,
+    "priorMessage": 5,
+    "path": 5
+  },
+  "mismatches": 0
+}

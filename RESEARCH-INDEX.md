@@ -98,3 +98,8 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## S1 priority solution sprint — 2026-12-10
 
 - [C1-PQL S1: 30 defensive solution research packages](C1-PQL-S1-ROADMAP.md) — proposed finite priority lane, existing R3–R8 retained; no completed S1 experiments or new security claim at admission.
+
+## R3-10 supplementary recheck — 2026-12-10
+
+- [Executable arithmetic/set recheck](c1-pql-r3/round-10/recheck-20261210/README.md): all archived finite-model result fields matched; 15,360 path and 3,840 context comparisons, zero mismatches. Common authorship, not independent replication or new numbered round.
+- [Join the research](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/6): open international participation and review invitation.
