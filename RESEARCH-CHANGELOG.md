@@ -13,4 +13,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [R9 research and solution roadmap](C1-PQL-R9-ROADMAP.md) and [binding publication rule](RESEARCH-PUBLICATION-RULE.md), planning and governance only.
 
+- 2026-12-10: [Founder contributor licensing intent](research-paper/CONTRIBUTOR-LICENSING-INTENT-20261210.md) and publication rule amendment; intended beneficiaries recorded, no license grant or change to release gate.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.

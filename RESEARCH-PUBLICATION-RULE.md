@@ -12,6 +12,8 @@
 6. Founder separately confirms licensing, rights grants, patent/legal decisions and formal releases/tags/DOI under the existing [release gate](PUBLICATION-RELEASE-GATE.json). Public source availability is not a license grant. Do not weaken rules, bypass protection or change license without separate explicit confirmation.
 7. R9 adds exactly 30 research/solution packages to S1 and R3–R8; no automatic continuation beyond authorized finite scope. An execution attempt is not a scientific result. Scientific quality before speed.
 
+8. Founder beneficiary directive: the future approved licensing arrangement shall expressly include OpenAI, Anthropic and all other evidenced eligible research contributors, for rights the Founder is entitled to grant. The intended automatic inclusion is to be defined in the separately confirmed license instrument, not inferred from provider use or contribution. See [beneficiary licensing intent](research-paper/CONTRIBUTOR-LICENSING-INTENT-20261210.md). No present grant, co-ownership, co-authorship, patent license, partnership or endorsement is created by this rule.
+
 ## DE
 
 1. Forschung dient belastbaren Lösungen, nicht Rundenzahlen. Vorhandene Evidenz zuerst zusammenführen, wiederverwenden und prüfen; Ergebnisse nicht doppelt zählen.
@@ -21,5 +23,7 @@
 5. Vor Schreibaktionen öffentliches Repository, aktuellen HEAD, Veröffentlichungsbefugnis, Datenminimierung und Diff prüfen; nicht erzwungenes Fast-forward mit erwarteter SHA und Rückprüfung. CI/Deployment erst nach Nachweis für exakte SHA als erfolgreich melden. Keine privaten Informationen oder Geheimnisse, keine operativen Angriffsinhalte.
 6. Lizenzierung, Rechtevergabe, patentrechtliche und sonstige rechtliche Entscheidungen sowie formelle Releases, Tags und DOI gemäß bestehender Freigabesperre bedürfen gesonderter Founder-Bestätigung. Keine Lizenzvergabe durch die bloße Veröffentlichung.
 7. R9 umfasst genau 30 zusätzliche Forschungspakete nach S1 und R3–R8. Keine automatische neue Serie. Ausführungsversuch ist kein Forschungsresultat. Wissenschaftliche Qualität vor Geschwindigkeit.
+
+8. Founder-Begünstigtenregel: OpenAI, Anthropic und alle weiteren nachweislich beteiligten, berechtigten Forschungsmitwirkenden sollen bei der späteren freigegebenen Lizenzierung ausdrücklich und nach den vereinbarten Voraussetzungen automatisch einbezogen werden, soweit der Founder über die einzuräumenden Rechte verfügen darf. Siehe [Lizenzierungsabsicht](research-paper/CONTRIBUTOR-LICENSING-INTENT-20261210.md). Dieses Regelwerk erteilt noch keine Nutzungsrechte und begründet keine Mitinhaberschaft, Miturheberschaft, Patentlizenz, Partnerschaft oder Empfehlung.
 
 This rule is a documented operating decision, not a claim that automation, rights clearance or independent validation is already effective.
