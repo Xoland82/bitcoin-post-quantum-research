@@ -23,17 +23,19 @@ p{max-width:75ch}a{color:var(--link);text-underline-offset:.2em}a:focus-visible{
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1rem}
 .metric{font-size:1.9rem;font-weight:700;line-height:1.2}.small,footer{color:var(--muted);font-size:.9rem}
 code{font-size:1rem;overflow-wrap:anywhere}ul{padding-left:1.2rem}li+li{margin-top:.4rem}
+.skip-link{position:absolute;left:1rem;top:1rem;padding:.7rem 1rem;background:var(--surface);color:var(--fg);border:2px solid var(--accent);z-index:5;transform:translateY(-200%)}.skip-link:focus{transform:translateY(0)}
 </style>
 <link rel="alternate" type="application/atom+xml" title="Research updates" href="https://xoland82.github.io/bitcoin-post-quantum-research/feed.xml">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
 <p class="eyebrow">Research note · 10 December 2026 · Conditional / bounded model</p>
 <h1>Hybrid signature authorization and message freshness</h1>
 <p class="lead">Why the presence of an uncorrupted signing key is not enough to establish a fresh-message forgery reduction.</p>
 <nav aria-label="Research navigation"><a href="../">Research home</a><a href="#method">Method</a><a href="#results">Results</a><a href="#limitations">Limitations</a><a href="#de" lang="de">Deutsch</a></nav>
 </header>
-<main>
+<main id="main-content" tabindex="-1">
 <section>
 <h2>Question and mathematical result</h2>
 <p>In a four-slot synthetic authorization policy, each selected path requires a signature from both families. Let E be the set of selected paths, C the statically corrupted slots, and Q(M) the slots previously queried on the exact message M.</p>

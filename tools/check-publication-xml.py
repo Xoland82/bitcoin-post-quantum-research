@@ -24,6 +24,7 @@ class Page(HTMLParser):
         self.ids, self.links, self.canon, self.bad = [], [], [], []
         self.lang = None
         self.main = self.h1 = 0
+        self.main_target = False
         self.feed(value)
         self.close()
 
@@ -31,7 +32,9 @@ class Page(HTMLParser):
         a = dict(attrs)
         if "id" in a: self.ids.append(a["id"])
         if tag == "html": self.lang = a.get("lang")
-        if tag == "main": self.main += 1
+        if tag == "main":
+            self.main += 1
+            self.main_target = a.get("id") == "main-content" and a.get("tabindex") == "-1"
         if tag == "h1": self.h1 += 1
         if tag in {"script","iframe","form","object","embed","base"} or any(k.startswith("on") for k in a):
             self.bad.append(tag)
@@ -71,6 +74,7 @@ def validate(files, paths):
         ck(page.lang==("de" if p==PAGES[1] else "en"),p+" lang")
         ck(len(page.ids)==len(set(page.ids)),p+" duplicate ID")
         ck(page.main==page.h1==1,p+" main/h1")
+        ck(page.main_target and "#main-content" in page.links,p+" skip navigation")
         ck(page.canon==[url(p)],p+" canonical")
         ck(not page.bad,p+" active content")
         for href in page.links:
@@ -116,7 +120,7 @@ def validate(files, paths):
 
 class Controls(unittest.TestCase):
     def fixture(self):
-        f={p:'<html lang="'+("de" if p==PAGES[1] else "en")+'"><link rel="canonical" href="'+url(p)+'"><main><h1 id="x">Title</h1><a href="#x">Link</a></main></html>' for p in PAGES}
+        f={p:'<html lang="'+("de" if p==PAGES[1] else "en")+'"><link rel="canonical" href="'+url(p)+'"><a href="#main-content">Skip</a><main id="main-content" tabindex="-1"><h1 id="x">Title</h1><a href="#x">Link</a></main></html>' for p in PAGES}
         f["docs/sitemap.xml"]='<urlset xmlns="'+SM[1:-1]+'">'+"".join("<url><loc>"+url(p)+"</loc></url>" for p in PAGES)+"</urlset>"
         f["docs/feed.xml"]='<feed xmlns="'+AT[1:-1]+'"><id>x</id><title>f</title><updated>x</updated><author/><entry><id>one</id><title>x</title><updated>x</updated><link href="'+url(PAGES[3])+'"/></entry></feed>'
         f["RESEARCH-EVIDENCE.json"]=json.dumps({"claims":[{"id":"a","path":PAGES[0],"revision":"a"*40}]})
@@ -129,11 +133,12 @@ class Controls(unittest.TestCase):
         self.assertIn(a,f[p])
         f[p]=f[p].replace(a,b,1)
         self.assertTrue(any(expected in x for x in validate(f,set(f))["issues"]))
+    def test_skip(self): self.mutate(PAGES[0],'href="#main-content"','href="#x"',"skip navigation")
     def test_fragment(self): self.mutate(PAGES[0],"#x","#absent","missing fragment")
     def test_escape(self): self.mutate(PAGES[0],"#x","../../","project escape")
     def test_scheme(self): self.mutate(PAGES[0],"#x","javascript:void(0)","unsafe URL")
-    def test_id(self): self.mutate(PAGES[0],"<main>",'<main id="x">',"duplicate ID")
-    def test_active(self): self.mutate(PAGES[0],"<main>",'<main onclick="x()">',"active content")
+    def test_id(self): self.mutate(PAGES[0],'<h1 id="x">','<h1 id="main-content">',"duplicate ID")
+    def test_active(self): self.mutate(PAGES[0],'<h1 id="x">','<h1 id="x" onclick="x()">',"active content")
     def test_canonical(self): self.mutate(PAGES[1],url(PAGES[1]),SITE,"canonical")
     def test_xml(self): self.mutate("docs/sitemap.xml","</urlset>","</wrong>","sitemap XML")
     def test_dtd(self): self.mutate("docs/feed.xml","<feed","<!DOCTYPE feed><feed","Atom XML")
