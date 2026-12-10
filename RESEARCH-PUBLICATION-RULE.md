@@ -1,0 +1,25 @@
+# Binding research and publication rule / Verbindliches Forschungs- und Publikationsregelwerk
+
+2026-12-10 | Founder decision | Scope: public Bitcoin research repository only.
+
+## EN
+
+1. Conduct research for defensible solutions, not round counts. Reuse and reconcile existing evidence before adding a new result; keep a single linked research progression.
+2. Publish and document all materially new, authorized, safe Bitcoin-only findings, including failed tests, counterexamples, corrections, scoped proofs and defensive solutions. Publish exact source revisions, assumptions, executable code and commands, actual results, environment and hashes where available, and limitations. A material partial result may be a checkpoint, not a completed round. Do not invent missing evidence or duplicate results.
+3. Distinguish proposals, conditional arguments, finite laboratory validation, independently replicated results, actual protocol compatibility and deployed effects. None follows automatically from another. Preserve historical artifacts and make corrections additive.
+4. Maintain public access, research index, changelog and appropriate website navigation. Welcome worldwide independent critique through [issue #6](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/6); no direct permissions, authorship, endorsement or representation implied.
+5. Before publication verify repository identity, current HEAD, scope, rights to disclose, data minimization, additive diff and expected SHA; use non-forced fast-forward and verify readback. Confirm CI and website deployment against exact SHA before claiming success. No private repository data, personal correspondence, secrets, or operational attack material.
+6. Founder separately confirms licensing, rights grants, patent/legal decisions and formal releases/tags/DOI under the existing [release gate](PUBLICATION-RELEASE-GATE.json). Public source availability is not a license grant. Do not weaken rules, bypass protection or change license without separate explicit confirmation.
+7. R9 adds exactly 30 research/solution packages to S1 and R3–R8; no automatic continuation beyond authorized finite scope. An execution attempt is not a scientific result. Scientific quality before speed.
+
+## DE
+
+1. Forschung dient belastbaren Lösungen, nicht Rundenzahlen. Vorhandene Evidenz zuerst zusammenführen, wiederverwenden und prüfen; Ergebnisse nicht doppelt zählen.
+2. Alle materiell neuen, autorisierten und sicher veröffentlichbaren Bitcoin-Erkenntnisse dokumentieren und publizieren, auch negative Befunde, Gegenbeispiele und Korrekturen. Quellenstände, Annahmen, Code, ausgeführte Befehle, tatsächliche Resultate, Umgebung, Prüfsummen soweit vorhanden und Grenzen festhalten. Teilbefunde als Checkpoints kennzeichnen; keine vorgetäuschte Fertigstellung.
+3. Vorschlag, bedingter Beweis, Labortest, unabhängige Reproduktion, Protokollkompatibilität und tatsächliche Wirkung trennen. Historische Nachweise erhalten, Korrekturen additiv ergänzen.
+4. Forschungsindex, Changelog und Website-Navigation nachführen; weltweite unabhängige Mitwirkung über Issue #6 ermöglichen, ohne automatische Berechtigungen oder Autorenschaft.
+5. Vor Schreibaktionen öffentliches Repository, aktuellen HEAD, Veröffentlichungsbefugnis, Datenminimierung und Diff prüfen; nicht erzwungenes Fast-forward mit erwarteter SHA und Rückprüfung. CI/Deployment erst nach Nachweis für exakte SHA als erfolgreich melden. Keine privaten Informationen oder Geheimnisse, keine operativen Angriffsinhalte.
+6. Lizenzierung, Rechtevergabe, patentrechtliche und sonstige rechtliche Entscheidungen sowie formelle Releases, Tags und DOI gemäß bestehender Freigabesperre bedürfen gesonderter Founder-Bestätigung. Keine Lizenzvergabe durch die bloße Veröffentlichung.
+7. R9 umfasst genau 30 zusätzliche Forschungspakete nach S1 und R3–R8. Keine automatische neue Serie. Ausführungsversuch ist kein Forschungsresultat. Wissenschaftliche Qualität vor Geschwindigkeit.
+
+This rule is a documented operating decision, not a claim that automation, rights clearance or independent validation is already effective.

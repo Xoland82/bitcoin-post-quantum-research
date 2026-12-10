@@ -103,3 +103,8 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 
 - [Executable arithmetic/set recheck](c1-pql-r3/round-10/recheck-20261210/README.md): all archived finite-model result fields matched; 15,360 path and 3,840 context comparisons, zero mismatches. Common authorship, not independent replication or new numbered round.
 - [Join the research](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/6): open international participation and review invitation.
+
+## R9 integrated solution research — 2026-12-10
+
+- [30 additional research and solution packages](C1-PQL-R9-ROADMAP.md) — planned after S1 and R3–R8, distinct scope; no completed R9 experiments at admission.
+- [Binding research and publication rule (EN/DE)](RESEARCH-PUBLICATION-RULE.md) — evidence, publication, worldwide critique and separate license/release approval.

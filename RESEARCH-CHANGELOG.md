@@ -11,4 +11,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [R3-10 supplementary executable recheck](c1-pql-r3/round-10/recheck-20261210/README.md), same-author finite result comparison; [public research participation](https://github.com/Xoland82/bitcoin-post-quantum-research/issues/6). No new round or security claim.
 
+- 2026-12-10: [R9 research and solution roadmap](C1-PQL-R9-ROADMAP.md) and [binding publication rule](RESEARCH-PUBLICATION-RULE.md), planning and governance only.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.
