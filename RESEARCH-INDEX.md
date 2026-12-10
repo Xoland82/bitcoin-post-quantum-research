@@ -94,3 +94,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## QRI research intake — 2026-12-10
 
 - [QRI-01–09: defensive cryptography, state, migration and resource research requests](research-paper/QRI-RESEARCH-REQUESTS-20261210.md) — scoped extensions of existing research questions, not completed rounds.
+
+## S1 priority solution sprint — 2026-12-10
+
+- [C1-PQL S1: 30 defensive solution research packages](C1-PQL-S1-ROADMAP.md) — proposed finite priority lane, existing R3–R8 retained; no completed S1 experiments or new security claim at admission.
