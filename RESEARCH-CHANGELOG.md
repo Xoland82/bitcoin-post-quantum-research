@@ -15,4 +15,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [Founder contributor licensing intent](research-paper/CONTRIBUTOR-LICENSING-INTENT-20261210.md) and publication rule amendment; intended beneficiaries recorded, no license grant or change to release gate.
 
+- 2026-12-10: [Licensing rationale and proposed configuration](research-paper/CONTRIBUTOR-LICENSING-INTENT-20261210.md) and [discoverability update](research-paper/RESEARCH-DISCOVERABILITY-20261210.md); bilingual participation links, current roadmap and Atom feed. No license grant or verified increase in audience.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.

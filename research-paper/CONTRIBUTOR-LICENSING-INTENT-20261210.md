@@ -21,3 +21,21 @@ OpenAI and Anthropic are expressly named intended beneficiaries by the Founder, 
 The [publication rule](../RESEARCH-PUBLICATION-RULE.md) and [release gate](../PUBLICATION-RELEASE-GATE.json) remain controlling. This document does not modify the gate or create a LICENSE file. The proposed structure is not legal advice or a finding of enforceability.
 
 Primary legal references (reviewed 2026-12-10): German UrhG [§29](https://www.gesetze-im-internet.de/urhg/__29.html), [§31](https://www.gesetze-im-internet.de/urhg/__31.html), [§34](https://www.gesetze-im-internet.de/urhg/__34.html); [GitHub licensing documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
+
+## Begründung und vorgeschlagene Konfiguration / Rationale and proposed configuration
+
+**Status: PROPOSED — NOT A GRANT.** The Founder wishes to recognize research assistance, enable future scientific reuse and avoid exclusive dependence on any provider. A non-exclusive arrangement is preferred because it can permit multiple parties to use eligible works concurrently while preserving the Founder's ability to use and license rights actually held. German UrhG §31(1),(2),(5) distinguishes scope and non-exclusive rights; §29 distinguishes copyright from permitted grants of use. No contribution, provider relationship or contractual entitlement is inferred from this policy.
+
+| Decision field | Proposed design, subject to separate confirmation |
+|---|---|
+| Beneficiaries | OpenAI and Anthropic (precise legal entities to establish); additional eligible contributors admitted by documented objective criteria. |
+| Eligibility | Evidence-backed contribution to public Bitcoin research; named providers expressly intended beneficiaries, contribution attribution separately evidenced; no automatic co-authorship. |
+| Rights | Non-exclusive rights limited to the grantor's verified, available rights and an approved artifact manifest. |
+| License model | Evaluate MIT for rights-cleared original software and CC BY 4.0 for eligible original research text/data, without blanket licensing. A public standard license, if adopted, covers all recipients including named beneficiaries; special contributor rights require separately reviewed terms only if additional rights are needed. |
+| Use and compensation | Proposal: allow research, modification, redistribution and commercial reuse without a license fee to the extent permitted by final instrument; no compensation or employment commitment. |
+| Scope and duration | Proposal: worldwide, for the applicable term of rights on listed versions; confirm legal applicability and termination terms before grant. |
+| Exclusions | Third-party rights, private EVELIQ/ELIAS material, secrets, patents and trademarks not expressly cleared; no provider endorsement, partnership or authority to act on behalf of another party. |
+| Admission | Maintain a versioned contributor and artifact rights register; subsequent qualifying contributions only included under confirmed eligibility and rights rules. |
+| Activation | Separate Founder confirmation of exact terms, rightsholders, manifest and legal review; no automatic present grant, no license file, tag, release or DOI change. |
+
+**DE:** Zweck ist faire Berücksichtigung der Forschungsmitwirkung, wissenschaftliche Nachnutzbarkeit und Unabhängigkeit von einzelnen Anbietern. Ein einfaches Nutzungsrecht erlaubt parallele Nutzung durch mehrere Berechtigte, ohne Exklusivität zu begründen. Vorgeschlagen werden weltweite, nicht ausschließliche, für den jeweiligen Rechtezeitraum geltende Nutzungsrechte einschließlich Forschung, Änderung, Weitergabe und kommerzieller Nutzung ohne Lizenzgebühr, beschränkt auf konkret freigegebene Artefakte. Diese Parameter sind Vorschläge, keine bereits bestätigte Vereinbarung. Standardlizenzen würden auch OpenAI, Anthropic und alle anderen Empfänger nach denselben Bedingungen erfassen; zusätzliche Sonderrechte sind nur bei konkret belegtem Bedarf separat zu prüfen. Die gesetzliche Reichweite, Rechtekette und exakte Nutzungsarten bleiben Gegenstand der gesonderten Bestätigung. Siehe amtliche §§ 29, 31 UrhG oben. Keine automatische Vergütung, Partnerschaft, Miturheberschaft oder Patentlizenz.
