@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "repository": "Xoland82/bitcoin-post-quantum-research",
+  "main_sha": "b50d71cad24c037a1b9c92838671b2593be13dcd",
+  "reviewed_commit": "4c0377db5e07a69efae59658f957df3e4f590374",
+  "independent_review": {
+    "issue": 5,
+    "url": "https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5"
+  },
+  "open_participation": {
+    "issue": 6,
+    "url": "https://github.com/Xoland82/bitcoin-post-quantum-research/issues/6",
+    "state": "OPEN_API_VERIFIED",
+    "comments_observed": 0,
+    "scope": "International invitation in English and German; research proposals, reproduction, criticism and counterexamples; no direct write permission or automatic authorship."
+  },
+  "verification": {
+    "workflow_run": 48627525823,
+    "conclusion": "success",
+    "scope": "BRP-02 pinned snapshot review; not independent scientific replication or legal clearance"
+  },
+  "publication": {
+    "inventory_files": 172,
+    "rights_clearance_evidenced": 0,
+    "tags": 0,
+    "releases": 0,
+    "doi": "UNVERIFIED"
+  },
+  "next": [
+    "Seek independent mathematical, cryptographic and Bitcoin protocol review.",
+    "Continue bounded research and reconcile rights before release."
+  ],
+  "limitations": [
+    "Public invitation is not evidence of participation or endorsement.",
+    "No independent scientific validation inferred.",
+    "No private outreach details included. No changes to main, release gate, security settings or research automation."
+  ]
+}
