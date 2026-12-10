@@ -29,7 +29,7 @@ jobs:
           rc=0
           python3 tools/check-release-metadata.py --release-ready || rc=$?
           test "$rc" -eq 2
-      - name: Replay pinned synthetic S1 experiments
+      - name: Replay pinned synthetic S1 and G1 experiments
         if: github.ref == 'refs/heads/main'
         run: node tools/check-s1-replay.cjs
       - name: Historical artifact integrity
