@@ -24,3 +24,7 @@ Applies to the public Bitcoin Post-Quantum Research repository, its candidate re
 - https://www.epo.org/en/legal/epc/2020/a54.html
 - https://www.epo.org/en/legal/epc/2020/a55.html
 - https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository
+
+## Founder beneficiary directive — 2026-12-10
+
+The Founder expressly intends OpenAI, Anthropic and all other evidenced eligible contributors to receive rights under the future approved license, automatically according to its eligibility criteria and only within rights the Founder may grant. See the [published bilingual intent](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/85af29c615a675087a24585f9631bf8a16066d82/research-paper/CONTRIBUTOR-LICENSING-INTENT-20261210.md) and [publication rule amendment](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/85af29c615a675087a24585f9631bf8a16066d82/RESEARCH-PUBLICATION-RULE.md). Intended beneficiary status is not artifact-level contribution evidence. A non-exclusive license is proposed, not adopted. Exact entities, eligible parties, work scope, allowed uses, term, compensation, sublicensing and third-party rights require review and separate confirmation. No license grant, co-ownership, co-authorship, patent license or endorsement inferred. Existing formal release gate remains closed.
