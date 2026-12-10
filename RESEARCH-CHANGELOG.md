@@ -40,3 +40,5 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 - 2026-12-10: [G1 exact dependence laboratory](c1-pql-g1/dependence-lab-20261210/README.md): sharp same-distribution difference bounds and distinct histogram enumeration with negative controls; no numbered round, cryptographic claim or license expansion.
 
 - 2026-12-10: existing pinned research replay extended to both G1 dependence checkpoints; exact blob and JSON comparisons, negative controls; new CI result must be observed at the exact revision.
+
+- 2026-12-10: [G1 higher-order dependence laboratory](c1-pql-g1/higher-order-lab-20261210/README.md): exact rational primal/dual witnesses, parity counterexamples, negative controls; no completed round or real security claim.

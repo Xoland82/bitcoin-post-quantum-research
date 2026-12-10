@@ -145,3 +145,5 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 - [G1 exact dependence laboratory and sharp joint difference](c1-pql-g1/dependence-lab-20261210/README.md): 4/6/8-outcome histogram enumeration, exact integer bounds and negative controls; supplementary checkpoint only.
 
 - [Pinned S1/G1 replay regression](tools/check-s1-replay.cjs): extends existing replay to the two dependence checkpoints with exact output and source blob checks; CI outcome verified separately, not external replication.
+
+- [G1 higher-order dependence and exact LP certificates](c1-pql-g1/higher-order-lab-20261210/README.md): six sharp extrema under pairwise independence and parity counterexamples; supplemental checkpoint only.
