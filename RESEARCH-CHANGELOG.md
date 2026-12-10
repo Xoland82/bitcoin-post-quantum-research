@@ -50,3 +50,5 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 - 2026-12-10: add heterogeneous-marginal lab to the existing pinned exact-output replay gate. CI confirmation tracked separately.
 
 - 2026-12-10: standing scoped publication and learning rule recorded; 34 pinned public report citation candidates prepared for ORCID review, no profile write or formal release.
+
+- 2026-12-10: [S1-03](c1-pql-s1/round-03/README.md) bounded atomic consumption/revocation model, 93312 finite histories and five negative controls. Conditional progress separate from safety.

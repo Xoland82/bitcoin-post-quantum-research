@@ -1,0 +1,323 @@
+{
+  "scope": "finite abstract one-use grant, exact request, trusted Boolean verifier, atomic commit, optional single revocation",
+  "scheduleCounts": [
+    {
+      "requests": 2,
+      "revocation": false,
+      "schedules": 6
+    },
+    {
+      "requests": 2,
+      "revocation": true,
+      "schedules": 30
+    },
+    {
+      "requests": 3,
+      "revocation": false,
+      "schedules": 90
+    },
+    {
+      "requests": 3,
+      "revocation": true,
+      "schedules": 630
+    }
+  ],
+  "histories": 93312,
+  "checks": 373258,
+  "violations": 0,
+  "progressEligible": 12104,
+  "zeroEffects": 81208,
+  "oneEffect": 12104,
+  "mutants": {
+    "PREPARE_ONLY": {
+      "mismatchHistories": 19828,
+      "first": {
+        "types": [
+          "MATCH",
+          "MATCH"
+        ],
+        "initial": false,
+        "seq": [
+          [
+            "P",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "C",
+            0
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "expected": {
+          "trace": [
+            [
+              0,
+              "ACCEPT",
+              1
+            ],
+            [
+              1,
+              "RETRY",
+              1
+            ]
+          ],
+          "effects": 1
+        },
+        "actual": {
+          "trace": [
+            [
+              0,
+              "ACCEPT",
+              1
+            ],
+            [
+              1,
+              "ACCEPT",
+              2
+            ]
+          ],
+          "effects": 2
+        }
+      }
+    },
+    "REEXECUTE_RETRY": {
+      "mismatchHistories": 14348,
+      "first": {
+        "types": [
+          "MATCH",
+          "MATCH"
+        ],
+        "initial": false,
+        "seq": [
+          [
+            "P",
+            0
+          ],
+          [
+            "C",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "expected": {
+          "trace": [
+            [
+              0,
+              "ACCEPT",
+              1
+            ],
+            [
+              1,
+              "RETRY",
+              1
+            ]
+          ],
+          "effects": 1
+        },
+        "actual": {
+          "trace": [
+            [
+              0,
+              "ACCEPT",
+              1
+            ],
+            [
+              1,
+              "RETRY",
+              2
+            ]
+          ],
+          "effects": 2
+        }
+      }
+    },
+    "IGNORE_REQUEST": {
+      "mismatchHistories": 24208,
+      "first": {
+        "types": [
+          "WRONG_REQUEST",
+          "MATCH"
+        ],
+        "initial": false,
+        "seq": [
+          [
+            "P",
+            0
+          ],
+          [
+            "C",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "expected": {
+          "trace": [
+            [
+              0,
+              "DENY",
+              0
+            ],
+            [
+              1,
+              "ACCEPT",
+              1
+            ]
+          ],
+          "effects": 1
+        },
+        "actual": {
+          "trace": [
+            [
+              0,
+              "ACCEPT",
+              1
+            ],
+            [
+              1,
+              "RETRY",
+              1
+            ]
+          ],
+          "effects": 1
+        }
+      }
+    },
+    "IGNORE_VERIFIER": {
+      "mismatchHistories": 24208,
+      "first": {
+        "types": [
+          "INVALID_VERIFIER",
+          "MATCH"
+        ],
+        "initial": false,
+        "seq": [
+          [
+            "P",
+            0
+          ],
+          [
+            "C",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "expected": {
+          "trace": [
+            [
+              0,
+              "DENY",
+              0
+            ],
+            [
+              1,
+              "ACCEPT",
+              1
+            ]
+          ],
+          "effects": 1
+        },
+        "actual": {
+          "trace": [
+            [
+              0,
+              "ACCEPT",
+              1
+            ],
+            [
+              1,
+              "RETRY",
+              1
+            ]
+          ],
+          "effects": 1
+        }
+      }
+    },
+    "IGNORE_VERSION": {
+      "mismatchHistories": 71200,
+      "first": {
+        "types": [
+          "STALE_VERSION",
+          "MATCH"
+        ],
+        "initial": false,
+        "seq": [
+          [
+            "P",
+            0
+          ],
+          [
+            "C",
+            0
+          ],
+          [
+            "P",
+            1
+          ],
+          [
+            "C",
+            1
+          ]
+        ],
+        "expected": {
+          "trace": [
+            [
+              0,
+              "DENY",
+              0
+            ],
+            [
+              1,
+              "ACCEPT",
+              1
+            ]
+          ],
+          "effects": 1
+        },
+        "actual": {
+          "trace": [
+            [
+              0,
+              "ACCEPT",
+              1
+            ],
+            [
+              1,
+              "RETRY",
+              1
+            ]
+          ],
+          "effects": 1
+        }
+      }
+    }
+  }
+}

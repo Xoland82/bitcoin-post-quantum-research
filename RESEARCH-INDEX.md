@@ -153,3 +153,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## Scientific works metadata
 
 - [ORCID works catalog](research-paper/ORCID-WORKS-CATALOG-20261210.md) and [BibTeX candidates](research-paper/ORCID-WORKS-CANDIDATES-20261210.bib): 34 pinned public report candidates for review and deduplication; no account import or DOI claimed.
+
+## S1-03 — atomic transition
+
+- [Bounded atomic consumption and revocation model](c1-pql-s1/round-03/README.md): 93312 finite histories, 373258 checks, zero violations, five deliberate defects detected. No distributed or protocol guarantee.
