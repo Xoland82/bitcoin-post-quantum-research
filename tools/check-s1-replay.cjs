@@ -1,5 +1,5 @@
 "use strict";
-// Replay only the five reviewed, version-bound S1/G1 synthetic experiments.
+// Replay only the six reviewed, version-bound S1/G1 synthetic experiments.
 // This is a regression check, not a sandbox or independent scientific replication.
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
@@ -22,7 +22,8 @@ const rounds = [
   },
   {"id":"G1-dependence-bounds","dir":"c1-pql-g1/dependence-bounds-20261210","source":"eef91529f08765974ab0e78e4e2f3bad4cc60b8a","result":"82b86723dd69aeb53e4e98904c71c8fc89ca9125"},
   {"id":"G1-dependence-lab","dir":"c1-pql-g1/dependence-lab-20261210","source":"dda00767f94ba03f6f8569ec1a5d5b63cf2bf5ee","result":"a18df27c4b62bdcbff362d79b5320277db1faa0d"},
-  {"id":"G1-higher-order-lab","dir":"c1-pql-g1/higher-order-lab-20261210","source":"8e5a25f9d9fd56dd1053f5ab8cade40011e980a4","result":"633b2ddf7385fe3a41ace7cef8b16f6b12cb8be3"}
+  {"id":"G1-higher-order-lab","dir":"c1-pql-g1/higher-order-lab-20261210","source":"8e5a25f9d9fd56dd1053f5ab8cade40011e980a4","result":"633b2ddf7385fe3a41ace7cef8b16f6b12cb8be3"},
+  {"id":"G1-heterogeneous-marginal-lab","dir":"c1-pql-g1/heterogeneous-marginal-lab-20261210","source":"ea89e40cf20058fa2b563c097dcd4803725f4286","result":"2bc5577753c63c91dbfba2f08faf09dfb86471d5"}
 ];
 function blob(bytes) {
   return crypto.createHash("sha1").update("blob " + bytes.length + "\0").update(bytes).digest("hex");
@@ -58,6 +59,6 @@ function main() {
       result_sha256:crypto.createHash("sha256").update(expected.bytes).digest("hex"),
       exact_json_match:true, negative_controls:3});
   }
-  console.log(JSON.stringify({runtime:process.version, scope:"reviewed S1-01, S1-02 and three G1 checkpoints only", records}, null, 2));
+  console.log(JSON.stringify({runtime:process.version, scope:"reviewed S1-01, S1-02 and four G1 checkpoints only", records}, null, 2));
 }
 main();
