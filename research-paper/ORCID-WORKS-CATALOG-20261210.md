@@ -48,3 +48,11 @@ Use [CITATION.md](../CITATION.md) and [contributor attribution](CONTRIBUTOR-ATTR
 | # | Public report | Exact reference |
 |---:|---|---|
 | 35 | C1-S1-03 — Bounded atomic consumption and revocation model | [pinned report](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/ecbb9f72c115314c52307ba037e8886b95afb96a/c1-pql-s1/round-03/README.md) |
+
+## Additive update — S1-04
+
+36 total catalog candidates. [Incremental BibTeX after the first 35 candidates](ORCID-WORKS-DELTA-AFTER-35-20261210.bib) contains only this new report. Check existing ORCID records and attribution before importing; no profile write claimed.
+
+| # | Public report | Exact reference |
+|---:|---|---|
+| 36 | C1-S1-04 — Bounded recovery, rollback and rotation assurance | [pinned report](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/758ceb783e19bc4e78622bced1fcf40c5efdbf6c/c1-pql-s1/round-04/README.md) |
