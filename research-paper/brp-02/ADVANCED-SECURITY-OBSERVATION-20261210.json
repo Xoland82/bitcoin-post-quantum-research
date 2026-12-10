@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "repository": "Xoland82/bitcoin-post-quantum-research",
+  "source": "Founder-supplied six screenshots of Advanced Security settings showing 19:25 local time; visually reviewed. No original screenshot uploaded.",
+  "observed_ui": {
+    "private_vulnerability_reporting": "enabled",
+    "dependency_graph": "on",
+    "dependabot_alerts": "on",
+    "malware_alerts": "on",
+    "dependabot_security_updates": "on",
+    "grouped_security_updates": "off",
+    "auto_triage_enabled_rule_count": 1,
+    "auto_triage_rule_contents": "UNKNOWN",
+    "automatic_dependency_submission": "disabled",
+    "codeql": "setup offered; not observed configured",
+    "secret_protection": "enabled",
+    "push_protection": "on",
+    "copilot_autofix": "on",
+    "agentic_autofix": "off",
+    "ai_scan_repositories": "off",
+    "ai_scan_pull_requests": "off",
+    "scan_for_ai_applications": "off",
+    "security_check_failure_threshold": "High or higher",
+    "standard_check_failure_threshold": "Only errors",
+    "version_updates": "Create dependabot.yml offered"
+  },
+  "api_crosscheck": {
+    "main_protected": true,
+    "main_sha": "a6643817e7daf56a9bc28a5e495850b59a799aff",
+    "rulesets_active": [
+      29217851,
+      29218008
+    ],
+    "security_settings_readback": "UNAVAILABLE; repository GET did not expose settings and individual endpoints rejected by connector allowlist"
+  },
+  "next": [
+    "Review CodeQL default setup dialog and actual scan coverage/results.",
+    "Inspect the enabled Dependabot auto-triage rule; do not silently dismiss findings without rationale.",
+    "Review dependency manifests and action pins before preparing version-update configuration. No automatic merge.",
+    "Keep credit-consuming AI scans and agentic autofix off pending explicit cost and scope review."
+  ],
+  "limits": [
+    "UI state is not independent server API readback or effectiveness testing.",
+    "No security alert details, secrets, or personal account data copied.",
+    "No settings changed by this documentation commit.",
+    "Existing main-branch research and release gate unchanged."
+  ]
+}
