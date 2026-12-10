@@ -40,3 +40,11 @@ Use [CITATION.md](../CITATION.md) and [contributor attribution](CONTRIBUTOR-ATTR
 | 32 | G1 supplementary lab — joint ranking bounds and exact distribution enumeration | [pinned report](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/cc3cb974f8c8494e584d863d42bbad0b5d548134/c1-pql-g1/dependence-lab-20261210/README.md) |
 | 33 | G1 supplementary checkpoint — higher-order dependence and exact LP certificates | [pinned report](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/cc3cb974f8c8494e584d863d42bbad0b5d548134/c1-pql-g1/higher-order-lab-20261210/README.md) |
 | 34 | G1 supplementary checkpoint — sharp heterogeneous marginal bounds and robust ranking | [pinned report](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/cc3cb974f8c8494e584d863d42bbad0b5d548134/c1-pql-g1/heterogeneous-marginal-lab-20261210/README.md) |
+
+## Additive update — 2026-12-10
+
+35 candidates in total after adding one newly executed research report. The initial 34-entry snapshot above remains unchanged.
+
+| # | Public report | Exact reference |
+|---:|---|---|
+| 35 | C1-S1-03 — Bounded atomic consumption and revocation model | [pinned report](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/ecbb9f72c115314c52307ba037e8886b95afb96a/c1-pql-s1/round-03/README.md) |
