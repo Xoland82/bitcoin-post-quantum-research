@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "source": "Founder-supplied eight screenshots of GitHub General settings, visually reviewed; originals not published; API cross-check where available",
+  "repository": "Xoland82/bitcoin-post-quantum-research",
+  "observations": {
+    "default_branch": "main",
+    "release_immutability": false,
+    "preserve_repository": true,
+    "template_repository": false,
+    "wiki": true,
+    "wiki_edit_collaborators_only": true,
+    "issues": true,
+    "issue_creation": "All users",
+    "projects": true,
+    "pull_requests": true,
+    "pull_request_creation": "All users",
+    "discussions": false,
+    "sponsorships": false,
+    "merge_commit": true,
+    "squash_merge": true,
+    "rebase_merge": true,
+    "suggest_update_branches": false,
+    "auto_merge": false,
+    "delete_head_branches": false,
+    "web_commit_signoff": false,
+    "commit_comments": true,
+    "include_lfs_in_archives": false,
+    "limit_refs_per_push": false
+  },
+  "api_crosscheck": {
+    "main_protected": false,
+    "rulesets": [],
+    "tag_refs": [],
+    "releases": [],
+    "release_immutability": "not returned by repository GET"
+  },
+  "recommendations": {
+    "release_immutability": "ENABLE_OWNER_UI_AND_READ_BACK",
+    "preserve_repository": "KEEP_ENABLED; actual archive ingestion not verified",
+    "signoff": "DEFER until contribution policy and applicable rights reviewed",
+    "other_visible_settings": "KEEP for now, optional discussion/sponsorship separate",
+    "tag_and_branch_rulesets": "OWNER_UI_REQUIRED"
+  },
+  "limitations": "Screenshot is evidence of displayed state, not server-side effect verification. No settings changed by this commit."
+}

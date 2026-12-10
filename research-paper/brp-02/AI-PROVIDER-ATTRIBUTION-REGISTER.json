@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "baseline": "a6643817e7daf56a9bc28a5e495850b59a799aff",
+  "review_date": "2026-12-10",
+  "status": "PARTIAL_EVIDENCE",
+  "release_authorized": false,
+  "license_approved": false,
+  "actors": [
+    {
+      "name": "Roland Brueggemann",
+      "role": "human research contributor and project coordinator; self-declared CRediT roles",
+      "status": "DOCUMENTED_SELF_DECLARATION",
+      "evidence": "research-paper/CONTRIBUTOR-ATTRIBUTION-20261210.md",
+      "artifact_level_rights": "UNVERIFIED"
+    },
+    {
+      "name": "OpenAI",
+      "product": "ChatGPT",
+      "role": "AI-assisted research, mathematics, synthetic experimental code, documentation, repository operations",
+      "status": "DOCUMENTED_TOOL_USE",
+      "evidence": "research-paper/CONTRIBUTOR-ATTRIBUTION-20261210.md; current BRP-02 repository operations",
+      "model_version": "historical exact versions UNKNOWN",
+      "terms_applicability": "UNVERIFIED_PER_ARTIFACT"
+    },
+    {
+      "name": "Anthropic",
+      "product": "Claude / Claude Code",
+      "role": "candidate for provenance reconciliation only",
+      "status": "UNVERIFIED_FOR_PUBLIC_RESEARCH",
+      "evidence": null,
+      "model_version": null,
+      "terms_applicability": "UNVERIFIED; consumer/business scope review required if use is confirmed"
+    },
+    {
+      "name": "OpenAI",
+      "product": "Codex",
+      "role": "candidate for provenance reconciliation only",
+      "status": "UNVERIFIED_FOR_PUBLIC_RESEARCH",
+      "evidence": null,
+      "model_version": null,
+      "terms_applicability": "UNVERIFIED"
+    },
+    {
+      "name": "GitHub",
+      "role": "repository and Actions infrastructure",
+      "status": "OBSERVED_INFRASTRUCTURE",
+      "evidence": "BRP-02 GitHub Actions and pinned commits",
+      "authorship": false
+    },
+    {
+      "name": "SymPy Development Team",
+      "role": "external software dependency, not project coauthors",
+      "status": "VERSIONED_LICENSE_REVIEW",
+      "evidence": "research-paper/brp-02/DEPENDENCY-LICENSE-REVIEW.json"
+    },
+    {
+      "name": "OpenSSL Project",
+      "role": "reported external cryptographic CLI dependency, not project coauthors",
+      "status": "VERSIONED_LICENSE_REVIEW",
+      "evidence": "research-paper/brp-02/DEPENDENCY-LICENSE-REVIEW.json"
+    }
+  ],
+  "other_ai_providers": "UNKNOWN; admit only evidence-backed entries",
+  "rights_cleared": 0,
+  "per_artifact_record_template": {
+    "path": null,
+    "sha256": null,
+    "commit": null,
+    "provider": null,
+    "product": null,
+    "model_version": null,
+    "date": null,
+    "activity": null,
+    "evidence_reference": null,
+    "terms_version": null,
+    "account_class": null,
+    "human_contribution": null,
+    "reviewer": null,
+    "rights_disposition": "UNVERIFIED"
+  }
+}

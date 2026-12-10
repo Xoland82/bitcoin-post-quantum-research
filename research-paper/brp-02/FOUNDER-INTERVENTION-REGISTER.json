@@ -12,7 +12,7 @@
       "subject": "Rights provenance and human contribution",
       "owner": "Founder; technical assistant prepares inventory; counsel if disputed",
       "state": "BLOCKED_MISSING_EVIDENCE",
-      "observed": "171/171 inventory records have verified SHA-256; 0 rights cleared; AI assistance disclosed; Round03 removed private header; static provenance scan 171 files / 32 Python files, no parse errors, SymPy external import observed, OpenSSL CLI reported; versioned upstream license evidence captured. Neither scan nor upstream terms establish own rights.",
+      "observed": "171/171 inventory records have verified SHA-256; 0 rights cleared; AI assistance disclosed; Round03 removed private header; static provenance scan 171 files / 32 Python files, no parse errors, SymPy external import observed, OpenSSL CLI reported; versioned upstream license evidence captured. Neither scan nor upstream terms establish own rights.; AI provider attribution rules and register created; OpenAI ChatGPT documented; Anthropic/Claude and Codex public-research roles not verified. Current terms reviewed, historical account/terms applicability open.",
       "next": "Collect local originals, creation dates, human contributions, AI/provider terms, third-party notices and rights chain per file; exclude unresolved material",
       "completion": "Per-file evidence references and reviewed rights determination for each selected archive member; private evidence stays private"
     },
@@ -32,7 +32,7 @@
       "subject": "GitHub administrative release protection",
       "owner": "Repository owner",
       "state": "BLOCKED_ADMIN_ACCESS",
-      "observed": "Rulesets [] and tag refs [] and releases []; branch protection GET 403 Resource not accessible by integration; no ruleset write action available",
+      "observed": "Rulesets [] and tag refs [] and releases []; branch protection GET 403 Resource not accessible by integration; no ruleset write action available; owner screenshots show Release immutability disabled and Preserve this repository enabled; repo GET does not expose immutability field; no settings changed.",
       "next": "Owner configures tag ruleset in GitHub Settings > Rules > Rulesets; check bypass actors and release writers; validate denied unauthorized operation without release/DOI",
       "completion": "Read back active rule scope and actor configuration; controlled denial evidence; no claim that tag rules alone block all release publication"
     },
