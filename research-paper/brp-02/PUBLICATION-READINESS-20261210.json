@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "current_main": "b50d71cad24c037a1b9c92838671b2593be13dcd",
+  "founder_publication_request": "AUTHORIZED_REQUEST_RECORDED; exact artifact rights not established",
+  "current_inventory": "RIGHTS-INVENTORY-CURRENT-20261210.json",
+  "controls": [
+    {
+      "id": "current_file_inventory",
+      "state": "VERIFIED",
+      "count": 172
+    },
+    {
+      "id": "current_file_sha256_mapping",
+      "state": "VERIFIED_BY_HISTORICAL_HASH_AND_BLOB_MATCH_PLUS_NEW_FILE",
+      "count": 172
+    },
+    {
+      "id": "current_archive_bytes",
+      "state": "NOT_GENERATED"
+    },
+    {
+      "id": "file_rights",
+      "state": "BLOCKED_MISSING_EVIDENCE",
+      "cleared": 0,
+      "total": 172
+    },
+    {
+      "id": "tag_candidate",
+      "state": "PREPARED_NOT_CREATED",
+      "value": "v0.1.0-research"
+    },
+    {
+      "id": "github_release",
+      "state": "NOT_CREATED"
+    },
+    {
+      "id": "doi",
+      "state": "UNKNOWN_FOUNDER_REPORTED_PUBLICATION",
+      "record_id": null
+    },
+    {
+      "id": "doi_duplicate_check",
+      "state": "INDETERMINATE",
+      "note": "Public searches no unique match; direct Zenodo/DataCite queries unavailable. Owner upload list needed. No new deposit created."
+    },
+    {
+      "id": "tag_ruleset",
+      "state": "ACTIVE_NO_BYPASS",
+      "id_on_github": 29218008
+    }
+  ],
+  "proposed_release": {
+    "tag": "v0.1.0-research",
+    "title": "Bitcoin Post-Quantum Research — C1-PQL Bounded Research Snapshot",
+    "prerelease": true,
+    "target_commit": null,
+    "approved_file_manifest": null,
+    "approved_licenses": null,
+    "doi": null
+  },
+  "execution_limits": [
+    "No tag/release mutation action in available GitHub connector.",
+    "No authenticated Zenodo publishing connector available; browser context unavailable.",
+    "No weakening of active tag protection; no broad bypass.",
+    "Do not create a duplicate DOI; check existing deposit first.",
+    "GitHub tag archives include entire target tree; exclude unresolved artifacts through a cleared publication-specific tree or curated deposit."
+  ]
+}
