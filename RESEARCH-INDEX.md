@@ -108,3 +108,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 
 - [30 additional research and solution packages](C1-PQL-R9-ROADMAP.md) — planned after S1 and R3–R8, distinct scope; no completed R9 experiments at admission.
 - [Binding research and publication rule (EN/DE)](RESEARCH-PUBLICATION-RULE.md) — evidence, publication, worldwide critique and separate license/release approval.
+
+## Shared licensing and legal/forensic review — 2026-12-10
+
+- [BRP-02 shared licensing, legal and forensic assurance](research-paper/BRP-02-SHARED-LICENSING-LEGAL-FORENSIC-REVIEW-20261210.md) — source-backed proposal, not a rights grant or compliance certification; [machine-readable preflight](research-paper/BRP-02-SHARED-LICENSING-PREFLIGHT-20261210.json).

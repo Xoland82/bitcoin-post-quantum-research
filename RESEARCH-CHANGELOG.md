@@ -17,4 +17,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [Licensing rationale and proposed configuration](research-paper/CONTRIBUTOR-LICENSING-INTENT-20261210.md) and [discoverability update](research-paper/RESEARCH-DISCOVERABILITY-20261210.md); bilingual participation links, current roadmap and Atom feed. No license grant or verified increase in audience.
 
+- 2026-12-10: [Shared licensing, EU AI Act, international and forensic review](research-paper/BRP-02-SHARED-LICENSING-LEGAL-FORENSIC-REVIEW-20261210.md); proposed rights architecture and evidence gates. No license grant or formal release.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.

@@ -1,0 +1,377 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "baseline": "5b0f266b53ac23ffc6760da87cff0883169148cf",
+  "status": "PROPOSED_NOT_GRANTED",
+  "scope": "public Bitcoin-only research",
+  "named_intended_beneficiaries": [
+    "OpenAI",
+    "Anthropic"
+  ],
+  "additional_beneficiaries": "objective eligibility to be confirmed; documented contribution and legal entity",
+  "recommended_model": {
+    "type": "parallel non-exclusive public standard licenses",
+    "software_candidate": "MIT",
+    "text_data_candidate": "CC-BY-4.0",
+    "alternative_software_candidate": "Apache-2.0 subject to patent review",
+    "special_rights": "separate agreement only if needed",
+    "automatic_enrollment": "pending confirmed eligibility and final instrument"
+  },
+  "actual_grant": false,
+  "license_approved": false,
+  "release_authorized": false,
+  "source_records": [
+    {
+      "id": "DE-URHG",
+      "url": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html",
+      "scope": "German statute; §§2,7,8,13,29,31,32,34,35,69a,69b; authorship, rights, compensation, software.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "DE-ZPO",
+      "url": "https://www.gesetze-im-internet.de/zpo/__286.html",
+      "scope": "German civil procedure; free evaluation of evidence.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "DE-ZPO-E",
+      "url": "https://www.gesetze-im-internet.de/zpo/__371a.html",
+      "scope": "Electronic documents; qualified signature conditions.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-EIDAS",
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/910",
+      "scope": "EU eIDAS consolidated 18 Oct 2024; arts 25,41,46,46a–46b; distinguish evidential effects from truth.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-TRUST",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/eu-trusted-lists",
+      "scope": "Commission trusted lists; qualified service status.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-AIA",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "scope": "Consolidated AI Act 27 July 2026; arts 2,4,50,53,113.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-OMNIBUS",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744",
+      "scope": "Amending Regulation (EU) 2026/1744 of 8 July 2026.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-AIA-2",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2",
+      "scope": "Official article text; scope and exclusions.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-AIA-50",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+      "scope": "Official article text; provider/deployer transparency.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-AIA-53",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53",
+      "scope": "Official article text; GPAI provider duties.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-AIA-TIMELINE",
+      "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act",
+      "scope": "Commission guidance; amended timeline, not independent legal opinion.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-GDPR",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679",
+      "scope": "GDPR arts 5,6,13–14,89; contributor data.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-DSM",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32019L0790",
+      "scope": "DSM Directive arts 3–4 TDM; conditional exceptions, not redistribution license.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-CRA",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2847",
+      "scope": "Cyber Resilience Act; commercial products and open-source scope.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EU-DUAL",
+      "url": "https://eur-lex.europa.eu/eli/reg/2021/821/deu",
+      "scope": "Dual-use regulation consolidated 21 Sep 2026; Annex I, Category 5 Part 2 and technology/software notes.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EPC-52",
+      "url": "https://www.epo.org/en/legal/epc/2020/a52.html",
+      "scope": "Patentable inventions; exclusions as such.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "EPC-54",
+      "url": "https://www.epo.org/en/legal/epc/2020/a54.html",
+      "scope": "Novelty and state of art.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "MIT",
+      "url": "https://opensource.org/license/mit",
+      "scope": "Standard MIT text; notice and broad reuse, no express patent grant.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "CCBY",
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode.en",
+      "scope": "CC BY 4.0 legal code; attribution, irrevocable grant subject to terms; patents/trademarks excluded.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "APACHE",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0.html",
+      "scope": "Apache 2.0 §§3–4 patent grant, termination and redistribution conditions.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "GH-TOS",
+      "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "scope": "Platform terms; public view/fork permissions, not general external license.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "GH-LICENSE",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository",
+      "scope": "Platform guidance on licensing.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "OAI-EU",
+      "url": "https://openai.com/policies/eu-terms-of-use/",
+      "scope": "Current provider terms; output allocation within applicable law, account and use scope.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "OAI-BUSINESS",
+      "url": "https://openai.com/policies/services-agreement/",
+      "scope": "Commercial provider terms; distinct scope.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "ANT-CONSUMER",
+      "url": "https://www.anthropic.com/legal/consumer-terms",
+      "scope": "Consumer terms §4; conditional assignment if any.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "ANT-COMMERCIAL",
+      "url": "https://www.anthropic.com/legal/commercial-terms",
+      "scope": "Commercial terms effective 17 June 2025; separate contract and customer content.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "WIPO",
+      "url": "https://www.wipo.int/en/web/treaties/ip/berne/summary_berne",
+      "scope": "Berne Convention official summary; national treatment, automatic and independent protection.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "US-CO",
+      "url": "https://www.copyright.gov/ai/",
+      "scope": "US Copyright Office Part 2, 29 Jan 2025; human authorship.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "US-CO-SUMMARY",
+      "url": "https://copyright.gov/newsnet/2025/1060.html",
+      "scope": "Official report summary; AI assistance does not bar copyrightability.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "UK-CDPA",
+      "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/9",
+      "scope": "UK CDPA s9(3); computer-generated works provision.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "UK-REVIEW",
+      "url": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence",
+      "scope": "UK 2026 policy report; not enacted reform by itself.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "JP-ACA",
+      "url": "https://www.bunka.go.jp/english/policy/copyright/index.html",
+      "scope": "Japan Agency for Cultural Affairs AI/copyright guidance index; detailed jurisdiction review outstanding.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "CN-CAC",
+      "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+      "scope": "China generative AI service measures; territorial/service applicability to assess.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "CN-LABEL",
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "scope": "China AI generated/synthetic content labeling measures, effective 1 Sep 2025; applicability review needed.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "CA-CONSULT",
+      "url": "https://ised-isde.canada.ca/site/strategic-policy-sector/en/marketplace-framework-policy/consultation-copyright-age-generative-artificial-intelligence-what-we-heard-report",
+      "scope": "Canada consultation report; not definitive legislation.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "AU-CAIRG",
+      "url": "https://www.ag.gov.au/rights-and-protections/copyright/copyright-and-artificial-intelligence-reference-group-cairg",
+      "scope": "Australia official policy reference group; jurisdiction-specific legal review needed.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "SPDX",
+      "url": "https://spdx.dev/learn/overview/",
+      "scope": "Technical standard metadata, not rights proof.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "CREDIT",
+      "url": "https://credit.niso.org/",
+      "scope": "Contributor role taxonomy, not authorship or rights determination.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "ORCID",
+      "url": "https://info.orcid.org/researchers/",
+      "scope": "Research identity and visibility, not proof of authorship.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "ZENODO",
+      "url": "https://zenodo.org/help/versioning",
+      "scope": "Version DOI versus concept DOI; archival metadata, not peer review.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    },
+    {
+      "id": "GH-TRAFFIC",
+      "url": "https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-traffic-to-a-repository",
+      "scope": "Owner-visible 14-day traffic and full clone statistics.",
+      "observed_date": "2026-12-10",
+      "authority": "official law, guidance, provider or standard source; not independent effect verification"
+    }
+  ],
+  "required_artifact_fields": [
+    "path",
+    "exact_commit",
+    "blob",
+    "sha256",
+    "source_revision",
+    "original_or_derived",
+    "human_contribution",
+    "ai_provider_product_version_or_unknown",
+    "applicable_terms_version",
+    "rightsholder",
+    "grant_authority_evidence",
+    "third_party_notices",
+    "patent_privacy_export_disposition",
+    "proposed_spdx",
+    "reviewer",
+    "decision_ref",
+    "approval_ref",
+    "verification_result"
+  ],
+  "gates": [
+    {
+      "id": "RIGHTS_CHAIN",
+      "state": "UNVERIFIED"
+    },
+    {
+      "id": "PROVIDER_HISTORICAL_TERMS",
+      "state": "UNVERIFIED"
+    },
+    {
+      "id": "PATENT_FTO_EXPORT_PRIVACY",
+      "state": "NOT_CLEARED"
+    },
+    {
+      "id": "JURISDICTION_SPECIFIC_LEGAL_REVIEW",
+      "state": "PARTIAL_SCREENING"
+    },
+    {
+      "id": "EXACT_LICENSE_FOUNDER_APPROVAL",
+      "state": "PENDING"
+    },
+    {
+      "id": "QUALIFIED_TIMESTAMP",
+      "state": "NOT_OBSERVED"
+    },
+    {
+      "id": "FORMAL_RELEASE_DOI",
+      "state": "BLOCKED_PENDING_RIGHTS_AND_RELEASE_REVIEW"
+    }
+  ],
+  "no_claims": [
+    "worldwide legal clearance",
+    "court-proof evidence",
+    "provider endorsement",
+    "joint authorship",
+    "independent replication",
+    "measured audience growth"
+  ],
+  "prior_ci": {
+    "publication": 48635121390,
+    "codeql": 48635120160,
+    "pages": 48635119118,
+    "conclusion": "success",
+    "sha": "5b0f266b53ac23ffc6760da87cff0883169148cf"
+  }
+}
