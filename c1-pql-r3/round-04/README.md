@@ -1,0 +1,5 @@
+# C1-R3-04 — All-policy signatures
+
+2026-12-10 | BOUNDED | [Executable evidence and reproduction](../morning-20261210/README.md).
+
+Hypothesis: for all 15 nonempty selectors and four ordered cross-family pairs, valid component signatures on the exact lab intent are accepted iff the pair is selected. Pinned R2 code and manifest were checked before execution; Python/OpenSSL versions and exact commands are in the shared evidence dossier. Five fresh-key shards, selectors 1–3, 4–6, 7–9, 10–12, 13–15. All 60 pair cases actually signed using ML-DSA-65 and SLH-DSA-SHA2-192s. All 120 separately checked signatures valid. 32 authorized pairs accepted; 28 disallowed pairs rejected despite both component signatures being valid. Expected = observed; 20 additional key encoding checks; 200 assertions, no mismatches. Shards use different generated keys; not a single fixed-key exhaustive cross-selector experiment. No independent reproduction, adaptive corruption, authenticated prevout, consensus or generalized security claim. Next R3-05 context substitution.

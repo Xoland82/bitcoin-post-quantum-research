@@ -1,0 +1,21 @@
+{
+  "python": "3.13.5",
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "counts": {
+    "04_key_encoding": 4,
+    "05_baseline": 4,
+    "05_component_reject_algorithm_order": 8,
+    "05_component_reject_epoch": 8,
+    "05_component_reject_keys": 8,
+    "05_component_reject_network": 8,
+    "05_component_reject_path": 8,
+    "05_component_reject_policy": 8,
+    "05_reject_algorithm_order": 4,
+    "05_reject_epoch": 4,
+    "05_reject_keys": 4,
+    "05_reject_network": 4,
+    "05_reject_path": 4,
+    "05_reject_policy": 4
+  },
+  "mismatches": 0
+}
