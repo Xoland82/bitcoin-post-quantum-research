@@ -36,3 +36,5 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 - 2026-12-10: [G1 dependence bounds](c1-pql-g1/dependence-bounds-20261210/README.md); mathematical proof and finite checks, same-marginal ranking reversal, not a numbered round.
 
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.
+
+- 2026-12-10: [G1 exact dependence laboratory](c1-pql-g1/dependence-lab-20261210/README.md): sharp same-distribution difference bounds and distinct histogram enumeration with negative controls; no numbered round, cryptographic claim or license expansion.
