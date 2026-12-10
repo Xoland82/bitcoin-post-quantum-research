@@ -86,3 +86,7 @@ This dated update supersedes earlier planning-only counts above without rewritin
 | [R8](C1-PQL-R8-ROADMAP.md) | 30 planned evidence closure and solution verification packages |
 
 See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent reproduction, new consensus implementation or deployed Bitcoin security improvement is implied by these planning and laboratory records. Conditional extension 51–80 is not admitted.
+
+## New external research signal — 2026-12-10
+
+- [QTR-20261210-01: distributed quantum threat and defensive authorization resilience](research-paper/QUANTUM-THREAT-SOURCE-REVIEW-20261210.md) — proposed source review routed into existing R3–R8 work; not an executed round or Bitcoin security result.

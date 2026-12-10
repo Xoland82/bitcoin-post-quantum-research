@@ -15,3 +15,7 @@ Snapshot 2026-12-10. Source locators extracted from the pinned R2 and R3-08/09 r
 | [BIP 360](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki), [BIP 379](https://github.com/bitcoin/bips/blob/master/bip-0379.md), [Simplicity](https://docs.simplicity-lang.org/) | prior art and policy semantics | scope and current status require revalidation |
 
 Source reports: [R2](https://github.com/Xoland82/bitcoin-post-quantum-research/tree/f64a6d590c8f2e5be0f52ca4e4ea65da9fcff6f3/c1-pql-validation-r2), [R3-08](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/00920ebc844b4512c3bee81f836066bd3116496e/c1-pql-r3/round-08/README.md), [R3-09](https://github.com/Xoland82/bitcoin-post-quantum-research/blob/a75095c2fe9eb6b34cee1b1a02d153832011207a/c1-pql-r3/round-09/README.md). Bibliographic and security conclusions remain limited to the underlying reports.
+
+## Source-admission update — 2026-12-10
+
+[Distributed quantum threat and defensive authorization resilience](research-paper/QUANTUM-THREAT-SOURCE-REVIEW-20261210.md) — arXiv:2612.13694 abstract-level review, joint cryptography disclosure, NSA migration context and FIPS errata check. Full primary-text and model-assumption verification remains open.
