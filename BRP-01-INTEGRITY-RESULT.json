@@ -1,0 +1,89 @@
+{
+  "baseline": "e54f8e279118044900ab9f6f1d6d9873cc9b6e82",
+  "date": "2026-12-10",
+  "method": "SHA-256 over UTF-8 reconstructed from exact connector text; manually authored ECMAScript SHA-256 implementation passed three known-answer vectors (empty, abc, 56-character multi-block vector). Runtime version unavailable. No research code execution.",
+  "controls": 3,
+  "checks": 13,
+  "matches": 13,
+  "results": [
+    {
+      "path": "c1-pql-validation-r2/check.py",
+      "expected": "b0b59ea14a47368e022880f8e82019761bf90936194ee28c26248b302f7f4cb2",
+      "observed": "b0b59ea14a47368e022880f8e82019761bf90936194ee28c26248b302f7f4cb2",
+      "match": true
+    },
+    {
+      "path": "c1-pql-validation-r2/result.json",
+      "expected": "6891b90ad71de9aad1b6288e47dc487b248a0dafe347add9d99f7d26057e2280",
+      "observed": "6891b90ad71de9aad1b6288e47dc487b248a0dafe347add9d99f7d26057e2280",
+      "match": true
+    },
+    {
+      "path": "c1-pql-validation-r2/replay.json",
+      "expected": "6891b90ad71de9aad1b6288e47dc487b248a0dafe347add9d99f7d26057e2280",
+      "observed": "6891b90ad71de9aad1b6288e47dc487b248a0dafe347add9d99f7d26057e2280",
+      "match": true
+    },
+    {
+      "path": "c1-pql-validation-r2/policy_analysis.py",
+      "expected": "922ec9dc1e16a03dbe68fda767a12f24001371282a1e4e9347ec53bec58ac9a4",
+      "observed": "922ec9dc1e16a03dbe68fda767a12f24001371282a1e4e9347ec53bec58ac9a4",
+      "match": true
+    },
+    {
+      "path": "c1-pql-validation-r2/policy_analysis.json",
+      "expected": "353a47d0fdd3790a383edb857d6d326acde4e1596336b1c000ffbfb5a9114f47",
+      "observed": "353a47d0fdd3790a383edb857d6d326acde4e1596336b1c000ffbfb5a9114f47",
+      "match": true
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/experiment.py",
+      "expected": "2b29798b671b2ab155ce8425dd4312f6a78bf07793241cede3d9103b314f9e51",
+      "observed": "2b29798b671b2ab155ce8425dd4312f6a78bf07793241cede3d9103b314f9e51",
+      "match": true
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/part1.json",
+      "expected": "a6e8b4363fc9e475bf90ce7969930cbda141e1523c5ae9e5934ba8ca46c0ba97",
+      "observed": "a6e8b4363fc9e475bf90ce7969930cbda141e1523c5ae9e5934ba8ca46c0ba97",
+      "match": true
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/part2.json",
+      "expected": "30b3af95bf7c8b9e840e94af3abc3bfcedaba0a793ffc313eb2352717bf3cfa4",
+      "observed": "30b3af95bf7c8b9e840e94af3abc3bfcedaba0a793ffc313eb2352717bf3cfa4",
+      "match": true
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/part3.json",
+      "expected": "0d0e70f4a9506534e84dea15d1556b9650a886819a3ee893de818f2449d5961b",
+      "observed": "0d0e70f4a9506534e84dea15d1556b9650a886819a3ee893de818f2449d5961b",
+      "match": true
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/part4.json",
+      "expected": "dcf935c7d0b59821c437c29ceed308a104e0331d0dcefe26ad381be522a9f293",
+      "observed": "dcf935c7d0b59821c437c29ceed308a104e0331d0dcefe26ad381be522a9f293",
+      "match": true
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/part5.json",
+      "expected": "6646d119b3c40823ef25fafcf0e757ff27463e1d40748170228396b6856853f3",
+      "observed": "6646d119b3c40823ef25fafcf0e757ff27463e1d40748170228396b6856853f3",
+      "match": true
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/round05.json",
+      "expected": "1f2ce92de6439213d0793e820cc568fef53bb2dc4dfb80ff301e8e2e25e32d54",
+      "observed": "1f2ce92de6439213d0793e820cc568fef53bb2dc4dfb80ff301e8e2e25e32d54",
+      "match": true
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/round06.json",
+      "expected": "9496120733906e9303225e7f5da9e0d02144adc636b0cb4ace4b4e372e1dbbc3",
+      "observed": "9496120733906e9303225e7f5da9e0d02144adc636b0cb4ace4b4e372e1dbbc3",
+      "match": true
+    }
+  ],
+  "limits": "Two manifests only; root historical manifest not checked in this invocation. Integrity is not truth or independent validation."
+}

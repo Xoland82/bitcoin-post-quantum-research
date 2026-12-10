@@ -1,0 +1,26 @@
+name: Publication quality
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publication:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout pinned repository revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          submodules: false
+          fetch-depth: 1
+      - name: Static publication checks
+        run: node --version && node tools/check-publication.cjs
+      - name: Historical artifact integrity
+        run: |
+          sha256sum --version
+          sha256sum -c SHA256SUMS
+          (cd c1-pql-validation-r2 && sha256sum -c SHA256SUMS)
+          (cd c1-pql-r3/morning-20261210 && sha256sum -c SHA256SUMS)

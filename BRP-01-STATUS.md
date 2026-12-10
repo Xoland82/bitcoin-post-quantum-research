@@ -11,3 +11,9 @@ Open gates:
 - Automated CI: review exact workflow, runner availability/cost and action provenance before enablement. No new workflow installed in this change. Local checker is separate from ongoing scheduled research.
 - Full schema, browser, accessibility, secret scanning and historical manifest validation are not established by documentation or static checks; see actual verification record.
 - Historical research proof/engineering gates remain unchanged, no independent review claimed.
+
+## Verification update — 2026-12-10
+
+BRP-01 initial commit e54f8e279118044900ab9f6f1d6d9873cc9b6e82: 21 changed files, 330 additions, one navigation-line replacement. All changed blob identities read back; unrelated blobs unchanged. Actual 62 static checks with zero deviations; [record](BRP-01-STATIC-RESULT.json). Actual 13 SHA-256 matches against the R2 and R3 morning manifests; three hash known-answer controls passed. [Integrity record](BRP-01-INTEGRITY-RESULT.json). No fresh scientific experiment or independent replication.
+
+Publication quality workflow added for main pushes and manual dispatch only; standard public GitHub-hosted Ubuntu runner, read-only token, no credential persistence, no secrets, no package installation, no external outreach, no PR-target trigger, five-minute timeout. Checkout release v7.0.1 pinned to full commit 3d3c42e5aac5ba805825da76410c181273ba90b1, resolved from official release/tag; input contract inspected, full dependency audit not performed. Official cost basis: https://docs.github.com/en/actions/concepts/billing-and-usage . Exact workflow execution, CFF/XML schema validation, browser/accessibility, full secret scan and public indexing remain open until actually verified. The workflow adds root historical manifest checks; no historical manifest is rewritten. No branch protection or account settings changed.
