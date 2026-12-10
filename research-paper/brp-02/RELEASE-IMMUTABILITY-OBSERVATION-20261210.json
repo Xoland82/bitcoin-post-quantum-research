@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "repository": "Xoland82/bitcoin-post-quantum-research",
+  "source": "Founder supplied GitHub UI screenshots displaying 19:53–19:55 local time; no images copied",
+  "observed": {
+    "release_immutability": "checked in UI",
+    "default_branch": "main",
+    "git_lfs_objects_in_archives": "unchecked",
+    "limit_refs_per_push": "unchecked",
+    "allow_commit_comments": "checked",
+    "dependabot_config": "visible at .github/dependabot.yml on main"
+  },
+  "api": {
+    "main_sha": "b50d71cad24c037a1b9c92838671b2593be13dcd",
+    "main_protected": true,
+    "tags_observed": 0,
+    "releases_observed": 0,
+    "immutability_direct_readback": "unavailable via prior connector endpoint check"
+  },
+  "limitations": [
+    "UI observation only for immutability; no independent direct API verification or enforcement test.",
+    "No release or tag created; no rights clearance or DOI authorization inferred. No settings altered."
+  ]
+}
