@@ -165,3 +165,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## Dated development and ORCID reconciliation — 2026-12-10
 
 - [Research development and ORCID status](research-paper/RESEARCH-DEVELOPMENT-AND-ORCID-STATUS-20261210.md): exact remote baseline and CI observations, S1-04 status, 38-record export reconciliation, duplicate candidates, five proposed Featured Works and next documentation gates. No profile write, new result or formal release.
+
+## G1 supplementary migration observation checkpoint — 2026-12-11
+
+- [Domain-aware observation bounds](c1-pql-g1/migration-observation-20261211/README.md): 15,552 feasible-set comparisons and 432 duplication-invariance comparisons, zero mismatches; shared-domain counterexample. Bounded synthetic evidence inference, not a numbered round or real migration assessment.

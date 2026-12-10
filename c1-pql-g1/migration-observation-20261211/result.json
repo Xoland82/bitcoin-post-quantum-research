@@ -1,0 +1,42 @@
+{
+  "fault_budgets": {
+    "0": {
+      "cases": 7776,
+      "determinations": {
+        "INCONSISTENT": 6330,
+        "INDETERMINATE": 32,
+        "REFUTED": 211,
+        "SUPPORTED": 1203
+      },
+      "duplicate_checks": 216,
+      "duplicate_mismatches": 0,
+      "oracle_mismatches": 0
+    },
+    "1": {
+      "cases": 7776,
+      "determinations": {
+        "INCONSISTENT": 1314,
+        "INDETERMINATE": 1478,
+        "REFUTED": 952,
+        "SUPPORTED": 4032
+      },
+      "duplicate_checks": 216,
+      "duplicate_mismatches": 0,
+      "oracle_mismatches": 0
+    }
+  },
+  "python": "3.13.5",
+  "schema": "g1-migration-observation-v1",
+  "shared_domain_control": {
+    "actual_synthetic_value": 0,
+    "domain_feasible": [
+      0,
+      2
+    ],
+    "domain_verdict": "INDETERMINATE",
+    "row_feasible": [
+      2
+    ],
+    "row_verdict": "SUPPORTED"
+  }
+}

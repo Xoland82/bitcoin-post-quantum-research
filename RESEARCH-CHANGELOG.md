@@ -60,3 +60,5 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 - 2026-12-10: pin S1-04 exact-output replay and prepare incremental ORCID candidate export after the first 35 candidates. Account import and workflow outcomes require separate verification.
 
 - 2026-12-10: [Development and ORCID status checkpoint](research-paper/RESEARCH-DEVELOPMENT-AND-ORCID-STATUS-20261210.md); 38 exported records reconciled to pinned paths, S1-04 candidate absent from export, two duplicate candidates and next documentation actions. No scientific result, new license or formal release.
+
+- 2026-12-11: [G1 domain-aware migration observation checkpoint](c1-pql-g1/migration-observation-20261211/README.md): conditional set argument, executed finite checks, reproducible result and shared-domain counterexample; no numbered round, cryptographic security claim or license expansion.
