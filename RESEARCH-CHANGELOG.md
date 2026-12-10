@@ -23,4 +23,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [S1-01 bounded authorization-history model](c1-pql-s1/round-01/README.md), executable finite test and negative controls; no real Bitcoin security claim.
 
+- 2026-12-10: [S1-01 limited rights grant](c1-pql-s1/round-01/LICENSE-SCOPE.md), three exact previously published files only; root release gate remains closed. No general rights clearance.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.

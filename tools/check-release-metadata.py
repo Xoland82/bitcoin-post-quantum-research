@@ -3,6 +3,7 @@
 Not a full CFF/Zenodo schema validator or enforcement of manual GitHub releases."""
 import argparse
 import copy
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -146,6 +147,44 @@ def preflight_controls(p):
     return len(controls)
 
 
+
+# This is a narrow historical version-bound grant, not repository-wide clearance.
+SCOPED = "c1-pql-s1/round-01/LICENSE-SCOPE.json"
+SCOPED_EXPECTED = {
+    "c1-pql-s1/round-01/experiment.js": ("MIT", "a013750e225208ad81a9c34ce038cda94b3e8522564e9773ad84732b62a5dad8", 2667),
+    "c1-pql-s1/round-01/README.md": ("CC-BY-4.0", "9bbed62ade5ad9e2c86d54f00052ae983ea02e955857af1d3a5bc225dde8fa35", 3084),
+    "c1-pql-s1/round-01/result.json": ("CC-BY-4.0", "cb8a1e6a083be812bc8da8d1269e9a5e8e3a32dca89a7f148aac261fba035d61", 2562),
+}
+def inspect_scoped(s, g):
+    errors = []
+    try:
+        if s.get("status") != "SCOPED_GRANT_PUBLISHED_RIGHTS_HELD_ONLY":
+            errors.append("scoped grant status")
+        if s.get("baseline") != "e494d96d7018dc32a4dd537f24383830b22db415" or s.get("repository_id") != 1490336910:
+            errors.append("scoped baseline/repo")
+        if g.get("scoped_license_manifest") != SCOPED:
+            errors.append("scoped gate binding")
+        if s.get("formal_release_authorized") is not False or s.get("repository_wide_license_approved") is not False:
+            errors.append("scoped grant expansion")
+        if s.get("human_editorial_review") != "NOT_OBSERVED" or s.get("independent_legal_review") != "NOT_OBSERVED":
+            errors.append("unverified review promotion")
+        items = s["entries"]
+        actual = {x["path"]: (x["license"], x["sha256"], x["bytes"]) for x in items}
+        if len(items) != len(SCOPED_EXPECTED) or actual != SCOPED_EXPECTED:
+            errors.append("scoped manifest mismatch")
+        if any(p.is_file() and p.name.lower().startswith(("license", "copying")) for p in ROOT.iterdir()):
+            errors.append("unexpected root license")
+        for path, (_, sha, size) in SCOPED_EXPECTED.items():
+            raw = (ROOT/path).read_bytes()
+            if len(raw) != size or hashlib.sha256(raw).hexdigest() != sha:
+                errors.append("scoped file bytes changed: "+path)
+        if not (ROOT/"c1-pql-s1/round-01/LICENSE-SCOPE.md").is_file() or not (ROOT/"c1-pql-s1/round-01/LICENSE-MIT.txt").is_file():
+            errors.append("missing license notice")
+    except (ValueError, KeyError, TypeError, AttributeError, OSError) as exc:
+        errors.append("invalid scoped record: "+str(exc))
+    return errors
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--self-test", action="store_true")
@@ -155,7 +194,8 @@ def main():
     z = strict_json((ROOT/".zenodo.json").read_text(encoding="utf-8"))
     g = strict_json((ROOT/"PUBLICATION-RELEASE-GATE.json").read_text(encoding="utf-8"))
     p = strict_json((ROOT/PREFLIGHT).read_text(encoding="utf-8"))
-    errors = inspect(cff, z, g) + inspect_preflight(p)
+    s = strict_json((ROOT/SCOPED).read_text(encoding="utf-8"))
+    errors = inspect(cff, z, g) + inspect_preflight(p) + inspect_scoped(s, g)
     if errors:
         print(json.dumps({"metadata":"FAIL","errors":errors}))
         return 1
@@ -185,6 +225,16 @@ def main():
             return 1
         print("metadata controls: 1 positive, 9 negative passed")
         print("shared licensing preflight controls: 1 positive, %d negative passed" % preflight_controls(p))
+        for key in ("formal_release_authorized", "repository_wide_license_approved"):
+            bad = copy.deepcopy(s)
+            bad[key] = True
+            if not inspect_scoped(bad, g):
+                raise ValueError("scoped expansion control escaped: "+key)
+        bad = copy.deepcopy(s)
+        bad["entries"].append(copy.deepcopy(bad["entries"][0]))
+        if not inspect_scoped(bad, g):
+            raise ValueError("scoped duplicate control escaped")
+        print("scoped grant: 3 exact file hashes matched; 3 negative controls passed")
     print(json.dumps({"metadata":"CONSISTENT_WITH_DRAFT","release":"BLOCKED_PENDING_RIGHTS_AND_RELEASE_REVIEW","doi":"NOT_ASSIGNED"}))
     # This preparation revision cannot authorize releases. A later reviewed
     # change must implement a gate for the actual approved commit/tag/license.

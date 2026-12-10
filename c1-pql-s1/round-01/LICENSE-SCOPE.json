@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "repository_id": 1490336910,
+  "status": "SCOPED_GRANT_PUBLISHED_RIGHTS_HELD_ONLY",
+  "grantor": "Roland Brüggemann",
+  "authorization": "Founder expressly delegated assessment and activation of legally supportable licensing in current conversation",
+  "baseline": "e494d96d7018dc32a4dd537f24383830b22db415",
+  "preflight_commit": "9050af96058dde7ab211895b8ef162dd2978e61b",
+  "scope": "three exact file versions only; no repository-wide license",
+  "entries": [
+    {
+      "path": "c1-pql-s1/round-01/experiment.js",
+      "blob": "b0b5c27aeae1aff60c1bc122a55dd831679e6448",
+      "bytes": 2667,
+      "sha256": "a013750e225208ad81a9c34ce038cda94b3e8522564e9773ad84732b62a5dad8",
+      "license": "MIT"
+    },
+    {
+      "path": "c1-pql-s1/round-01/README.md",
+      "blob": "6064084c19ae292661b3aedfb5c861d3a110ed00",
+      "bytes": 3084,
+      "sha256": "9bbed62ade5ad9e2c86d54f00052ae983ea02e955857af1d3a5bc225dde8fa35",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "c1-pql-s1/round-01/result.json",
+      "blob": "3d4ad0a8483637057a5425f334677d77c6cf3bc3",
+      "bytes": 2562,
+      "sha256": "cb8a1e6a083be812bc8da8d1269e9a5e8e3a32dca89a7f148aac261fba035d61",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "rights_basis": "direct same-session generation, output rights allocation if any, no third-party code observed; not a title certification",
+  "human_editorial_review": "NOT_OBSERVED",
+  "independent_legal_review": "NOT_OBSERVED",
+  "copyrightability": "NOT_DETERMINED",
+  "formal_release_authorized": false,
+  "repository_wide_license_approved": false,
+  "attribution_party": "Roland Brüggemann — Bitcoin Post-Quantum Research (Xoland82), project coordinator",
+  "cc_license_url": "https://creativecommons.org/licenses/by/4.0/legalcode.en",
+  "mit_notice": "c1-pql-s1/round-01/LICENSE-MIT.txt",
+  "scope_notice": "c1-pql-s1/round-01/LICENSE-SCOPE.md"
+}

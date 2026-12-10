@@ -118,3 +118,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## S1-01 — first bounded solution result
 
 - [Authorization-history reference model](c1-pql-s1/round-01/README.md): 11,110 prefix-transition comparisons across 10,000 length-four histories; zero observed violations and four deliberate defects detected. Synthetic model only; context, concurrency, persistence and cryptographic obligations remain open.
+
+## S1-01 scoped license grant — 2026-12-10
+
+- [License notice and exact scope](c1-pql-s1/round-01/LICENSE-SCOPE.md): MIT for the original experiment.js version, CC BY 4.0 for the original report and result data, only rights actually held by the grantor. All recipients equally included. No repository-wide license, formal release or scientific certification.

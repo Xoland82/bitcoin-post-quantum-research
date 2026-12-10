@@ -7,5 +7,6 @@
   "approved_commit": null,
   "approved_tag": null,
   "doi": null,
-  "notes": "No license grant, release, DOI or permission change is authorized by this preparation. Root metadata omits license deliberately; Zenodo may apply a default on publication. Do not publish a release until the rights and artifact review and explicit maintainer approval are recorded. The checker is advisory for manual GitHub actions, not branch protection."
+  "notes": "Formal release and repository-wide licensing remain blocked. A separately authorized limited grant of rights actually held applies only to the three exact versions listed in c1-pql-s1/round-01/LICENSE-SCOPE.json. This does not authorize any release, tag, DOI, other file or future version. Root metadata omits license deliberately; Zenodo may apply a default on publication. The checker is advisory for manual GitHub actions, not branch protection.",
+  "scoped_license_manifest": "c1-pql-s1/round-01/LICENSE-SCOPE.json"
 }
