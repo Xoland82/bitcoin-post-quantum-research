@@ -90,3 +90,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## New external research signal — 2026-12-10
 
 - [QTR-20261210-01: distributed quantum threat and defensive authorization resilience](research-paper/QUANTUM-THREAT-SOURCE-REVIEW-20261210.md) — proposed source review routed into existing R3–R8 work; not an executed round or Bitcoin security result.
+
+## QRI research intake — 2026-12-10
+
+- [QRI-01–09: defensive cryptography, state, migration and resource research requests](research-paper/QRI-RESEARCH-REQUESTS-20261210.md) — scoped extensions of existing research questions, not completed rounds.

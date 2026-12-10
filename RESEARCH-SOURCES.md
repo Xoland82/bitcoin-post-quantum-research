@@ -19,3 +19,7 @@ Source reports: [R2](https://github.com/Xoland82/bitcoin-post-quantum-research/t
 ## Source-admission update — 2026-12-10
 
 [Distributed quantum threat and defensive authorization resilience](research-paper/QUANTUM-THREAT-SOURCE-REVIEW-20261210.md) — arXiv:2612.13694 abstract-level review, joint cryptography disclosure, NSA migration context and FIPS errata check. Full primary-text and model-assumption verification remains open.
+
+## QRI source register extension — 2026-12-10
+
+[QRI research requests and source-access status](research-paper/QRI-RESEARCH-REQUESTS-20261210.md): SHRINCS/P-521, alternative signature candidates, proof-system assumptions, CSA/AI threat assessment, MTC, Ethereum, RFC 10024 and comparable resource accounting. Full primary-text and exact revision checks remain open for identified inaccessible or stale sources.
