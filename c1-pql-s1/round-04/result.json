@@ -1,0 +1,182 @@
+{
+  "scope": "synthetic single fixed grant, trusted non-rollbackable atomic authoritative record, local cache and snapshot, one-way rotation/revocation",
+  "depth": 5,
+  "actions": [
+    "SNAPSHOT",
+    "CRASH",
+    "RESTORE",
+    "ANCHOR_OFF",
+    "ANCHOR_ON",
+    "ROTATE",
+    "MATCH",
+    "WRONG",
+    "STALE"
+  ],
+  "initialStates": 2,
+  "leaves": 118098,
+  "prefixes": 132858,
+  "checks": 797156,
+  "violations": 0,
+  "firstMismatch": null,
+  "outcomes": {
+    "SAVED": 9426,
+    "CRASHED": 14762,
+    "RESTORED": 10182,
+    "OFFLINE": 14762,
+    "ONLINE": 14762,
+    "ROTATED": 10182,
+    "ACCEPT": 1164,
+    "DENY": 54718,
+    "RETRY": 2900
+  },
+  "mutants": {
+    "TRUST_BACKUP": {
+      "mismatchPrefixes": 87,
+      "first": {
+        "initial": false,
+        "history": [
+          "SNAPSHOT",
+          "SNAPSHOT",
+          "ROTATE",
+          "RESTORE",
+          "MATCH"
+        ],
+        "expected": {
+          "decision": "DENY",
+          "effects": 0,
+          "used": false,
+          "revoked": true
+        },
+        "actual": {
+          "decision": "ACCEPT",
+          "effects": 1,
+          "used": true,
+          "revoked": true
+        }
+      }
+    },
+    "ALLOW_OFFLINE_COMMIT": {
+      "mismatchPrefixes": 4291,
+      "first": {
+        "initial": false,
+        "history": [
+          "SNAPSHOT",
+          "SNAPSHOT",
+          "SNAPSHOT",
+          "ANCHOR_OFF",
+          "MATCH"
+        ],
+        "expected": {
+          "decision": "DENY",
+          "effects": 0,
+          "used": false,
+          "revoked": false
+        },
+        "actual": {
+          "decision": "ACCEPT",
+          "effects": 1,
+          "used": false,
+          "revoked": false
+        }
+      }
+    },
+    "ROTATION_REOPENS": {
+      "mismatchPrefixes": 48092,
+      "first": {
+        "initial": false,
+        "history": [
+          "SNAPSHOT",
+          "SNAPSHOT",
+          "SNAPSHOT",
+          "SNAPSHOT",
+          "ROTATE"
+        ],
+        "expected": {
+          "decision": "ROTATED",
+          "effects": 0,
+          "used": false,
+          "revoked": true
+        },
+        "actual": {
+          "decision": "ROTATED",
+          "effects": 0,
+          "used": false,
+          "revoked": false
+        }
+      }
+    },
+    "REEXECUTE_RETRY": {
+      "mismatchPrefixes": 19586,
+      "first": {
+        "initial": false,
+        "history": [
+          "SNAPSHOT",
+          "SNAPSHOT",
+          "SNAPSHOT",
+          "MATCH",
+          "MATCH"
+        ],
+        "expected": {
+          "decision": "RETRY",
+          "effects": 1,
+          "used": true,
+          "revoked": false
+        },
+        "actual": {
+          "decision": "RETRY",
+          "effects": 2,
+          "used": true,
+          "revoked": false
+        }
+      }
+    }
+  },
+  "indistinguishability": {
+    "sameLocalObservation": true,
+    "observation": {
+      "local": null,
+      "backup": {
+        "used": false,
+        "revoked": false
+      },
+      "online": false
+    },
+    "unusedAnchor": {
+      "used": false,
+      "revoked": false
+    },
+    "consumedAnchor": {
+      "used": true,
+      "revoked": false
+    }
+  },
+  "regression": {
+    "history": [
+      "SNAPSHOT",
+      "MATCH",
+      "CRASH",
+      "RESTORE",
+      "MATCH"
+    ],
+    "safe": {
+      "decisions": [
+        "SAVED",
+        "ACCEPT",
+        "CRASHED",
+        "RESTORED",
+        "RETRY"
+      ],
+      "effects": 1
+    },
+    "staleBackupVariant": {
+      "decisions": [
+        "SAVED",
+        "ACCEPT",
+        "CRASHED",
+        "RESTORED",
+        "ACCEPT"
+      ],
+      "effects": 2
+    }
+  }
+}

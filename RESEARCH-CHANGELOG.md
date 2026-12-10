@@ -54,3 +54,5 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 - 2026-12-10: [S1-03](c1-pql-s1/round-03/README.md) bounded atomic consumption/revocation model, 93312 finite histories and five negative controls. Conditional progress separate from safety.
 
 - 2026-12-10: add S1-03 to pinned exact-output replay and append one new citation candidate; CI and ORCID import remain separate evidence gates.
+
+- 2026-12-10: [S1-04](c1-pql-s1/round-04/README.md) recovery/rollback/rotation, 118098 finite histories, four weakened variants detected, conditional indistinguishability argument.

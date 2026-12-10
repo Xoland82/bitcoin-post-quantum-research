@@ -54,3 +54,7 @@ Bounded offline defensive synthetic work only. No private information or reposit
 ## S1-03 determination — 2026-12-10
 
 [Bounded atomic consumption and revocation](c1-pql-s1/round-03/README.md): actual finite experiment and scoped induction; no implementation or Bitcoin consensus proof. Continue S1-04 without repeating this round.
+
+## S1-04 determination — 2026-12-10
+
+[Bounded recovery, rollback and rotation](c1-pql-s1/round-04/README.md): conditional induction and information limitation plus finite validation. Actual durable authority, distributed and consensus proofs remain open. Next S1-05.

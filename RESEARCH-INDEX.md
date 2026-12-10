@@ -157,3 +157,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## S1-03 — atomic transition
 
 - [Bounded atomic consumption and revocation model](c1-pql-s1/round-03/README.md): 93312 finite histories, 373258 checks, zero violations, five deliberate defects detected. No distributed or protocol guarantee.
+
+## S1-04 — recovery and rotation
+
+- [Bounded recovery, rollback and rotation assurance](c1-pql-s1/round-04/README.md): 132858 prefixes, 797156 checks, zero violations, four weakened variants detected; indistinguishability witness. Trusted atomic durable authority is a premise.
