@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "source": "Founder decision in current conversation",
+  "scope": "public Bitcoin research only",
+  "authorized": {
+    "continue_existing_research": true,
+    "publish_reviewed_bitcoin_only_research_results": true,
+    "integrate_compatible_research_results": true
+  },
+  "reserved_for_separate_founder_confirmation": [
+    "license selection or grant",
+    "rights clearance and legal commitments",
+    "formal release/tag/DOI publication where existing release or rights gate applies"
+  ],
+  "requirements": [
+    "Separate bounded research, proposals, negative results, proofs and independent validation.",
+    "Reuse existing research architecture; reconcile dependencies, avoid duplicate counting and preserve historical artifacts.",
+    "No private EVELIQ content or secrets; no scope expansion, new permissions or live execution.",
+    "Public research availability does not confer a general license."
+  ],
+  "observed_main": "c156b6305d7c56c76c29179fc942e84257b799a2",
+  "formal_release_gate": "PENDING_RIGHTS_AND_RELEASE_REVIEW",
+  "license_approved": false,
+  "release_authorized": false,
+  "actions": {
+    "documentation_only": true,
+    "automation_schedules_changed": false,
+    "license_changed": false,
+    "release_created": false,
+    "main_changed": false
+  },
+  "limitations": "Existing formal publication gate preserved. No inference of third-party rights, independent replication or security effectiveness."
+}
