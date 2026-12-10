@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "baseline": "a6643817e7daf56a9bc28a5e495850b59a799aff",
+  "scope": "versioned upstream license text review for observed/reported dependencies; not a full SBOM or redistribution clearance",
+  "components": [
+    {
+      "name": "SymPy",
+      "version": "1.14.0",
+      "version_basis": "validation-23-50/README.md report; not newly executed",
+      "use": "external Python import observed in validation-23-50/symbolic.py",
+      "license_family": "BSD-3-Clause; upstream license contains additional notices including Diofant patches",
+      "source": "https://github.com/sympy/sympy/blob/sympy-1.14.0/LICENSE",
+      "license_blob": "0744f229d697ca3ed1b1b257bfdb70e3eecf0b9e",
+      "redistribution": "No vendored package observed in file tree; full provenance and transitive review pending"
+    },
+    {
+      "name": "OpenSSL",
+      "version": "3.5.5",
+      "version_basis": "public laboratory README reports; not newly executed",
+      "use": "external command-line provider for laboratory checks",
+      "license_family": "Apache-2.0",
+      "source": "https://github.com/openssl/openssl/blob/openssl-3.5.5/LICENSE.txt",
+      "license_blob": "49cc83d2ee29d13453188217f0e4edd70c7f842f",
+      "redistribution": "No bundled OpenSSL executable observed in file tree; if distributed separately preserve applicable license/NOTICE terms"
+    }
+  ],
+  "limits": "Upstream source refs were read; no package binaries verified, no complete transitive dependency analysis, no third-party relicensing, no FIPS or security certification."
+}

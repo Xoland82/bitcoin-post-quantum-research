@@ -12,7 +12,7 @@
       "subject": "Rights provenance and human contribution",
       "owner": "Founder; technical assistant prepares inventory; counsel if disputed",
       "state": "BLOCKED_MISSING_EVIDENCE",
-      "observed": "171/171 inventory records have verified SHA-256; 0 rights cleared; AI assistance disclosed; Round03 removed private header",
+      "observed": "171/171 inventory records have verified SHA-256; 0 rights cleared; AI assistance disclosed; Round03 removed private header; static provenance scan 171 files / 32 Python files, no parse errors, SymPy external import observed, OpenSSL CLI reported; versioned upstream license evidence captured. Neither scan nor upstream terms establish own rights.",
       "next": "Collect local originals, creation dates, human contributions, AI/provider terms, third-party notices and rights chain per file; exclude unresolved material",
       "completion": "Per-file evidence references and reviewed rights determination for each selected archive member; private evidence stays private"
     },
@@ -75,5 +75,14 @@
     "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/creating-rulesets-for-a-repository",
     "https://help.zenodo.org/docs/vcs/enable-repository/",
     "https://support.datacite.org/docs/datacite-and-orcid"
-  ]
+  ],
+  "provenance_scan": {
+    "run": 48605143419,
+    "job": 149361865002,
+    "commit": "f835bf0ccb0c8b3cb67391816322f5c6ca198c9a",
+    "files_scanned": 171,
+    "python_files": 32,
+    "parse_errors": 0,
+    "rights_cleared": 0
+  }
 }

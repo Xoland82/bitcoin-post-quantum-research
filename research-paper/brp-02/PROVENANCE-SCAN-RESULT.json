@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "source": "https://github.com/Xoland82/bitcoin-post-quantum-research/actions/runs/48605143419/job/149361865002",
+  "commit": "f835bf0ccb0c8b3cb67391816322f5c6ca198c9a",
+  "result": {
+    "baseline": "a6643817e7daf56a9bc28a5e495850b59a799aff",
+    "files_scanned": 171,
+    "limits": "Markers are not proof of copyright, copying, dependency safety, or absence; no research execution, no private repo comparison.",
+    "marker_paths": {
+      "ai_attribution_marker_count": [
+        ".zenodo.json",
+        "BRP-01-STATUS.md",
+        "CITATION.cff",
+        "CITATION.md",
+        "docs/index.html",
+        "docs/research/index.html",
+        "research-paper/COMMUNITY-RESEARCH-COMMUNICATION-20261210.md",
+        "research-paper/CONTRIBUTOR-ATTRIBUTION-20261210.md",
+        "research-paper/DOI-PUBLICATION-WORKFLOW.md",
+        "research-paper/QRI-RESEARCH-REQUESTS-20261210.md"
+      ],
+      "external_url_count": [
+        ".github/README.md",
+        ".zenodo.json",
+        "BRP-01-STATUS.md",
+        "C1-PQL-R5-ROADMAP.md",
+        "C1-PQL-R6-ROADMAP.md",
+        "CITATION.cff",
+        "CITATION.md",
+        "CLAIM-EVIDENCE.md",
+        "CONTRIBUTING.md",
+        "COUNTEREXAMPLES.md",
+        "README.md",
+        "REFERENCES.bib",
+        "REPRODUCIBILITY.md",
+        "RESEARCH-BRIEF.md",
+        "RESEARCH-CHANGELOG.md",
+        "RESEARCH-INDEX.md",
+        "RESEARCH-SOURCES.md",
+        "ROADMAP-21-50.md",
+        "ROADMAP-51-80.md",
+        "SECURITY.md",
+        "c1-language-validation/README.md",
+        "c1-policy-language/README.md",
+        "c1-pql-r3/round-08/README.md",
+        "c1-pql-r3/round-09/README.md",
+        "c1-pql-validation-r2/README.md",
+        "c1-remediation/README.md",
+        "c1-validation-02-03/README.md",
+        "c1-validation-04-05/README.md",
+        "docs/de/index.html",
+        "docs/feed.xml",
+        "docs/index.html",
+        "docs/research/authorization-freshness.html",
+        "docs/research/index.html",
+        "docs/sitemap.xml",
+        "notes/01-diversity-and-recovery.md",
+        "notes/02-common-binding.md",
+        "research-paper/C1-PQL-MANUSCRIPT-DRAFT.md",
+        "research-paper/COMMUNITY-RESEARCH-COMMUNICATION-20261210.md",
+        "research-paper/CONTRIBUTOR-ATTRIBUTION-20261210.md",
+        "research-paper/DOI-PUBLICATION-WORKFLOW.md",
+        "research-paper/QRI-RESEARCH-REQUESTS-20261210.md",
+        "research-paper/QUANTUM-THREAT-SOURCE-REVIEW-20261210.md",
+        "round13/README.md",
+        "round14/README.md",
+        "round15/README.md",
+        "round16/README.md",
+        "round17/README.md",
+        "round18/README.md",
+        "round19/README.md",
+        "round20/README.md",
+        "round21/README.md",
+        "round22/README.md",
+        "tools/check-publication-xml.py",
+        "tools/check-publication.cjs",
+        "tools/check-release-metadata.py",
+        "validation-23-50/README.md"
+      ],
+      "license_marker_count": [
+        "CONTRIBUTING.md"
+      ],
+      "origin_marker_count": [
+        "README.md",
+        "REPLAY.json",
+        "c1-pql-r3/morning-20261210/README.md",
+        "c1-pql-validation-r2/README.md"
+      ]
+    },
+    "python_files": 32,
+    "python_non_stdlib_imports": {
+      "validation-23-50/symbolic.py": [
+        "sympy"
+      ]
+    },
+    "python_parse_error_paths": [],
+    "release_authorized": false,
+    "rights_cleared": 0,
+    "synthetic_control": "PASS"
+  }
+}
