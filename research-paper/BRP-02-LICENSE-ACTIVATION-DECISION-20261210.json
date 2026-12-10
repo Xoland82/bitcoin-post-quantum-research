@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "baseline": "e494d96d7018dc32a4dd537f24383830b22db415",
+  "repository_id": 1490336910,
+  "decision_state": "FOUNDER_REQUESTED_ACTIVATION_MODEL_SELECTED_SCOPE_HELD",
+  "founder_authorization": "Explicit request to resolve and activate licensing before other work; intended equal non-exclusive rights for OpenAI, Anthropic and all other eligible recipients.",
+  "model": {
+    "software": "MIT",
+    "text_data": "CC-BY-4.0",
+    "scope": "only rights actually held, no extra restrictions on standard terms",
+    "applies_to": "eligible public artifacts only",
+    "no_patent_or_trademark_grant": true
+  },
+  "activation": false,
+  "formal_release_authorized": false,
+  "first_tranche": [
+    {
+      "path": "c1-pql-s1/round-01/experiment.js",
+      "blob": "b0b5c27aeae1aff60c1bc122a55dd831679e6448",
+      "bytes": 2667,
+      "sha256": "a013750e225208ad81a9c34ce038cda94b3e8522564e9773ad84732b62a5dad8",
+      "selected_license": "MIT",
+      "status": "HOLD_PENDING_RIGHTS_AND_HUMAN_REVIEW",
+      "source": "AI-assisted creation and synthetic computation in current research session; exact file retrieved; no external code import or personal data observed in file-level review",
+      "rights_limit": "No independent determination of copyrightability, title or third-party rights; not a grant."
+    },
+    {
+      "path": "c1-pql-s1/round-01/README.md",
+      "blob": "6064084c19ae292661b3aedfb5c861d3a110ed00",
+      "bytes": 3084,
+      "sha256": "9bbed62ade5ad9e2c86d54f00052ae983ea02e955857af1d3a5bc225dde8fa35",
+      "selected_license": "CC-BY-4.0",
+      "status": "HOLD_PENDING_RIGHTS_AND_HUMAN_REVIEW",
+      "source": "AI-assisted creation and synthetic computation in current research session; exact file retrieved; no external code import or personal data observed in file-level review",
+      "rights_limit": "No independent determination of copyrightability, title or third-party rights; not a grant."
+    },
+    {
+      "path": "c1-pql-s1/round-01/result.json",
+      "blob": "3d4ad0a8483637057a5425f334677d77c6cf3bc3",
+      "bytes": 2562,
+      "sha256": "cb8a1e6a083be812bc8da8d1269e9a5e8e3a32dca89a7f148aac261fba035d61",
+      "selected_license": "CC-BY-4.0",
+      "status": "HOLD_PENDING_RIGHTS_AND_HUMAN_REVIEW",
+      "source": "AI-assisted creation and synthetic computation in current research session; exact file retrieved; no external code import or personal data observed in file-level review",
+      "rights_limit": "No independent determination of copyrightability, title or third-party rights; not a grant."
+    }
+  ],
+  "inventory_scope": {
+    "total_public_blobs": 185,
+    "reviewed_first_tranche": 3,
+    "rights_cleared": 0,
+    "remaining_scope": "not cleared or licensed by this decision"
+  },
+  "hash_method": "Recomputed UTF-8 byte length, Git blob SHA-1 and SHA-256 from retrieved exact text in isolated ECMAScript tool; SHA-1 and SHA-256 known-answer controls passed, tree size/blob matched; no independent tool replication.",
+  "blocking_evidence": [
+    "Actual human review of exact three files, not merely general authorization",
+    "Founder evidence/declaration of authority to grant any rights held and disclosure of known third-party or contractual limitations",
+    "Scope-bound decision on exact manifest after rights review; no blanket claim",
+    "Historical provider terms and private-origin reconciliation for other artifacts"
+  ],
+  "sources": [
+    {
+      "url": "https://openai.com/policies/eu-terms-of-use/",
+      "observed": "2026-12-10",
+      "version": "2026-01-16",
+      "scope": "output allocation if any, applicable law, third-party exclusion, human review"
+    },
+    {
+      "url": "https://www.anthropic.com/legal/consumer-terms",
+      "observed": "2026-12-10",
+      "version": "2025-10-08",
+      "scope": "conditional assignment if any, no artifact-specific attribution"
+    },
+    {
+      "url": "https://opensource.org/license/mit",
+      "observed": "2026-12-10"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode.en",
+      "observed": "2026-12-10"
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/urhg/__31.html",
+      "observed": "2026-12-10"
+    }
+  ],
+  "release_gate_blob": "a0f34b0149c33c209ce424d677e26ed67480e35d",
+  "limitations": "No actual license grant, no rights certification, no provider agreement, no patent opinion, no formal release, no DOI or permission change. No further research performed by this task."
+}
