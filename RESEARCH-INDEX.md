@@ -112,3 +112,5 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## Shared licensing and legal/forensic review — 2026-12-10
 
 - [BRP-02 shared licensing, legal and forensic assurance](research-paper/BRP-02-SHARED-LICENSING-LEGAL-FORENSIC-REVIEW-20261210.md) — source-backed proposal, not a rights grant or compliance certification; [machine-readable preflight](research-paper/BRP-02-SHARED-LICENSING-PREFLIGHT-20261210.json).
+
+- [BRP-02 decision and evidence packet](research-paper/BRP-02-DECISION-AND-EVIDENCE-PACKET-20261210.md) — revalidated key legal sources, exact decision fields and preparation-state controls; no license grant.
