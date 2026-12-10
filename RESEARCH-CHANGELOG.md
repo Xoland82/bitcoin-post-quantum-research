@@ -44,3 +44,5 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 - 2026-12-10: [G1 higher-order dependence laboratory](c1-pql-g1/higher-order-lab-20261210/README.md): exact rational primal/dual witnesses, parity counterexamples, negative controls; no completed round or real security claim.
 
 - 2026-12-10: add the higher-order G1 certificate laboratory to the existing pinned exact-output replay gate. CI confirmation tracked separately.
+
+- 2026-12-10: [G1 heterogeneous marginal laboratory](c1-pql-g1/heterogeneous-marginal-lab-20261210/README.md): six sharp analytical endpoints, full finite marginal-grid verification and ranking counterexamples. No extra round, license or Bitcoin security claim.

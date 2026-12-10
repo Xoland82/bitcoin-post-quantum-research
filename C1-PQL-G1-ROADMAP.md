@@ -60,3 +60,5 @@ Read current exact HEAD and existing research before every run. One bounded subs
 [Exact dependence laboratory and sharp joint difference](c1-pql-g1/dependence-lab-20261210/README.md): distinct histogram enumeration at denominators 4, 6, 8, counterexamples and exact combinatorial checks. Supplementary checkpoint; G1-09/20/25/26/29, no new round or series.
 
 [Higher-order dependence and exact LP certificates](c1-pql-g1/higher-order-lab-20261210/README.md): pairwise/three-wise independence, six exact extrema certificates, parity counterexamples; G1-09/20/21/25/26/29, no numbered round.
+
+[Sharp heterogeneous marginal bounds and robust ranking](c1-pql-g1/heterogeneous-marginal-lab-20261210/README.md): exact analytical oracle for G1-09/11/20/21/25/26/29; reuse instead of repeated equivalent enumeration. Supplementary checkpoint only; all safety and applicability gates remain open where unproved.

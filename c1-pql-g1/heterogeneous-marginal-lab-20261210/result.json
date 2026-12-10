@@ -1,0 +1,50 @@
+{
+  "method": "exact integer full heterogeneous-marginal enumeration and sharp bounds",
+  "out": [
+    {
+      "n": 4,
+      "histograms": 3876,
+      "marginalTuples": 625,
+      "checks": 16006,
+      "violations": 0,
+      "firstMismatch": null,
+      "negativeUniversalRankingCounterexamples": 588,
+      "rankClasses": {
+        "XNeverWorse": 213,
+        "YNeverWorse": 124,
+        "bothRankingsPossible": 92,
+        "alwaysEqual": 196
+      }
+    },
+    {
+      "n": 6,
+      "histograms": 54264,
+      "marginalTuples": 2401,
+      "checks": 179602,
+      "violations": 0,
+      "firstMismatch": null,
+      "negativeUniversalRankingCounterexamples": 9730,
+      "rankClasses": {
+        "XNeverWorse": 817,
+        "YNeverWorse": 461,
+        "bothRankingsPossible": 625,
+        "alwaysEqual": 498
+      }
+    },
+    {
+      "n": 8,
+      "histograms": 490314,
+      "marginalTuples": 6561,
+      "checks": 1516872,
+      "violations": 0,
+      "firstMismatch": null,
+      "negativeUniversalRankingCounterexamples": 96392,
+      "rankClasses": {
+        "XNeverWorse": 2137,
+        "YNeverWorse": 1163,
+        "bothRankingsPossible": 2261,
+        "alwaysEqual": 1000
+      }
+    }
+  ]
+}
