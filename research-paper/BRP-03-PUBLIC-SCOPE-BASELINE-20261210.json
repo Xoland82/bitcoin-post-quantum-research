@@ -1,0 +1,1723 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "baseline": "60b748be7e048508c753ff7adb51a1d81415b466",
+  "tree": "965343e87ae64ed69aa7d1698f07b868f5b9bd67",
+  "repository_id": 1490336910,
+  "files": 190,
+  "scoped_grant_versions": 3,
+  "other_blobs": 187,
+  "method": "complete GitHub recursive tree; matched three existing license scope entries by exact path/blob; historical scoped SHA-256 values copied, not recalculated; no per-file legal clearance",
+  "entries": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/scientific-review.md",
+      "blob": "f3b9212a1ce05f6be297ca4ceb551029df3a2d32",
+      "bytes": 793,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": ".github/README.md",
+      "blob": "b8c3ebb1ffc14f511b596fc4bf8fd1f4aac643e4",
+      "bytes": 6754,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "blob": "b43d02e54e52b4aa82453773436aa9b8a41b91f5",
+      "bytes": 252,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": ".github/workflows/publication-quality.yml",
+      "blob": "e00e0116993ff2544bf6b88ab4e255c9e13adcd6",
+      "bytes": 1337,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": ".zenodo.json",
+      "blob": "88dd38a8c052ec2db14e82826acc83ca0e29d275",
+      "bytes": 1021,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "BRP-01-INTEGRITY-RESULT.json",
+      "blob": "fce55c93b98e44e572c3ebf70684e34be3dc4bdf",
+      "bytes": 3936,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "BRP-01-STATIC-RESULT.json",
+      "blob": "16c075ae6448a4439ad59a9b51fed3f8f2e57780",
+      "bytes": 315,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "BRP-01-STATUS.md",
+      "blob": "be86162366865f941cd1edaaa46b4a3f5e8274e9",
+      "bytes": 6875,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "C1-PQL-R3-ROADMAP.md",
+      "blob": "850e7fa432b8472a9ceb005ca3ae0047d3b70319",
+      "bytes": 6321,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "C1-PQL-R4-ROADMAP.md",
+      "blob": "af3c74bb89c0e3e96f9f79ae32f6c43bee1daccc",
+      "bytes": 5473,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "C1-PQL-R5-ROADMAP.md",
+      "blob": "c35c6f7cd1b9664feb4c1997884c7883fb270ebb",
+      "bytes": 8967,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "C1-PQL-R6-ROADMAP.md",
+      "blob": "0df986961c02ae63b9b29e65ec8185b3f2c23ba7",
+      "bytes": 10177,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "C1-PQL-R7-ROADMAP.md",
+      "blob": "2adddcaa6252b3254f3cb3977395c91b847760c1",
+      "bytes": 10326,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "C1-PQL-R8-ROADMAP.md",
+      "blob": "a868fa155d04f50783751106b748c700896f6565",
+      "bytes": 9397,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "C1-PQL-R9-ROADMAP.md",
+      "blob": "98ef90b199252323c9017fff0d0b1ab40ae63ebc",
+      "bytes": 7825,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "C1-PQL-S1-ROADMAP.md",
+      "blob": "1d025ce8b3bb45ea9009e1fb0af886d631fb356f",
+      "bytes": 9352,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "C1-VALIDATION-ROADMAP.md",
+      "blob": "20b3a7424b744b2488de7b88962489a980afbb02",
+      "bytes": 2351,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "CITATION.cff",
+      "blob": "483e48c64e5485fc5c156a3722e16bafec4775f8",
+      "bytes": 944,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "CITATION.md",
+      "blob": "53366159b26a92bbda4ca0d8cdc55b79b0a05a1e",
+      "bytes": 2953,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "CLAIM-EVIDENCE.md",
+      "blob": "3d3476f948bafe8a4cd0b28d71059c496325526e",
+      "bytes": 3507,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "blob": "9bc5588e3852be8f8aeac3855de5979489cea340",
+      "bytes": 2652,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "COUNTEREXAMPLES.md",
+      "blob": "8e5da4f0798ef19fdf740b7c680cae0b1369e319",
+      "bytes": 1839,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "PUBLICATION-RELEASE-GATE.json",
+      "blob": "2e025d9566930c5ebb7580610dcd26f02204d332",
+      "bytes": 762,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "README.md",
+      "blob": "d6e22e04191341e1546de919eda6b4942ee64519",
+      "bytes": 6117,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "REFERENCES.bib",
+      "blob": "bbf0b03609b2bd88ec80ed8cb275452774594234",
+      "bytes": 1146,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "REPLAY.json",
+      "blob": "68fef5bbf7edbe2e990a1ab833f5e38c66a40344",
+      "bytes": 2786,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "blob": "7756de0b0d48d095b5ab5bc700f7698f5a3a43c9",
+      "bytes": 2064,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "RESEARCH-BRIEF.md",
+      "blob": "8947452782a3c67e32165f752bae3839d1017c49",
+      "bytes": 4660,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "RESEARCH-CHANGELOG.md",
+      "blob": "976c479c7d350a8e92c27ce39fda18e2a0575359",
+      "bytes": 3262,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "RESEARCH-EVIDENCE.json",
+      "blob": "2fd31db60cfc61641178a0fce7db46ebff97848d",
+      "bytes": 3768,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "RESEARCH-FAQ.md",
+      "blob": "4c9188f18d9369e97bd1e6e6860561f78a4a079b",
+      "bytes": 1633,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "RESEARCH-INDEX.md",
+      "blob": "6766816f74e0186f4d573a556a4d4cb874c236d1",
+      "bytes": 11041,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "RESEARCH-PRINCIPLES.md",
+      "blob": "42db18654f8ddb5613bbac6e0daf03fb67deb1f0",
+      "bytes": 4984,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "RESEARCH-PUBLICATION-RULE.md",
+      "blob": "feb8082d4706fc53a547873cee5906f41b6041ab",
+      "bytes": 5310,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "RESEARCH-SOURCES.md",
+      "blob": "4075f3419d8cad69cc685449f69a6f9c70339afc",
+      "bytes": 3129,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "ROADMAP-21-50.md",
+      "blob": "34af72983c8812ebde9ecf1a891ddf93eeb195ab",
+      "bytes": 8002,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "ROADMAP-51-80.md",
+      "blob": "325d6eb5ee56134e9781df9f5c3acefce287ffbb",
+      "bytes": 5507,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "SECURITY.md",
+      "blob": "d93f11a9acd471070cd8f0fe32a862b58f37404c",
+      "bytes": 1412,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "SHA256SUMS",
+      "blob": "28a9415bed01e8e65262ba3052d4f8eb2703faf8",
+      "bytes": 2085,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-language-validation/README.md",
+      "blob": "959407b9c5f1a016e69c439ea8997dc3b4ed1b1e",
+      "bytes": 6577,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-language-validation/SHA256SUMS",
+      "blob": "fd512c8419c0c9b01ec59f96b0a28a01baedb6c8",
+      "bytes": 231,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-language-validation/check.py",
+      "blob": "415797f405b81fb46b5b7527917182a25cd4d418",
+      "bytes": 4657,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-language-validation/evaluator.c",
+      "blob": "7b94b96bc5028ff361ee2390f6795cb8a67e9518",
+      "bytes": 485,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-language-validation/result.json",
+      "blob": "f2a98ceaa9539115f7e722438cbf3abe2edba997",
+      "bytes": 559,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-policy-language/README.md",
+      "blob": "9afc765a91b91cc2084d8809d58148f07e09897a",
+      "bytes": 5589,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-policy-language/SHA256SUMS",
+      "blob": "06a7e6bacec6b47dc1bc9defeb8127cfe01687f7",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-policy-language/check.py",
+      "blob": "00da14d0655c9bb7120697a415b44cc6245c98ba",
+      "bytes": 2848,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-policy-language/result.json",
+      "blob": "f145c599d154bce4efcbbcdc38eef17917db6827",
+      "bytes": 299,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/README.md",
+      "blob": "154945a7f5825eee125ef55937d34a7225f9752f",
+      "bytes": 3842,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/SHA256SUMS",
+      "blob": "55bfbc1aaa2909a2d8225066dffd89e47144a6f6",
+      "bytes": 623,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/experiment.py",
+      "blob": "c1a68da940ed29be43d294432656cee59992441a",
+      "bytes": 5869,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/part1.json",
+      "blob": "ec101cb9be9981d5696331b0caaef496d836f684",
+      "bytes": 241,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/part2.json",
+      "blob": "71d07748d62857cf2007a507b65d37c536fb6a51",
+      "bytes": 241,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/part3.json",
+      "blob": "e966edcd196db8337c0976a6acb69cebab2e1ac1",
+      "bytes": 241,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/part4.json",
+      "blob": "f4c26f178b2ce17292787a2c80984cffb48c1b91",
+      "bytes": 241,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/part5.json",
+      "blob": "cee62494c58219d0ac1ef709d6481d0f16f92c5f",
+      "bytes": 242,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/round05.json",
+      "blob": "71df58bc215ba8597bfd12378c797342ce9b1478",
+      "bytes": 583,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/morning-20261210/round06.json",
+      "blob": "07569cbc5fb0cba3da501b13cdbc7b3e82c89301",
+      "bytes": 330,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-02/README.md",
+      "blob": "fbb1bb195f3aebd0bcfcab312984926054d8d0a1",
+      "bytes": 6103,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-03/README.md",
+      "blob": "e18ab05b401c6c330767fae77637c53cfd49a930",
+      "bytes": 4296,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-04/README.md",
+      "blob": "bbceb255a61968d2ecd3a2a9bd38d704afed1275",
+      "bytes": 1068,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-05/README.md",
+      "blob": "3f457dcc88b6c95a3de6b5a1b46322cf6e58aff8",
+      "bytes": 1202,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-06/README.md",
+      "blob": "339c69e9813c292f2946eaf501e0ea801fb8e262",
+      "bytes": 1726,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-07/README.md",
+      "blob": "aae266a9a49997d85326cc659e07131df93d87e1",
+      "bytes": 4295,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-08/README.md",
+      "blob": "63f59e5f8d6638d90b8379d93f80dd3a5ac47d21",
+      "bytes": 4450,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-09/README.md",
+      "blob": "1e6ba5c8d26c586a2ba8bb336fefa228a3557b11",
+      "bytes": 3405,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-10/README.md",
+      "blob": "d43d817cd2505e7c43041f755123c090f536fce5",
+      "bytes": 4586,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-10/experiment.js",
+      "blob": "95c53e67c4c28a703070ae4a644ae4a0586ed8ff",
+      "bytes": 1432,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-10/recheck-20261210/README.md",
+      "blob": "3a5c9489e7c1938aa50e4ef840d6b0a9d81c38f7",
+      "bytes": 2790,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-10/recheck-20261210/recheck.js",
+      "blob": "0a11e0711592855c8cc267c1efed4ecda35c8bfe",
+      "bytes": 1939,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-10/recheck-20261210/result.json",
+      "blob": "7ac005a01ae4165c3ed34d458996d674a4d5b17a",
+      "bytes": 324,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-r3/round-10/result.json",
+      "blob": "7ac005a01ae4165c3ed34d458996d674a4d5b17a",
+      "bytes": 324,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-s1/round-01/LICENSE-MIT.txt",
+      "blob": "6413b5a52af2cc17d483f2ecdc358d61b65142ed",
+      "bytes": 1127,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-s1/round-01/LICENSE-SCOPE.json",
+      "blob": "488f2e90811574a74559da8a6835497beee1b521",
+      "bytes": 1922,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-s1/round-01/LICENSE-SCOPE.md",
+      "blob": "5d4aba26f174ea5b746fea60a22d409913e45eac",
+      "bytes": 5117,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-s1/round-01/README.md",
+      "blob": "6064084c19ae292661b3aedfb5c861d3a110ed00",
+      "bytes": 3084,
+      "mode": "100644",
+      "project_grant": "SCOPED_GRANT_RIGHTS_HELD_ONLY",
+      "license": "CC-BY-4.0",
+      "sha256": "9bbed62ade5ad9e2c86d54f00052ae983ea02e955857af1d3a5bc225dde8fa35"
+    },
+    {
+      "path": "c1-pql-s1/round-01/experiment.js",
+      "blob": "b0b5c27aeae1aff60c1bc122a55dd831679e6448",
+      "bytes": 2667,
+      "mode": "100644",
+      "project_grant": "SCOPED_GRANT_RIGHTS_HELD_ONLY",
+      "license": "MIT",
+      "sha256": "a013750e225208ad81a9c34ce038cda94b3e8522564e9773ad84732b62a5dad8"
+    },
+    {
+      "path": "c1-pql-s1/round-01/result.json",
+      "blob": "3d4ad0a8483637057a5425f334677d77c6cf3bc3",
+      "bytes": 2562,
+      "mode": "100644",
+      "project_grant": "SCOPED_GRANT_RIGHTS_HELD_ONLY",
+      "license": "CC-BY-4.0",
+      "sha256": "cb8a1e6a083be812bc8da8d1269e9a5e8e3a32dca89a7f148aac261fba035d61"
+    },
+    {
+      "path": "c1-pql-validation-r2/README.md",
+      "blob": "56d7a481508946d71b1d147b8d41c2ef7d6c41e3",
+      "bytes": 5149,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-validation-r2/SHA256SUMS",
+      "blob": "6bc57b7b67bb912c9efb62aaa91e21364f84493b",
+      "bytes": 403,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-validation-r2/check.py",
+      "blob": "5191252a21752da012e67c72d5e7915b11e84304",
+      "bytes": 7414,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-validation-r2/policy_analysis.json",
+      "blob": "6f8cd5224b4112c54a0e09a32d351cc76a90ef6a",
+      "bytes": 2854,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-validation-r2/policy_analysis.py",
+      "blob": "4a80142d6096bd5cc22ecce3ed52c333a628e32f",
+      "bytes": 970,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-validation-r2/replay.json",
+      "blob": "6570226e603ce0f18dd583fce7c3c4504bb406e2",
+      "bytes": 1245,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-pql-validation-r2/result.json",
+      "blob": "6570226e603ce0f18dd583fce7c3c4504bb406e2",
+      "bytes": 1245,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-remediation/README.md",
+      "blob": "f00a65d5814e25869803ac7d525f8b605eab3e58",
+      "bytes": 3744,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-remediation/SHA256SUMS",
+      "blob": "d93fcacdd1dfb739ee383c25270ab51e47c49f16",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-remediation/check.py",
+      "blob": "79c8eaa4b6e054a3f7df78e7ef8a72c9cdb5f389",
+      "bytes": 1557,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-remediation/result.json",
+      "blob": "888d70c8bf3679f2177c745913b8146d5bcb53cd",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-validation-02-03/README.md",
+      "blob": "2d7d51155eb862c9d9828496d80772fea14657c2",
+      "bytes": 3178,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-validation-02-03/SHA256SUMS",
+      "blob": "90ae0d9f2762f7e634456fefbc7bd260ac2e09f0",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-validation-02-03/check.py",
+      "blob": "498a285f600873eee465c706a1f6510b23e91280",
+      "bytes": 4504,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-validation-02-03/result.json",
+      "blob": "2fbea5e96bcae9c9081bff8a32f782cd69fc47ad",
+      "bytes": 469,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-validation-04-05/README.md",
+      "blob": "a3cafa57b442a59c42b0c6dae0d7ea796dae315f",
+      "bytes": 6234,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-validation-04-05/SHA256SUMS",
+      "blob": "2ac80fac96e915b88f8aeaa63551f835f1d729e5",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-validation-04-05/check.py",
+      "blob": "9a85dded3ab235b0f29cd2117105970c1f0a8dca",
+      "bytes": 4725,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "c1-validation-04-05/result.json",
+      "blob": "632ed7f483f1c11b5979dafeca5dceebe550bf3e",
+      "bytes": 601,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "docs/.nojekyll",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "docs/de/index.html",
+      "blob": "d835cb68c06e313888291b304e8978c9a17cebc5",
+      "bytes": 6697,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "docs/feed.xml",
+      "blob": "958a219bb43263d59ccbe210a30ffb689aa49d6a",
+      "bytes": 1955,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "docs/google8390df44ba7bf66c.html",
+      "blob": "00d59affa507b0b76bf8a5270b2292907a15e349",
+      "bytes": 53,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "docs/index.html",
+      "blob": "a2bf15f5cbfd7f4e2183d7904977661e04306901",
+      "bytes": 14225,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "docs/research/authorization-freshness.html",
+      "blob": "843a5f70fc4188fdae6d4946f1de3477399ad788",
+      "bytes": 8600,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "docs/research/index.html",
+      "blob": "f460266e41989c23810ab2098564da708f64adc2",
+      "bytes": 7093,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "docs/sitemap.xml",
+      "blob": "e2e2c6c67158936b801d58c091e3916046cf8ef6",
+      "bytes": 487,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round03/check.py",
+      "blob": "05df2a42ea6aa02944d8dbb86c845a9c91d744e2",
+      "bytes": 2467,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round03/result.json",
+      "blob": "8306924a9ab6af91573348ad7373da40ff68b99a",
+      "bytes": 998,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round05/check.py",
+      "blob": "174b56928c9e286cfe2f67f561f6b16381ae1a98",
+      "bytes": 2772,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round05/result.json",
+      "blob": "c0cd85b4d9218ffd8c6035ad98aed017fbd38244",
+      "bytes": 950,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round06/check.py",
+      "blob": "fce573b35e94ddda4f18d64ebf26ca74488553db",
+      "bytes": 3330,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round06/result.json",
+      "blob": "2001268dd6ab911588595f8bb6e0589c30df9ae2",
+      "bytes": 561,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round07/check.py",
+      "blob": "2d440ced38fb6066d50f9bcb9f891ed30993fe7e",
+      "bytes": 4413,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round07/result.json",
+      "blob": "0d5c44973ce459101eda8ac99835a7f18c75b7c6",
+      "bytes": 1008,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round08/check.py",
+      "blob": "af35507b1311f0d8364f289a6d9278dbd167698a",
+      "bytes": 2720,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round08/result.json",
+      "blob": "c3ece27d88a46484d6be932613de4869c6ca0e28",
+      "bytes": 2169,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round09/check.py",
+      "blob": "f6091e80b586cd8e9817a9b3eb90fec28db8a53b",
+      "bytes": 3002,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round09/result.json",
+      "blob": "2715606c5494ba8bed1e5e0216f8a64818b4d40f",
+      "bytes": 4885,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round10/check.py",
+      "blob": "16aefc1da0fcce0ef40dcf7ef2586a510516540a",
+      "bytes": 2165,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round10/result.json",
+      "blob": "be129321f37f662c759049e5d45a56fea36b32df",
+      "bytes": 467,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round11/check.py",
+      "blob": "9beb2db2634d6c6749f25440802dbf514ce2447b",
+      "bytes": 2534,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round11/result.json",
+      "blob": "a276add18e9d5cfdbec7d5426c748bc322685b09",
+      "bytes": 1144,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round12/check.py",
+      "blob": "39b7f58abb3e2f576999ae89cbd0bc2405ccac38",
+      "bytes": 2083,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "experiments/round12/result.json",
+      "blob": "0d04719a506ce69cfa97a400f87dd3ea718bfcd2",
+      "bytes": 415,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "notes/01-diversity-and-recovery.md",
+      "blob": "264ace588da2b0bdf2edca088e30477fad805204",
+      "bytes": 7522,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "notes/02-common-binding.md",
+      "blob": "7ed179060126aed180b3f10b88f37da932f03244",
+      "bytes": 3785,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/BRP-02-DECISION-AND-EVIDENCE-PACKET-20261210.md",
+      "blob": "be9cb4f688e593438ffecdda314650dc95c96fdf",
+      "bytes": 8299,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/BRP-02-LICENSE-ACTIVATION-DECISION-20261210.json",
+      "blob": "d7cacdd23c56906ecaafaf61c9ce8fac023ed135",
+      "bytes": 4501,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/BRP-02-LICENSE-ACTIVATION-DECISION-20261210.md",
+      "blob": "3f7fc6b21e11dad834c4c45d9e3bc491bb4d17f0",
+      "bytes": 3654,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/BRP-02-SHARED-LICENSING-LEGAL-FORENSIC-REVIEW-20261210.md",
+      "blob": "942775e845c8d82885ea3b8723e5200bde66d15a",
+      "bytes": 21357,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/BRP-02-SHARED-LICENSING-PREFLIGHT-20261210.json",
+      "blob": "90bd9d50179da138667130817ef29b8334485d8a",
+      "bytes": 16553,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/C1-PQL-MANUSCRIPT-DRAFT.md",
+      "blob": "69d28f14d4b1027db34c1b905f877e016ad4097e",
+      "bytes": 14239,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/COMMUNITY-RESEARCH-COMMUNICATION-20261210.md",
+      "blob": "6f30bacdc7c12c40f5259ef41e07dcb981b6c321",
+      "bytes": 10805,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/CONTRIBUTOR-ATTRIBUTION-20261210.md",
+      "blob": "79832a500867b8373856b98571dda8f2514f3d7a",
+      "bytes": 3032,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/CONTRIBUTOR-LICENSING-INTENT-20261210.md",
+      "blob": "ff40535b8717f306fc01f9b24ff7b1cb286b1158",
+      "bytes": 7442,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/DOI-PUBLICATION-WORKFLOW.md",
+      "blob": "fbb934baed71718a657c2ab4e0f47869c7442626",
+      "bytes": 5230,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/QRI-RESEARCH-REQUESTS-20261210.md",
+      "blob": "4ef98e1a6f131cadb325007411faf091ec35ef5c",
+      "bytes": 10309,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/QUANTUM-THREAT-SOURCE-REVIEW-20261210.md",
+      "blob": "4c69e3792957b8cfd73f69d3ecc83d2a958d8936",
+      "bytes": 4743,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "research-paper/RESEARCH-DISCOVERABILITY-20261210.md",
+      "blob": "0d5cc0e46bcdb79ebaea15ab2ef791784f25e02c",
+      "bytes": 2003,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round13/README.md",
+      "blob": "1c3512d6f84d85e1fdc89e91add7e04995c27405",
+      "bytes": 5442,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round13/SHA256SUMS",
+      "blob": "214fa853e86cbf4c794223428e71a797c5fc5cf9",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round13/check.py",
+      "blob": "75a07c830ca3ed3ad01b63ad487f36a08e92bcae",
+      "bytes": 2468,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round13/result.json",
+      "blob": "7839d9d4c49dda5b21e7c589798d55a2693158e0",
+      "bytes": 433,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round14/README.md",
+      "blob": "ca01d4c3509a49a799a4c784ebfcb891021ffbd5",
+      "bytes": 4491,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round14/SHA256SUMS",
+      "blob": "21f363c90e22f0f99b6db304a99681cb6c8e26eb",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round14/check.py",
+      "blob": "f4391ae1fd768ab2b71adaedfe4ad5b17850ec0a",
+      "bytes": 4446,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round14/result.json",
+      "blob": "2076f9ab84e4b46d67b1e0ae58de820e38d1b460",
+      "bytes": 389,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round15/README.md",
+      "blob": "83bd2331145e086db96edc13d8f4c204f352d536",
+      "bytes": 4883,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round15/SHA256SUMS",
+      "blob": "f1260d63bbcaef449500ea026c58f590b3b52a7b",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round15/check.py",
+      "blob": "aa7df455f95abf768979863b5207fc4ae6c30501",
+      "bytes": 3743,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round15/result.json",
+      "blob": "0eb63b1e47d2f253cf0894ee799d2f47e609d33e",
+      "bytes": 448,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round16/README.md",
+      "blob": "564394624840c5f5a255e3020a2615a2ab30ef65",
+      "bytes": 4489,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round16/SHA256SUMS",
+      "blob": "047ad290adef55babc29979f09b8352b7fdd4027",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round16/check.py",
+      "blob": "b885b850e9e1f32640f08e314cd1c0c4b2658826",
+      "bytes": 2194,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round16/result.json",
+      "blob": "8ca18c9fe85651472eb3ff04ab333fcfdacc6b21",
+      "bytes": 624,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round17/README.md",
+      "blob": "51e40b324ec11eaee47dea658de52f33d0245ec7",
+      "bytes": 5016,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round17/SHA256SUMS",
+      "blob": "5d2f2a4217b0b7d9fc80821727b43cc342369b96",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round17/check.py",
+      "blob": "9b57d71c0268562bf5c1211ce3abbbb1eff3122e",
+      "bytes": 3298,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round17/result.json",
+      "blob": "9014fab726fea495cd3e504839f86c78d6be57f1",
+      "bytes": 4198,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round18/README.md",
+      "blob": "8c2ba099798f140b2437f894660fc1507b948e73",
+      "bytes": 4918,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round18/SHA256SUMS",
+      "blob": "51fa251563ec48695c6f5fcabeff8a5a4cc20277",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round18/check.py",
+      "blob": "bdd53823adeabd9fa81408b5f166338e3a49e158",
+      "bytes": 2927,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round18/result.json",
+      "blob": "b9e3c6454fe6b229853019b10bf5d318cf1028bd",
+      "bytes": 725,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round19/README.md",
+      "blob": "f887570982592ebd383b9b1d02b6a01ad62aef56",
+      "bytes": 5634,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round19/SHA256SUMS",
+      "blob": "bbe2990c271f8d019bb19dd8ec7c633cc54c1b54",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round19/check.py",
+      "blob": "93258cfda5d23ff3a976bf87efdf6011f978d5da",
+      "bytes": 2458,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round19/result.json",
+      "blob": "69370cf260ae43300d5d6a4783619f433d5f0be7",
+      "bytes": 469,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round20/README.md",
+      "blob": "1387a70daa9aaff3ef4e8682b705f3c14417fa45",
+      "bytes": 4510,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round20/SHA256SUMS",
+      "blob": "3feb9b8cf9a3399389a6afd6fbcafd363592dd34",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round20/check.py",
+      "blob": "50840473b3102916e11fa2e88ade01d9cabbbba5",
+      "bytes": 4373,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round20/result.json",
+      "blob": "58858e71e2e9ce67c6701d93bd40ae4d66173a07",
+      "bytes": 393,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round21/README.md",
+      "blob": "977f9adc4fc784acdd8f263b7df58acc67280dd2",
+      "bytes": 9031,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round21/SHA256SUMS",
+      "blob": "3e599e01aa544d267a1fa390b1134cbe7f6d20f0",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round21/check.py",
+      "blob": "0b7c83adeb227611a0c1c21b917150fff466c932",
+      "bytes": 2693,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round21/result.json",
+      "blob": "5634b5293b6b7adf649c06904e37e7b800ea6831",
+      "bytes": 1022,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round22/README.md",
+      "blob": "e232e1ddf65c341ce254b865a6c9a77f36e530b7",
+      "bytes": 5254,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round22/SHA256SUMS",
+      "blob": "56ebad859c55a8164a66e0740245d2060f658fb7",
+      "bytes": 153,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round22/check.py",
+      "blob": "ac510a17515e21f64d6948d16e16ea20ab5331d1",
+      "bytes": 3362,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "round22/result.json",
+      "blob": "0dcc379b9b3a2387f0a60b85582bb97a376e6969",
+      "bytes": 364,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "tools/check-publication-xml.py",
+      "blob": "5ff3b50f33e0649b6f8cc2a75bcdd4c4860c5618",
+      "bytes": 7750,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "tools/check-publication.cjs",
+      "blob": "5efa0740ba8fae11ccb3cdbbd752db38bf041c45",
+      "bytes": 2823,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "tools/check-release-metadata.py",
+      "blob": "478d5aace206002945366629f2b111fcf36ef050",
+      "bytes": 12796,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "validation-23-50/README.md",
+      "blob": "2741031a12a21642ed3a5ccc5941758a8c18e07a",
+      "bytes": 20947,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "validation-23-50/SHA256SUMS",
+      "blob": "0698abee240ed42f0499d8d608854048dbe9aae6",
+      "bytes": 563,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "validation-23-50/check.py",
+      "blob": "2a34a51cb2d640c33a152aa4221b46a23e78ace3",
+      "bytes": 8229,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "validation-23-50/prior_replay.tsv",
+      "blob": "32e03dbb2f318776494c2ddf27c911ff6f24b74e",
+      "bytes": 1805,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "validation-23-50/replay_prior.py",
+      "blob": "17015f1c2cab2b49857398e1620402cc0f3ecaec",
+      "bytes": 1060,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "validation-23-50/result.json",
+      "blob": "748772873addef9f35c836870edc93b6074428f4",
+      "bytes": 876,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "validation-23-50/symbolic.json",
+      "blob": "f445c4cc883d30a204f7487f745ddbafaf0e3d62",
+      "bytes": 518,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "validation-23-50/symbolic.py",
+      "blob": "6b91d266357f354fb738d431328c04e660bca321",
+      "bytes": 1250,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    },
+    {
+      "path": "validation-23-50/timings-compact.json",
+      "blob": "d127239b655d8fa40dc20554c313e0ac73e5b052",
+      "bytes": 1843,
+      "mode": "100644",
+      "project_grant": "NO_ADDITIONAL_PROJECT_GRANT_ESTABLISHED_BY_THIS_INVENTORY",
+      "license": null,
+      "sha256": null
+    }
+  ]
+}

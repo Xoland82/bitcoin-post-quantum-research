@@ -25,4 +25,6 @@ Selected dated public snapshots (not a complete Git history; not a release or se
 
 - 2026-12-10: [S1-01 limited rights grant](c1-pql-s1/round-01/LICENSE-SCOPE.md), three exact previously published files only; root release gate remains closed. No general rights clearance.
 
+- 2026-12-10: [BRP-03 global scientific visibility](research-paper/BRP-03-GLOBAL-SCIENTIFIC-VISIBILITY-20261210.md); public-tree scope inventory and research-library license navigation. No expanded grant or external outreach.
+
 Historical artifact manifests are not rewritten. Future entries should distinguish research findings, corrections and presentation changes.

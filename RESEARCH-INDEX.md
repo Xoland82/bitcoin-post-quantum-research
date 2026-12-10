@@ -122,3 +122,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## S1-01 scoped license grant — 2026-12-10
 
 - [License notice and exact scope](c1-pql-s1/round-01/LICENSE-SCOPE.md): MIT for the original experiment.js version, CC BY 4.0 for the original report and result data, only rights actually held by the grantor. All recipients equally included. No repository-wide license, formal release or scientific certification.
+
+## BRP-03 — international visibility and legal assurance
+
+- [Approved integrated workstream](research-paper/BRP-03-GLOBAL-SCIENTIFIC-VISIBILITY-20261210.md) and [exact public-tree scope baseline](research-paper/BRP-03-PUBLIC-SCOPE-BASELINE-20261210.json). Three version-bound grants only; indexing, independent rights review and actual audience effects remain separate.
