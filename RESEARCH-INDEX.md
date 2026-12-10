@@ -149,3 +149,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 - [G1 higher-order dependence and exact LP certificates](c1-pql-g1/higher-order-lab-20261210/README.md): six sharp extrema under pairwise independence and parity counterexamples; supplemental checkpoint only.
 
 - [G1 sharp heterogeneous marginal bounds](c1-pql-g1/heterogeneous-marginal-lab-20261210/README.md): six analytical endpoints and all heterogeneous tuples on three finite grids, no numbered round.
+
+## Scientific works metadata
+
+- [ORCID works catalog](research-paper/ORCID-WORKS-CATALOG-20261210.md) and [BibTeX candidates](research-paper/ORCID-WORKS-CANDIDATES-20261210.bib): 34 pinned public report candidates for review and deduplication; no account import or DOI claimed.
