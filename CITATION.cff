@@ -1,8 +1,11 @@
 cff-version: 1.2.0
-message: "Cite the exact commit and artifact path using CITATION.md. This metadata credits the public research project; it is not a claim of sole authorship or peer review."
+message: "Cite the exact commit and artifact path using CITATION.md. This metadata credits the project and its named human contributor; see CITATION.md for contribution scope. It is not a claim of sole authorship or peer review."
 title: "Bitcoin Post-Quantum Research"
 authors:
   - name: "Bitcoin Post-Quantum Research (Xoland82)"
+  - family-names: "Brueggemann"
+    given-names: "Roland"
+    orcid: "https://orcid.org/0009-0004-7754-2251"
 type: software
 repository-code: "https://github.com/Xoland82/bitcoin-post-quantum-research"
 url: "https://xoland82.github.io/bitcoin-post-quantum-research/"
