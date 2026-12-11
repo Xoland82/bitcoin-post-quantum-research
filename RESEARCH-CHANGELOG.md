@@ -64,3 +64,5 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 - 2026-12-11: [G1 domain-aware migration observation checkpoint](c1-pql-g1/migration-observation-20261211/README.md): conditional set argument, executed finite checks, reproducible result and shared-domain counterexample; no numbered round, cryptographic security claim or license expansion.
 
 - 2026-12-11: [G1 quantum-search observation checkpoint](c1-pql-g1/quantum-search-observation-20261211/README.md): exact rational three-qubit model and counterexample to treating no hit as proof of absence; reproducible classical simulation, no hardware or security claim.
+
+- 2026-12-11: [G1 ideal query-budget checkpoint](c1-pql-g1/quantum-query-budget-20261211/README.md): fixed-shot minimax schedules for three finite domains, exact replay and negative results; no actual quantum hardware or cryptographic claim.

@@ -173,3 +173,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## G1 quantum-search observation checkpoint — 2026-12-11
 
 - [Quantum search is not an absence certificate](c1-pql-g1/quantum-search-observation-20261211/README.md): 1,280 exact rational probability comparisons, 256 possible-world sets, zero oracle differences; classical simulation only, not a numbered round.
+
+## G1 ideal query-budget checkpoint — 2026-12-11
+
+- [Minimax ideal-query budgets](c1-pql-g1/quantum-query-budget-20261211/README.md): 588 schedule-budget pairs, exact rational results and matched classical query comparator; no hardware advantage or numbered round.
