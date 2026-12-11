@@ -1,0 +1,84 @@
+{
+  "empty_world_sets": 1,
+  "exact_probability_comparisons": 1280,
+  "iterations": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "migration_world_sets": 256,
+  "mismatches": 0,
+  "probabilities_by_marked_count": {
+    "0": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "1": [
+      "1/8",
+      "25/32",
+      "121/128",
+      "169/512",
+      "25/2048"
+    ],
+    "2": [
+      "1/4",
+      "1",
+      "1/4",
+      "1/4",
+      "1"
+    ],
+    "3": [
+      "3/8",
+      "27/32",
+      "3/128",
+      "507/512",
+      "243/2048"
+    ],
+    "4": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2"
+    ],
+    "5": [
+      "5/8",
+      "5/32",
+      "125/128",
+      "5/512",
+      "1805/2048"
+    ],
+    "6": [
+      "3/4",
+      "0",
+      "3/4",
+      "3/4",
+      "0"
+    ],
+    "7": [
+      "7/8",
+      "7/32",
+      "7/128",
+      "343/512",
+      "2023/2048"
+    ],
+    "8": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ]
+  },
+  "python": "3.13.5",
+  "schema": "g1-quantum-search-observation-v1",
+  "states": 8,
+  "supported_world_sets": 1,
+  "world_sets_with_counterexample": 254,
+  "world_sets_with_nonzero_miss_probability_after_two_iterations": 254
+}

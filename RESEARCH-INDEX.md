@@ -169,3 +169,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## G1 supplementary migration observation checkpoint — 2026-12-11
 
 - [Domain-aware observation bounds](c1-pql-g1/migration-observation-20261211/README.md): 15,552 feasible-set comparisons and 432 duplication-invariance comparisons, zero mismatches; shared-domain counterexample. Bounded synthetic evidence inference, not a numbered round or real migration assessment.
+
+## G1 quantum-search observation checkpoint — 2026-12-11
+
+- [Quantum search is not an absence certificate](c1-pql-g1/quantum-search-observation-20261211/README.md): 1,280 exact rational probability comparisons, 256 possible-world sets, zero oracle differences; classical simulation only, not a numbered round.
