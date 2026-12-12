@@ -12,7 +12,8 @@ SITE = "https://xoland82.github.io/bitcoin-post-quantum-research/"
 SM = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 AT = "{http://www.w3.org/2005/Atom}"
 PAGES = ("docs/index.html", "docs/de/index.html", "docs/research/index.html",
-         "docs/research/authorization-freshness.html")
+         "docs/research/authorization-freshness.html",
+         "docs/research/authorization-history.html")
 
 def url(p):
     rel = p.removeprefix("docs/")
@@ -141,6 +142,7 @@ class Controls(unittest.TestCase):
     def test_active(self): self.mutate(PAGES[0],'<h1 id="x">','<h1 id="x" onclick="x()">',"active content")
     def test_canonical(self): self.mutate(PAGES[1],url(PAGES[1]),SITE,"canonical")
     def test_xml(self): self.mutate("docs/sitemap.xml","</urlset>","</wrong>","sitemap XML")
+    def test_missing_sitemap_page(self): self.mutate("docs/sitemap.xml","<url><loc>"+url(PAGES[4])+"</loc></url>","","sitemap canonical coverage")
     def test_dtd(self): self.mutate("docs/feed.xml","<feed","<!DOCTYPE feed><feed","Atom XML")
     def test_claim(self): self.mutate("RESEARCH-EVIDENCE.json",PAGES[0],"absent","claim path/revision")
 

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bounded authorization-history reference model — C1-S1-01 | Bitcoin Post-Quantum Research</title>
+<meta name="description" content="A finite Bitcoin post-quantum research model of one-use authorization, grant consumption and idempotent retry, with reproducible offline source and explicit limits.">
+<link rel="canonical" href="https://xoland82.github.io/bitcoin-post-quantum-research/research/authorization-history.html">
+<meta property="og:url" content="https://xoland82.github.io/bitcoin-post-quantum-research/research/authorization-history.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bounded authorization-history reference model — C1-S1-01">
+<meta property="og:description" content="A finite Bitcoin post-quantum research model of one-use authorization, grant consumption and idempotent retry, with reproducible offline source and explicit limits.">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="application/atom+xml" title="Research updates" href="https://xoland82.github.io/bitcoin-post-quantum-research/feed.xml">
+<style>
+:root{color-scheme:light dark;--bg:#f7f9fc;--surface:#fff;--fg:#152238;--muted:#46566c;--border:#ccd6e2;--link:#075985;--accent:#0f766e}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1420;--surface:#151f2d;--fg:#f0f5fb;--muted:#b7c5d6;--border:#39485b;--link:#85d4ff;--accent:#70dfcd}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,sans-serif}
+main,header,footer{max-width:980px;margin:auto;padding:1.6rem clamp(1rem,5vw,3rem)}header{padding-top:3rem;padding-bottom:1rem}
+h1,h2,h3{line-height:1.2;letter-spacing:-.02em}h1{font-size:clamp(2rem,6vw,3.8rem);margin:.5rem 0 1rem}h2{font-size:1.5rem;margin-top:0}h3{font-size:1.05rem}
+p{max-width:75ch}a{color:var(--link);text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+.eyebrow{font-size:.85rem;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.lead{font-size:1.2rem;color:var(--muted)}section{margin-bottom:1.3rem;padding:1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1rem}
+.metric{font-size:1.9rem;font-weight:700;line-height:1.2}.small,footer{color:var(--muted);font-size:.9rem}
+code{font-size:1rem;overflow-wrap:anywhere}ul{padding-left:1.2rem}li+li{margin-top:.4rem}
+.skip-link{position:absolute;left:1rem;top:1rem;padding:.7rem 1rem;background:var(--surface);color:var(--fg);border:2px solid var(--accent);z-index:5;transform:translateY(-200%)}.skip-link:focus{transform:translateY(0)}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header><p class="eyebrow">Research reference · S1-01 · 10 December 2026</p>
+<h1>Bounded authorization-history reference model</h1>
+<p class="lead">Verification validity, grant issuance, grant consumption and the effect of a repeated request are separate events.</p>
+<nav aria-label="Research navigation"><a href="../">Research home</a><a href="./">Research library</a><a href="#method">Method</a><a href="#results">Recorded results</a><a href="#limitations">Limitations</a><a href="#de" lang="de">Deutsch</a></nav></header>
+<main id="main-content" tabindex="-1">
+<section id="method"><h2>Research question and method</h2><p>The existing S1-01 report explores a synthetic, sequential, one-use authorization model with two abstract contexts and two request identifiers per context. A valid retry of the same consumed grant returns an idempotent result without another abstract effect. Context identity, trusted grant and verification events, and atomic consumption are assumptions.</p><p>The reported experiment enumerates ten actions to depth four. Inspect the pinned source before attempting an offline replay with <code>node experiment.js</code> in an already available environment. No live systems, keys or funds are required.</p><p><a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/e494d96d7018dc32a4dd537f24383830b22db415/c1-pql-s1/round-01/README.md">Original report</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/e494d96d7018dc32a4dd537f24383830b22db415/c1-pql-s1/round-01/experiment.js">Executable model</a> · <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/e494d96d7018dc32a4dd537f24383830b22db415/c1-pql-s1/round-01/result.json">Recorded JSON result</a></p></section>
+<section id="results"><h2>Recorded finite-model results</h2><div class="grid"><div><div class="metric">10,000</div>Length-four histories</div><div><div class="metric">11,110</div>Prefix comparisons</div><div><div class="metric">0</div>Observed violations</div><div><div class="metric">4/4</div>Deliberate local defects detected</div></div><p>These are enumeration counts, not real-world probabilities. The candidate and history oracle share assumptions and authorship. The negative controls concern local transitions, not complete mutated histories. This page presents existing recorded results, not a new experiment.</p></section>
+<section id="limitations"><h2>Limitations and independent review</h2><p>No real Bitcoin consensus, signatures, persistence, concurrency, revocation, unbounded histories or independently replicated result is established by S1-01. See the <a href="../#current-research">current S1 research overview</a> for subsequent scoped investigations. Reproducible counterexamples and corrections are welcome through the <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/issues/5">independent review invitation</a>.</p></section>
+<section><h2>Reference, attribution and scope</h2><p>Bitcoin Post-Quantum Research (Xoland82), “C1-S1-01 — Bounded authorization-history reference model,” 10 December 2026. Immutable source revision <code>e494d96d7018dc32a4dd537f24383830b22db415</code>. Project coordinator Roland Brueggemann, <a href="https://orcid.org/0009-0004-7754-2251">ORCID iD 0009-0004-7754-2251</a>. AI-assisted research; the source report and code were generated with ChatGPT. See the <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/60b748be7e048508c753ff7adb51a1d81415b466/c1-pql-s1/round-01/LICENSE-SCOPE.md">exact-file licensing and attribution notice</a> and <a href="https://github.com/Xoland82/bitcoin-post-quantum-research/blob/a2eff1ac076aa87743a40d1e0d631a3aa3e18e41/CITATION.md">citation guidance</a>. No additional rights grant, formal release, DOI, peer review or endorsement is asserted.</p></section>
+<section id="de" lang="de"><h2>Deutsche Zusammenfassung</h2><p>Das endliche synthetische Modell trennt gültige Verifikation, Freigabe, Verbrauch und Wiederholung ohne erneute Wirkung. Der Originalbericht dokumentiert 10.000 Historien, 11.110 Präfixvergleiche und vier erkannte absichtliche Defekte. Das Ergebnis gilt ausschließlich für die untersuchten Modellannahmen; es ist kein Sicherheitsnachweis für Bitcoin und keine unabhängige Replikation.</p><p><a href="../de/#current-research">Aktueller Forschungsüberblick auf Deutsch</a></p></section>
+</main><footer><p>Public exploratory research. Navigation and summary of existing evidence, 12 December 2026. No scripts or visitor-tracking code. <a href="https://github.com/Xoland82/bitcoin-post-quantum-research">Source repository</a>.</p></footer>
+</body></html>
