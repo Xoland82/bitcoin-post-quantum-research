@@ -66,3 +66,6 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 - 2026-12-11: [G1 quantum-search observation checkpoint](c1-pql-g1/quantum-search-observation-20261211/README.md): exact rational three-qubit model and counterexample to treating no hit as proof of absence; reproducible classical simulation, no hardware or security claim.
 
 - 2026-12-11: [G1 ideal query-budget checkpoint](c1-pql-g1/quantum-query-budget-20261211/README.md): fixed-shot minimax schedules for three finite domains, exact replay and negative results; no actual quantum hardware or cryptographic claim.
+
+- 2026-12-12: [Q1 roadmap](C1-PQL-Q1-ROADMAP.md) and [source checkpoint](c1-pql-q1/source-review-20261212/README.md): 30 planned defensive research packages, source limitations preserved.
+- 2026-12-12: [Development and ORCID status](research-paper/RESEARCH-DEVELOPMENT-AND-ORCID-STATUS-20261212.md) and [duplicate reconciliation](research-paper/ORCID-DUPLICATE-RECONCILIATION-20261212.md): 39 canonical reference candidates, two report-level byte identity pairs, ongoing publication authorization recorded; no ORCID account change or scientific experiment claimed.

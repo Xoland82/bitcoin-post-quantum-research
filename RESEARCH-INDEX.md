@@ -177,3 +177,8 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 ## G1 ideal query-budget checkpoint — 2026-12-11
 
 - [Minimax ideal-query budgets](c1-pql-g1/quantum-query-budget-20261211/README.md): 588 schedule-budget pairs, exact rational results and matched classical query comparator; no hardware advantage or numbered round.
+
+## Q1 and ORCID publication update — 2026-12-12
+
+- [Q1 roadmap](C1-PQL-Q1-ROADMAP.md), [partial source review](c1-pql-q1/source-review-20261212/README.md): 30 planned packages; no numbered completion or practical attack claim.
+- [Development status](research-paper/RESEARCH-DEVELOPMENT-AND-ORCID-STATUS-20261212.md), [ORCID reconciliation](research-paper/ORCID-DUPLICATE-RECONCILIATION-20261212.md), [canonical candidate bibliography](research-paper/ORCID-WORKS-CANONICAL-20261212.bib): current remote snapshot, duplicate evidence, 39 unique reference keys/URLs, standing publication authority; no ORCID profile mutation.
