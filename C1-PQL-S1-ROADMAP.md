@@ -58,3 +58,7 @@ Bounded offline defensive synthetic work only. No private information or reposit
 ## S1-04 determination — 2026-12-10
 
 [Bounded recovery, rollback and rotation](c1-pql-s1/round-04/README.md): conditional induction and information limitation plus finite validation. Actual durable authority, distributed and consensus proofs remain open. Next S1-05.
+
+## S1-05 determination — 2026-12-12
+
+[Typed verifier boundary and witness non-authority](c1-pql-s1/round-05/README.md): bounded finite validation; authentication, binding and current-authority premises remain open. Next S1-06; no duplicate round.

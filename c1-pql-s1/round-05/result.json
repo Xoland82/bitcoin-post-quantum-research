@@ -1,0 +1,209 @@
+{
+  "schema": "c1-s1-05-typed-verifier-v1",
+  "cases": 17280,
+  "mismatches": 0,
+  "eligible": 40,
+  "verdict_counts": {
+    "VALID": 120,
+    "INVALID": 120,
+    "ERROR": 120,
+    "UNKNOWN": 16920
+  },
+  "witness_changes": 0,
+  "defects": {
+    "trust_witness": {
+      "mismatches": 3432,
+      "false_eligible": 1144,
+      "first": {
+        "q": {
+          "context": "A",
+          "epoch": 0,
+          "request": 0
+        },
+        "r": {
+          "context": "A",
+          "epoch": 0,
+          "request": 0,
+          "status": "VALID"
+        },
+        "p": "UNTRUSTED",
+        "a": "CURRENT",
+        "w": "VALID",
+        "expected": {
+          "verdict": "UNKNOWN",
+          "eligible": false
+        },
+        "actual": {
+          "verdict": "VALID",
+          "eligible": true
+        }
+      }
+    },
+    "error_as_valid": {
+      "mismatches": 120,
+      "false_eligible": 40,
+      "first": {
+        "q": {
+          "context": "A",
+          "epoch": 0,
+          "request": 0
+        },
+        "r": {
+          "context": "A",
+          "epoch": 0,
+          "request": 0,
+          "status": "ERROR"
+        },
+        "p": "TRUSTED",
+        "a": "CURRENT",
+        "w": "VALID",
+        "expected": {
+          "verdict": "ERROR",
+          "eligible": false
+        },
+        "actual": {
+          "verdict": "VALID",
+          "eligible": true
+        }
+      }
+    },
+    "unknown_as_valid": {
+      "mismatches": 16920,
+      "false_eligible": 5640,
+      "first": {
+        "q": {
+          "context": "A",
+          "epoch": 0,
+          "request": 0
+        },
+        "r": {
+          "context": "A",
+          "epoch": 0,
+          "request": 0,
+          "status": "VALID"
+        },
+        "p": "UNTRUSTED",
+        "a": "CURRENT",
+        "w": "VALID",
+        "expected": {
+          "verdict": "UNKNOWN",
+          "eligible": false
+        },
+        "actual": {
+          "verdict": "VALID",
+          "eligible": true
+        }
+      }
+    },
+    "ignore_binding": {
+      "mismatches": 2520,
+      "false_eligible": 280,
+      "first": {
+        "q": {
+          "context": "A",
+          "epoch": 0,
+          "request": 0
+        },
+        "r": {
+          "context": "A",
+          "epoch": 0,
+          "request": 1,
+          "status": "VALID"
+        },
+        "p": "TRUSTED",
+        "a": "CURRENT",
+        "w": "VALID",
+        "expected": {
+          "verdict": "UNKNOWN",
+          "eligible": false
+        },
+        "actual": {
+          "verdict": "VALID",
+          "eligible": true
+        }
+      }
+    },
+    "ignore_authority": {
+      "mismatches": 80,
+      "false_eligible": 80,
+      "first": {
+        "q": {
+          "context": "A",
+          "epoch": 0,
+          "request": 0
+        },
+        "r": {
+          "context": "A",
+          "epoch": 0,
+          "request": 0,
+          "status": "VALID"
+        },
+        "p": "TRUSTED",
+        "a": "REVOKED",
+        "w": "VALID",
+        "expected": {
+          "verdict": "VALID",
+          "eligible": false
+        },
+        "actual": {
+          "verdict": "VALID",
+          "eligible": true
+        }
+      }
+    }
+  },
+  "controls": {
+    "trusted_bound_current": {
+      "verdict": "VALID",
+      "eligible": true
+    },
+    "witness_only": {
+      "verdict": "UNKNOWN",
+      "eligible": false
+    },
+    "untrusted_receipt": {
+      "verdict": "UNKNOWN",
+      "eligible": false
+    },
+    "malformed_status": {
+      "verdict": "UNKNOWN",
+      "eligible": false
+    },
+    "missing_status": {
+      "verdict": "UNKNOWN",
+      "eligible": false
+    },
+    "wrong_context": {
+      "verdict": "UNKNOWN",
+      "eligible": false
+    },
+    "wrong_epoch": {
+      "verdict": "UNKNOWN",
+      "eligible": false
+    },
+    "wrong_request": {
+      "verdict": "UNKNOWN",
+      "eligible": false
+    },
+    "error": {
+      "verdict": "ERROR",
+      "eligible": false
+    },
+    "invalid": {
+      "verdict": "INVALID",
+      "eligible": false
+    },
+    "unknown": {
+      "verdict": "UNKNOWN",
+      "eligible": false
+    },
+    "revoked": {
+      "verdict": "VALID",
+      "eligible": false
+    },
+    "unknown_authority": {
+      "verdict": "VALID",
+      "eligible": false
+    }
+  }
+}

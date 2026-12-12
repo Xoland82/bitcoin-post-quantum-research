@@ -182,3 +182,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 
 - [Q1 roadmap](C1-PQL-Q1-ROADMAP.md), [partial source review](c1-pql-q1/source-review-20261212/README.md): 30 planned packages; no numbered completion or practical attack claim.
 - [Development status](research-paper/RESEARCH-DEVELOPMENT-AND-ORCID-STATUS-20261212.md), [ORCID reconciliation](research-paper/ORCID-DUPLICATE-RECONCILIATION-20261212.md), [canonical candidate bibliography](research-paper/ORCID-WORKS-CANONICAL-20261212.bib): current remote snapshot, duplicate evidence, 39 unique reference keys/URLs, standing publication authority; no ORCID profile mutation.
+
+## S1-05 — typed verifier boundary — 2026-12-12
+
+- [Bounded verifier and witness non-authority model](c1-pql-s1/round-05/README.md): 17,280 synthetic comparisons, zero oracle differences, five deliberate defective variants detected; no actual cryptographic verification or Bitcoin security result.
