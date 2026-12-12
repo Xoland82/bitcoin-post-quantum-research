@@ -23,3 +23,29 @@ Existing CFF 1.2.0 and named contributor retained. Root .zenodo.json uses the na
 - https://support.datacite.org/docs/datacite-and-orcid and https://support.datacite.org/docs/orcid-auto-update-not-working (creator ORCID, findable DOI, trigger and permissions)
 
 No account actions, license grants, release/tag, DOI, external submission, API calls to ORCID or new research results by this commit.
+
+
+## Technical ORCID connection determination — 2026-12-12
+
+Founder explicitly authorizes autonomous eligible ORCID works publication, updates and duplicate cleanup. This authorization is not a provider-issued OAuth token, a Member API entitlement, or a verified session. The historical screenshots described above indicate Zenodo repository enablement and DataCite Auto-Update enabled, not current live account state or observed delivery. The current public repository's .zenodo.json contains the intended creator ORCID iD. The current release gate remains PENDING_RIGHTS_AND_RELEASE_REVIEW, no DOI or formal release approved. Direct public ORCID profile/works retrieval and browser session access were unavailable in this review; no ORCID-specific writable connector was found. No profile mutation or new credential was performed.
+
+### Supported integration paths
+1. Existing GitHub → Zenodo → DataCite → ORCID: verify logged-in Zenodo repository enablement and DataCite profile Auto-Update/ORCID trusted-party permissions. GitHub commits alone do not trigger this chain; Zenodo ingests qualifying releases. The archive must pass exact-scope rights/attribution, commit, tag and formal-release review before publication. Verify actual archive, version DOI, findable DataCite metadata with the intended creator ORCID and ORCID public work/source after the trigger. Avoid duplicate deposit or blind retries. No general rights grant, spending or release implied by ORCID authorization.
+2. Direct ORCID integration: Public API does not provide works write capability. Member API requires eligible organization/client registration and researcher OAuth authorization with /activities/update; store credentials/tokens only in an authorized private secret store, never in the public research repository. A client can update/delete only entries it created; it cannot remove manually entered or other-source works through this API. Use qualified sandbox controls and then a separately verified production capability. No membership purchase or registration claimed.
+3. Existing non-DOI works and manually imported duplicates: use the authenticated record-holder interface or an authorized browser execution environment. Compare current work identifiers, sources, roles and visibility; preserve richer provenance; group equivalent versions or remove only confirmed redundant entries, then read back the current record. Import only missing eligible candidates from the incremental bibliography. Do not upload the entire historical catalog blindly. Browser authorization and session availability must be verified; no credential disclosure or automation bypass.
+
+### Acceptance gates
+- Identity and live trusted-party permissions observed; correct account, least privilege and source-specific authority.
+- Existing works reconciled against current profile, duplicates resolved without loss of unique metadata, missing eligible works visible after import.
+- First legitimately approved archive has verified DOI, creator ORCID and automatic ORCID work appearance (source and identifiers recorded). Without this observed end-to-end effect, automatic delivery remains UNVERIFIED.
+- Subsequent eligible GitHub research findings remain published under existing standing authorization. Eligible DOI milestones may use the established delivery path only after the release/rights gate is satisfied. Do not create a release for every report or claim an ORCID profile change from a GitHub commit. No new paid membership, license, DOI, tag or release authorized by this determination.
+
+Official sources checked 2026-12-12:
+- https://info.orcid.org/documentation/api-tutorials/api-tutorial-add-and-update-data-on-an-orcid-record/
+- https://info.orcid.org/ufaqs/how-do-i-update-an-item-using-the-api/ ; https://info.orcid.org/ufaqs/how-do-i-delete-an-item-using-the-orcid-api/
+- https://support.orcid.org/hc/en-us/articles/360006973893-Trusted-organizations
+- https://support.datacite.org/docs/how-can-i-automatically-link-my-works-with-a-datacite-doi-to-my-orcid-id
+- https://support.datacite.org/docs/orcid-auto-update-not-working
+- https://help.zenodo.org/docs/vcs/enable-repository/
+
+Disposition: EXISTING PROVIDER PATH REUSE / DIRECT WRITE NOT ESTABLISHED / E2E DELIVERY UNVERIFIED. Next executable step: authenticated owner-browser reconciliation and confirmation of DataCite Auto-Update; then exact archive rights/release review if the DOI path is needed. No research experiment or completed integration claimed.
