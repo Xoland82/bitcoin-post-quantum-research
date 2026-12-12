@@ -69,3 +69,5 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 
 - 2026-12-12: [Q1 roadmap](C1-PQL-Q1-ROADMAP.md) and [source checkpoint](c1-pql-q1/source-review-20261212/README.md): 30 planned defensive research packages, source limitations preserved.
 - 2026-12-12: [Development and ORCID status](research-paper/RESEARCH-DEVELOPMENT-AND-ORCID-STATUS-20261212.md) and [duplicate reconciliation](research-paper/ORCID-DUPLICATE-RECONCILIATION-20261212.md): 39 canonical reference candidates, two report-level byte identity pairs, ongoing publication authorization recorded; no ORCID account change or scientific experiment claimed.
+
+- 2026-12-12: [English home](docs/index.html), [German home](docs/de/index.html) and [research library](docs/research/index.html) navigation aligned to S1-01–04 and eight G1 supplementary checkpoints at source snapshot `3e790644fe8bb59b53225ec3e49beedcc28e9ad8`. R3-10 retained as historical evidence; Q1 planning linked. No new experiment, round credit, license or formal release. Deployment and audience effects require separate verification.
