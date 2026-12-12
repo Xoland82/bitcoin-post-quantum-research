@@ -75,3 +75,4 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 - 2026-12-12: [S1-01 research reference](docs/research/authorization-history.html) added to public navigation, sitemap and existing Atom entry; canonical coverage extended with a missing-page negative control. Presentation of existing evidence only; no new experiment, release, rights grant or observed search ranking improvement.
 
 - 2026-12-12: [S1-05 typed verifier boundary](c1-pql-s1/round-05/README.md), executed finite relation comparison and negative controls. No formal release or license expansion.
+- 2026-12-12: S1-05 version-pinned public navigation and ORCID metadata candidate; no account mutation.
