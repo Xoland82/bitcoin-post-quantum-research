@@ -76,3 +76,5 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 
 - 2026-12-12: [S1-05 typed verifier boundary](c1-pql-s1/round-05/README.md), executed finite relation comparison and negative controls. No formal release or license expansion.
 - 2026-12-12: S1-05 version-pinned public navigation and ORCID metadata candidate; no account mutation.
+
+- 2026-12-14: [C1-S1-06 canonical abstract transcript](c1-pql-s1/round-06/README.md): 16 finite round trips, 112 malformed-case rejections and 16 distinct context substitutions; **BOUNDED FINITE LAB VALIDATION**, not cryptographic or Bitcoin consensus security.

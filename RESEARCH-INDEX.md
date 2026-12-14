@@ -187,3 +187,5 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 
 - [Bounded verifier and witness non-authority model](c1-pql-s1/round-05/README.md): 17,280 synthetic comparisons, zero oracle differences, five deliberate defective variants detected; no actual cryptographic verification or Bitcoin security result.
 - [S1-05 ORCID candidate](research-paper/ORCID-S1-05-ADMISSION-20261212.md) — pinned report, one new metadata candidate, account update not performed.
+
+- 2026-12-14: [C1-S1-06 canonical abstract transcript](c1-pql-s1/round-06/README.md): 16 finite round trips, 112 malformed-case rejections and 16 distinct context substitutions; **BOUNDED FINITE LAB VALIDATION**, not cryptographic or Bitcoin consensus security.

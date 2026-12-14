@@ -1,0 +1,9 @@
+{
+  "schema": "c1-s1-06-v1",
+  "runtime": "v22.16.0",
+  "positive": 16,
+  "negative": 112,
+  "substitution": 16,
+  "oracleMismatches": 0,
+  "independentReview": false
+}
