@@ -23,3 +23,7 @@ Source reports: [R2](https://github.com/Xoland82/bitcoin-post-quantum-research/t
 ## QRI source register extension — 2026-12-10
 
 [QRI research requests and source-access status](research-paper/QRI-RESEARCH-REQUESTS-20261210.md): SHRINCS/P-521, alternative signature candidates, proof-system assumptions, CSA/AI threat assessment, MTC, Ethereum, RFC 10024 and comparable resource accounting. Full primary-text and exact revision checks remain open for identified inaccessible or stale sources.
+
+## Source-admission update — 2026-12-15
+
+[15 December source review](c1-pql-q1/source-review-20261215/README.md) — external proposal and author-report review, source limits and mapping to existing S1/Q1/QRI work; no new scientific experiment or claim of adoption.

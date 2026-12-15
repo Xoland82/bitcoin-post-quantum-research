@@ -189,3 +189,7 @@ See the [scientific research principles](RESEARCH-PRINCIPLES.md). No independent
 - [S1-05 ORCID candidate](research-paper/ORCID-S1-05-ADMISSION-20261212.md) — pinned report, one new metadata candidate, account update not performed.
 
 - 2026-12-14: [C1-S1-06 canonical abstract transcript](c1-pql-s1/round-06/README.md): 16 finite round trips, 112 malformed-case rejections and 16 distinct context substitutions; **BOUNDED FINITE LAB VALIDATION**, not cryptographic or Bitcoin consensus security.
+
+## Q1 / S1 external source update — 2026-12-15
+
+- [15 December source review](c1-pql-q1/source-review-20261215/README.md): Hashcover, SHRINCS recovery, PSBT approval-state recovery, quality assurance and migration resource evidence. Partial literature checkpoint, no new completed round or original experiment.

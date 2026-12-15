@@ -78,3 +78,5 @@ Historical artifact manifests are not rewritten. Future entries should distingui
 - 2026-12-12: S1-05 version-pinned public navigation and ORCID metadata candidate; no account mutation.
 
 - 2026-12-14: [C1-S1-06 canonical abstract transcript](c1-pql-s1/round-06/README.md): 16 finite round trips, 112 malformed-case rejections and 16 distinct context substitutions; **BOUNDED FINITE LAB VALIDATION**, not cryptographic or Bitcoin consensus security.
+
+- 2026-12-15: [15 December source review](c1-pql-q1/source-review-20261215/README.md): new external research context and bounded validation obligations; no new numbered round, cryptographic result, rights grant or release.
