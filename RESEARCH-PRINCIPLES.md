@@ -43,3 +43,11 @@ Wir begrüßen unabhängige Überprüfungen, wissenschaftliche Widerlegungen, ma
 Diese Selbstverpflichtung belegt weder eine Verbesserung der Bitcoin-Sicherheit noch einen vollständigen kryptografischen Beweis, Konsenskompatibilität, Produktionsreife oder Peer Review. Sie gewährt keine neue Lizenz, operative Befugnis oder Erlaubnis für Tests an Live-Systemen. Bestehende Forschungsgrenzen und Überprüfungsanforderungen bleiben unverändert. Siehe [Beitragsrichtlinien](CONTRIBUTING.md).
 
 **EVIDENCE FIRST · MATHEMATICS FIRST · PHYSICS FIRST · SCIENCE FIRST**
+
+
+Founder-directed internal architecture rule; subject to existing admission and review gates.
+
+
+## Architecture principle - no competing parallel architecture (2026-12-28)
+
+Reuse and evolve the existing canonical architecture. Before introducing a component, identify its current owner, interfaces, dependencies, evidence and gaps. Prefer REUSE -> EXTEND -> HARDEN -> CORRECT -> REVALIDATE. Do not introduce duplicate engines, registries, governance structures or competing production implementations. Replacement requires documented evidence that evolution is insufficient, an approved migration and retirement plan, regression and security validation, and applicable human authorization. Isolated experiments, independent replication, test doubles and necessary redundancy remain permissible when explicitly scoped and not promoted into competing canonical architectures. Preserve existing security, consent, IP and release gates. Documentation is not proof of enforcement.
